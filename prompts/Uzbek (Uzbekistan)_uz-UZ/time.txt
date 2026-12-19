@@ -1,0 +1,11 @@
+time_0000	soat bir
+time_0001	soat oʻn ikki
+time_0002	soat bir nol besh
+time_0003	soat ikki oʻn besh
+time_0004	soat uch oʻttiz
+time_0005	soat toʻrt qirq besh
+time_0006	kechqurun soat olti
+time_0007	ertalab soat yetti
+time_0008	tush payti
+time_0009	yarim tun
+time_0010	soat uch yarim

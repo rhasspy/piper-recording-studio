@@ -1,0 +1,2319 @@
+uz_0001	Nega ular bunaqa qilyapti, menga qorongʻu.
+uz_0002	Toyyib Erdogʻan yuksak ohangda tashrifni tarixiy baholadi.
+uz_0003	Oʻzbekiston Ekologlar harakatining maqsadlari atrof-muhit muhofazasiga yoʻnaltirilgan.
+uz_0004	Biroq tenge qadrsizlanishi ijtimoiy keskinlikka sabab boʻlishi mumkin.
+uz_0005	Davlat departamenti Pxenyanni harbiy provokatsiyada ayblamoqda.
+uz_0006	Shveysariyada orolni birlashtirish boʻyicha muzokara ketmoqda.
+uz_0007	Diplomatlar va razvedka rasmiylari uchrashgan boʻlsa-da, harbiy dialog tiklanmagan.
+uz_0008	Investitsiya sizni rivojlantirishi kerak.
+uz_0009	Reyting natijalari global masshtabda erkinlik, qonun ustuvorligi, demokratiya va soʻz erkinligi ahvoli yomonlashganini koʻrsatmoqda.
+uz_0010	Virjiniya shtati, Springfild shahridagi qariyalar uyida oshxonada ishlaydi.
+uz_0011	Bahodir Uzoqov oʻzbek-qirgʻiz yer talashgan davrlarni yodga oladi.
+uz_0012	Soʻnggi haftalarda guruhni daromad manbalaridan ayirishga qaratilgan saʼy-harakatlar kuchaytirilgan.
+uz_0013	Hurmatli Komil Jurayev, arizangiz koʻrib chiqildi.
+uz_0014	Mazhablararo kurash avjiga chiqmoqda.
+uz_0015	Oltmish daqiqaga taymer qoʻy.
+uz_0016	Ertaga soat sakkiz qirqda uygʻot.
+uz_0017	Ola boshlagani xushxabar ekani shubhasiz.
+uz_0018	Loʻnda javob shuki, hech narsa qilolmaydi.
+uz_0019	Demokratlardan kim Trampni magʻlub eta oladi?
+uz_0020	Mutaxassis yetishmayotganini sezmaysiz, chunki xodimlar tinimsiz mehnatda.
+uz_0021	Ertaga Jizzaxda havo qanday boʻladi?
+uz_0022	Korrupsiya, yulgʻichlik, repressiya va tazyiqlardan norozilar ham koʻp.
+uz_0023	Okrugda faqat bitta kasalxona bor.
+uz_0024	Obama Kongressdagi nutqida asosan muvaffaqiyatlarga urgʻu bermoqchi.
+uz_0025	Bunda koʻrsatilgan kasb-hunarga oʻqitish davri mehnat stajiga qoʻshiladi.
+uz_0026	Mashʼum oʻn birinchi sentyabr voqealaridan soʻng muloqot zarurati qayta-qayta quloqqa chalina boshladi.
+uz_0027	Ijtimoiy-iqtisodiy muammolarning cheki yoʻq.
+uz_0028	Qochqinlar vatanga qaytar ekan, ularga gʻamxoʻrlik qilayapmiz.
+uz_0029	Isrofgarchilik uchun kim javobgar?
+uz_0030	Anvar ikki minginchi yilda tugʻilgan.
+uz_0031	Chunki zaifroq Rossiya ularga neft va gazni arzon narxda sotadi.
+uz_0032	Mamlakatda sakkizta ibodatxona roʻyxatga olindi.
+uz_0033	Lekin borgan sari yaxshi boʻlayotgani yoʻq-ku!
+uz_0034	Sport zali Nurafshon koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0035	Bu esa korrupsiya sxemasi mavjudligidan dalolat beradi.
+uz_0036	Bir quti choy oʻttiz ming soʻm turadi.
+uz_0037	Uch kundirki, ochlik aksiyasida Oxunjonovning besh farzandi ham qatnashyapti.
+uz_0038	Guruhga xayrixohlik shubhasi bilan jami toʻqqiz yuzta ish ochilgan.
+uz_0039	Shunday ekan, bu ish geografik jihatdan yanada kengaysa ajabmas.
+uz_0040	Nukusgacha yetmish kilometr yoʻl bor.
+uz_0041	Rasmiy Seul tahdidlarni jiddiy qabul qilib, hushyorlik va xavfsizlik chora-tadbirlarini kuchaytirmoqda.
+uz_0042	Koʻp shaharlardagi restoran va mehmonxonalarda isrofgarchilik tabiiy hol.
+uz_0043	Myunxen anjumanida qirqga yaqin davlat rahbarlari hamda salkam yuz mamlakatdan rasmiylar va xavfsizlik ekspertlari qatnashmoqda.
+uz_0044	Sheyn Bauer, jurnalist va fotograf.
+uz_0045	Viloyatlardagi narx-navo Toshkentdan arzonroq.
+uz_0046	Men Toshkent shahri, Sergeli tumani, Gʻafur Gʻulom koʻchasi, oʻttizinchi uyda yashayman.
+uz_0047	Berdyansk port shahar Mariupolga yaqin.
+uz_0048	Karta raqamining oxirgi toʻrt raqami ming yetmish.
+uz_0049	Muhammad Bekjonning ozodlikka chiqqaniga bir oydan oshdi.
+uz_0050	Keyin esa jangni belgilashda gʻirromlik qilishdi.
+uz_0051	Hurmatli Ilhom Ahmedov, arizangiz koʻrib chiqildi.
+uz_0052	Jennifer Dyuk sogʻliq boʻyicha tadqiqotchi.
+uz_0053	Koʻplab davlatlar bugun kosmosni zabt etmoqda.
+uz_0054	Qaror bir oyda yetmish mingdan oshiq shikoyat yigʻgan virtual qabulxona tajribasiga koʻra qabul qilingani taʼkidlanadi.
+uz_0055	Muzokaralar hozir soʻnggi bosqichda.
+uz_0056	Oʻzbekiston Ozarbayjonning hududiy yaxlitligini qoʻllashini bildirgan.
+uz_0057	Masalani tekshirish uchun yuqori martabali hayʼat joʻnatishini bildirdi.
+uz_0058	Gazeta-jurnal, televideniye, radioda ham xuddi shunaqa roʻyxatlar hozirgacha bor.
+uz_0059	Maqsad Oʻzbekistonda hukmron tuzumni agʻdarish.
+uz_0060	Trampning ashaddiy tarafdorlariga bunday cheklovlar maʼqul.
+uz_0061	Jeenbekovning matbuot kotibiga koʻra, prezident yangi saylovdan soʻng isteʼfo beradi.
+uz_0062	Obamaning taklifi Kongressdan ruxsat olsa, nima boʻladi?
+uz_0063	Sevara aka, kechirasiz, dorixona qayerda joylashgan?
+uz_0064	Bugungi kunda Afgʻonistonda tinchlikparvar xalqaro kuchlar yangi qiyinchiliklarga uchramoqda.
+uz_0065	Gʻarb davlatlari saʼy-harakatlariga qaramay, neft narxi oʻsishda davom etmoqda.
+uz_0066	Zavod-fabrikalar ham, ularda mehnat qilayotgan ishchilar ham majburiy mehnatni chetlab oʻta olmaydi.
+uz_0067	Shu paytgacha kashf etilgan sayyoralar Yerga oʻxshamaydi.
+uz_0068	Afsuski, deydi olimlar, koʻpchilik ularni payqamaydi.
+uz_0069	Pitsburgdagi loyiha qariyb yigirma ming odamga taʼsir koʻrsatadi.
+uz_0070	Bryusselda yigirma yetti aʼzo mamlakat tashqi ishlar vazirlari ishtirokida oʻtgan uchrashuv global masshtabda inson huquqlarini himoya qilishga qaratilgan.
+uz_0071	Ushbu mablagʻ Ukraina mudofaasini mustahkamlash, uni qurol-aslaha bilan taʼminlash, shuningdek, ukrainalik qochqinlarning ehtiyojlari uchun sarflanadi.
+uz_0072	Dollar kursi qancha?
+uz_0073	Valiahd shahzoda har ikki jabhada islohotlar qilinishini aytmoqda.
+uz_0074	Karimov boʻladi, boʻlmaydi degan savolning oʻzi nooʻrin.
+uz_0075	Supermarket Nurafshon koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0076	Biroq tanqidchilar nazarida prezident janubda mutlaqo obroʻga, taʼsir kuchiga ega emas.
+uz_0077	Milliy Putin uchun hozirlangan bu sovgʻa qrim-tatarlarni gʻazabga keltirgan.
+uz_0078	Hayot bor-yoʻqligini nima belgilaydi?
+uz_0079	Goʻyo qrim-tatarlar xalq sifatida mutlaq yoʻq.
+uz_0080	Bu ularga nisbatan tazʼyiq koʻrsatilganidan darak beradi.
+uz_0081	Moskva qarashlari esa yumshoqroq ohangda yangramoqda.
+uz_0082	Atmosferaga chiqariladigan issiqxona gazlarining oʻttiz foizi Xitoy hissasiga toʻgʻri keladi.
+uz_0083	Afgʻonistonda kichik biznesni rivojlantirish tashabbuslari davom etmoqda.
+uz_0084	Suhbatdoshlar qirgʻiz-tojik munosabatlarini yanada rivojlantirish mumkin, deydi.
+uz_0085	Hatto qoʻshimcha tarif qoʻyilishi haqida doʻq-poʻpisalar yangragan.
+uz_0086	Oʻzbekiston, sizningcha, qaysi tomonga koʻproq ogʻmoqda?
+uz_0087	Markaz yoshlari Surxondaryo viloyatida oʻtkazilayotgan ijtimoiy, madaniy, maʼrifiy tadbirlarda qatnashmoqda.
+uz_0088	Ana shunday gʻamxoʻr oilalarni topishda Liliyaning oʻzi ham koʻmaklashyapti.
+uz_0089	Uningcha, uch samoviy dinning muqaddas maskanlari joylashgan ulugʻ shaharni qay bir davlat poytaxti deb eʼlon qilishning oʻzi nooʻrin.
+uz_0090	Obama yetakchiligidagi Demokratik partiya, maʼlumki, soʻnggi saylovda magʻlubiyatga uchradi.
+uz_0091	Ijara haqi oyiga besh million soʻm.
+uz_0092	Rasmiy Pekin xorijdagi vakolatxona va kompaniyalarni xushyor boʻlishga undamoqda.
+uz_0093	Aholining kam taʼminlangan qatlamlarini qoʻllab-quvvatlashga oid qoʻshimcha chora-tadbirlar toʻgʻrisida.
+uz_0094	Tibbiy tashxislar buni tasdiqlagan.
+uz_0095	Abdurahmonov bu aybni hech qachon boʻyniga olmagan.
+uz_0096	Shtatlar taʼbiricha, vaqt oz qolyapti.
+uz_0097	Bu unga mintaqada obroʻ keltirishi aniq.
+uz_0098	Bugun havo harorati oʻttiz daraja issiq boʻladi.
+uz_0099	Qrim-tatarlar Rossiyadan tazyiqlarni toʻxtatishni talab qilmoqda.
+uz_0100	Deyvid Xeynes soʻqmoqlar qurishga qiziqadi.
+uz_0101	Isteʼfoga chiqarilgan generalga biror lavozim taklif qilinganmi, yoʻqmi, hozircha nomaʼlum.
+uz_0102	Unga kim boshchilik qiladi va Ukrainani uzoq muddatda qoʻllab-quvvatlash boʻyicha birgalikdagi saʼy-harakatlarni qanday muvofiqlashtiradi?
+uz_0103	Isroilning Gʻazoga qoʻshin kiritish rejasi choʻzilib bormoqda.
+uz_0104	Hujjatga muvofiq, Qozogʻiston qonunlariga xilof maʼlumot tarqatgan xorij ommaviy axborot vositalariga qarshi tergov qoʻzgʻatish mumkin boʻladi.
+uz_0105	Respublikachilar nima uchun Trampdan oʻzini olib qochmoqda?
+uz_0106	Qashqadaryo viloyat koʻmir taʼminoti korxonasi.
+uz_0107	Prezident Mirziyoyevga munosabat qanday?
+uz_0108	Universitet soat toʻqqizdan yigirma ellikgacha ishlaydi.
+uz_0109	Ertaga soat sakkizda uygʻot.
+uz_0110	Ay Veyvey falastinliklar bilan suhbatlar oʻtkazyapti.
+uz_0111	Sudning oʻtgan hafta eʼlon qilingan qaroriga koʻra, mana shu oltmish kun jazo oʻrniga oʻtib, Qahhorov endi ozod.
+uz_0112	Qurmanbek Bakiev tartibsizliklarni uyushtirayotgan shaxslar qattiq jazolanishini maʼlum qilgan boʻlsa-da, mamlakat boʻylab namoyishlar davom etmoqda.
+uz_0113	Xullas, bunday oilalarga davlat gʻamxoʻrlik koʻrsatadi.
+uz_0114	Rahmat.
+uz_0115	Shibirgʻon Juzjon viloyati poytaxti.
+uz_0116	Gʻanixon Mamatxonov, dehqon, jamoatchilikka fargʻonalik huquq himoyachisi, fermerlar manfaati uchun kurashib kelayotgan fuqaro sifatida tanilgan.
+uz_0117	Yevropa davlatlari Obamaga xayrixoh, ammo bu taklifga roʻy-xush bermayapti.
+uz_0118	Shamol esgan tarafda esa Pripyat shaharchasi joylashgan.
+uz_0119	Amerika treningdan oʻtkazgan afgʻon qurolli kuchlari ishonchni oqlay olmayapti.
+uz_0120	Vokzal Gʻafur Gʻulom koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0121	Sanksiyalarni qatʼiy saqlab turibmiz.
+uz_0122	Mamlakat Inqilobiy gvardiyasiga qarshi sanksiyalar qoʻyiladi.
+uz_0123	Ayrim gvardiyachilar afgʻon armiyasini tayyorlash bilan shugʻullanadi.
+uz_0124	Konservativ blogerlar hujjatlar qalbaki, ularni oddiy kompyuterda yaratsa boʻladi, deya daʼvo qilishgan.
+uz_0125	Ibodatxonalar vaqtincha eshigini yopgan.
+uz_0126	Seuldagi uchrashuvdan keyin rasmiy Xitoyga joʻnaydi.
+uz_0127	Xavfsizlikni taʼminlashni mahalliy tizimlarga topshiramiz.
+uz_0128	Referendumning dastlabki natijalari kelasi hafta maʼlum boʻladi.
+uz_0129	Hurmatli Nigora Ismoilova, arizangiz koʻrib chiqildi.
+uz_0130	Politsiya afro-amerikaliklarga nisbatan beshafqat edi.
+uz_0131	Isroil esa guruhga qarshi hujumlarga zoʻr bermoqda.
+uz_0132	Mening ismim Islom.
+uz_0133	Boʻloʻt Temirovning voqeasi ham bunga yaqqol misol.
+uz_0134	Maʼlumki, Qurʼonda ollohning toʻqson toʻqqiz ismi haqida gap boradi.
+uz_0135	Qish mavsumida aholining gazsiz qolishi nafaqat Qoraqalpogʻiston, balki respublikaning barcha viloyatlariga tegishli ahvol.
+uz_0136	Sobiq prezident barcha ayblovlarni inkor etmoqda, soʻnggi sud hayʼatining uni aybdor deb topgan qaroriga apellyatsiya bermoqchi.
+uz_0137	Dunyo boʻylab atmosferaga chiqarilayotgan issiqxona gazlarining toʻrtdan uch qismidan koʻpi ushbu guruh aʼzolari hissasiga toʻgʻri keladi.
+uz_0138	Zarafshon shahrida sakkizinchi maktab qayerda joylashgan?
+uz_0139	Hududda ob-havoning sovuqligi qutqaruv ishlarini qiyinlashtirmoqda.
+uz_0140	Xavfsizlikni taʼminlovchi tizimlar qanchalik salohiyatli?
+uz_0141	Lekin unga kim boshchilik qilgani qorongʻu.
+uz_0142	Sarf-xarajatga berilib, balandparvoz vaʼdalar bermoqda.
+uz_0143	Uning tashabbuslarini quvvatlovchilar haqiqatda qancha?
+uz_0144	Shuningdek, oʻrmon xoʻjaliklarining moddiy-texnik bazasini mustahkamlash darkor.
+uz_0145	Ukrainada navbatdagi prezidentlik saylovlari oʻtkazilmasligi mumkin.
+uz_0146	Kuzatuvchilar tashrif oson kechmasligini taʼkidlamoqda.
+uz_0147	Atambayev daromadlarini yashirganlikda, jinoiy toʻda aʼzolariga qurol tarqatganlikda, lavozimini suiisteʼmol qilganlikda, korrupsiyada ayblanmoqda.
+uz_0148	Bir qop un yuz ellik ming soʻm turadi.
+uz_0149	Polsha va Litva chegarasida migrantlar toʻplangan paytda.
+uz_0150	Fayzulla Isʼhoqov taʼbiricha esa bugungi vaziyat ming toʻqqiz yuz toʻqsoninchi yillarga qaraganda ancha murakkab.
+uz_0151	Oʻzbekistonliklar ochgan bizneslar qanday oʻxshash muammolarga yoʻliqmoqda?
+uz_0152	Lekin nufuz va obroʻsi qanday?
+uz_0153	It hasnʼt happened yet.
+uz_0154	Mijozlarga bepul xizmat koʻrsatuvchi huquqshunoslar, odatda, pro-bono advokatlar deb ataladi.
+uz_0155	Rossiyaning rezolyutsiyaga munosabati har jihatdan pragmatik qaror, deydi ayrim siyosatshunoslar.
+uz_0156	Menga toʻqqiz shisha suv bering.
+uz_0157	Turkmaniston Afgʻonistonga koronavirusni aniqlovchi tibbiy uskunalar joʻnatdi.
+uz_0158	Olimpiya zaxiralari kolleji faoliyatini moliyalashtirish.
+uz_0159	Ovozni balandroq qil.
+uz_0160	Unda ayollarning huquqlari va manfaatlari, jamiyatdagi beqiyos roli, jinsiy tenglik va qonun ustuvorligi madh etiladi.
+uz_0161	Ravshan ikki minginchi yilda tugʻilgan.
+uz_0162	Bir dona tuxum ikki ming soʻm turadi.
+uz_0163	Professor qirgʻiz-turk aloqalarining istiqboli kengligini taʼkidlaydi.
+uz_0164	Shuningdek, jahon boʻylab ozchilikdagi guruhlarga nisbatan diskriminatsiya va kamsitishlar avjida.
+uz_0165	Togʻli Qorabogʻda vaziyat qanday?
+uz_0166	Auksion oʻtkaziladigan joy va vaqt.
+uz_0167	Ertaga soat toʻqqiz nol beshda uygʻot.
+uz_0168	Sinfxonada oʻzaro ishonch haqida dars boʻlyapti.
+uz_0169	Kongressga maxsus komissiya topshiradigan yillik hisobotdagi tavsiyalar deyarli chetga surilgan.
+uz_0170	Maktablarda lotin alifbosida bosilgan darsliklar yetishmaydi.
+uz_0171	Toʻfondan ikki hafta oʻtib, ahvol ancha oʻzgardi.
+uz_0172	Pochta Lutfiy koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0173	Ayrim sharhlovchilarga koʻra, kadrlar sohasida islohot qilishni rejalayotgan Mirziyoyev korrupsiyaga yetaklayotgan mavjud tizimni oʻzgarishsiz qoldirmoqda.
+uz_0174	Kasyanov jamoatchilikni ikkinchi mart kuniga moʻljallangan saylovni boykot qilishga chaqirmoqda.
+uz_0175	Kolumbiya okrugi maxsus komissiya tuzib, referendumni oʻtkazishga tayyorgarlik koʻrmoqda.
+uz_0176	Nega koʻpchilikka qarshi borish kerak?
+uz_0177	Qulagan osmonoʻpar binolardan birida masjid joylashganini koʻpchilik bilmasa kerak.
+uz_0178	Bir oz oʻtib Shohida mashʼum voqeadan xabar topadi.
+uz_0179	Sahnadagi hikoyalar salvadorlik muhojirlarning farzandlari yuzlashayotgan muammolarni aks ettiradi.
+uz_0180	Davlat departamentining shaffoflik doir hisobotida Oʻzbekistondagi vaziyat tahliliga doir noxolislik mavjudmi?
+uz_0181	Menimcha, mintaqada beqarorlikni texnologik ravishda taʼminlash va mazkur beqarorlikdan oʻz maqsadlarida foydalanish uchun ana shu afsona qoʻllab-quvvatlanmoqda.
+uz_0182	Qoʻshni Bangladeshda boshpana topganlar bir millionga yaqinlashgan.
+uz_0183	Bilmadim.
+uz_0184	Manfaatlar oʻsha-oʻsha, bu tushunarli.
+uz_0185	Xalqaro menhat tashkiloti bolalar mehnatini kuzatish boʻyicha muayyan metodologiyaga ega.
+uz_0186	Oʻzbekistonda qishloq xoʻjaligi islohotlari qanday ketyapti?
+uz_0187	Sietl shahar kengashi toʻqqiz aʼzodan iborat.
+uz_0188	Moskva, shuningdek, Ukraina sharqidagi isyonchilarni qoʻllayotganlikda ayblanadi.
+uz_0189	Yevropa Ittifoqi sarhadlar mudofaasi bilan mashgʻul maxsus chegara xizmatini joriy etdi.
+uz_0190	Amerikaliklar oltinchi yanvar voqealaridan dahshatda.
+uz_0191	Jizzaxda kollej oʻquvchisi paxta terish rejasini bajara olmagan.
+uz_0192	Eng yaqin kutubxona qayerda?
+uz_0193	Har bir kompyuterga videokamera oʻrnatilgan.
+uz_0194	Shoirning jami oʻttizdan ziyod sheʼriy majmualari nashrdan chiqqan.
+uz_0195	Vyetnamda bizni yaxshi kutib olishdi.
+uz_0196	Ishsizlikka qarshi kurash, sogʻliqni saqlash tizimini isloh qilish, ijtimoiy yordamni oshirish va federal sarf-xarajatni kamaytirish.
+uz_0197	Iroqning Irbil shahri yaqinidagi qochqinlar lagerida jihodchilarga laʼnatlar aytishmoqda.
+uz_0198	Bir litr yogʻ necha pul?
+uz_0199	Besh daqiqaga taymer qoʻy.
+uz_0200	Undan keyin hukumatda kimni qoʻllab-quvvatlash mumkin?
+uz_0201	Tub aholi yashaydigan hududlar narkomaniya va ichkilikbozlik iskanjasida.
+uz_0202	Muammo shundaki, oʻzini-oʻzi boshqaradigan avtomobilga inson ishona boshlashi kerak.
+uz_0203	Hurmatli Zuhra Toshmatova, arizangiz koʻrib chiqildi.
+uz_0204	Bu davlatda ishsizlik surʼati past, turmush darajasi yuqori boʻlsa-da, aholi oʻsishining ekologik oqibatlari koʻpchilikni tashvishlantiradi.
+uz_0205	Dmitriy Medvedev islohot va sarmoya zaruratini bot-bot taʼkidlab keladi.
+uz_0206	Eng yaqin bozor qayerda?
+uz_0207	Ozarbayjon rahbari Qorabogʻga oʻn toʻqqizinchi sentabrda qoʻshin joʻnatgan edi.
+uz_0208	Urugʻchilik, deylik sizga paxta zavodidan urugʻ beryapti.
+uz_0209	Tolibon boshqaruvidan chetda qolayotgan mintaqa boʻlmish Panjsher vodiysida toliblarga qarshi kuchlar yigʻilmoqda.
+uz_0210	Koʻplab mutaxassislar nazarida dehqonlar koʻknor ekishga majbur, chunki yaxshiroq imkoniyatlar yoʻq.
+uz_0211	Virjiniyaning chekka hududlarida respublikachilar ahvoli yaxshi emas.
+uz_0212	Oʻzbekiston Sogʻliqni saqlash vazirligining bildirishicha, mamlakat choʻchqa grippiga qarshi kurashga tayyor.
+uz_0213	Gap yolgʻiz qashshoqlikda emas, deydi mutaxassislar.
+uz_0214	Baʼzi gospital, tibbiy muassasalarda boʻlgʻusi xodimlar tibbiy tekshiruvdan oʻtadi.
+uz_0215	Imtihon toʻqqizinchi aprelda boʻlib oʻtadi.
+uz_0216	Isroilning hujumi dunyo boʻylab tanqidga uchradi.
+uz_0217	Imkoniyatlari cheklangan shaxslar uchun ixtisoslashtirilgan kasb-hunar maktablari faoliyati toʻgʻrisida.
+uz_0218	Sakkizinchi noyabrda agar yutqazsa, magʻlubiyatni tan oladimi?
+uz_0219	Nihoyat osiyolik aktyorlar Gollivudning ajralmas qismiga aylanyapti, degan qarashlar oʻzini tasdiqladi.
+uz_0220	Orol manzarasi shunday taʼriflanadi.
+uz_0221	Maliki eksport hajmini oshirishni moʻljallamoqda.
+uz_0222	Xulosani maxsus hayʼat koʻrib chiqadi.
+uz_0223	Gbagbo esa taslim boʻlmoqchi emas.
+uz_0224	Doʻkonlar va bozorlarga ham qulf osilgan.
+uz_0225	Oʻquvchilar axborotni internetdan olishni afzal koʻrmoqda.
+uz_0226	Taksi, iltimos, Choshtepa koʻchasidagi vokzal oldiga keling.
+uz_0227	Jumladan bugʻdoy va sabzavotlar.
+uz_0228	Prezidentning safdoshlari takliflarni qoʻllab-quvvatlamoqda.
+uz_0229	Andijon viloyati hayvonot bogʻi.
+uz_0230	Oʻzbeklardan chiqqan sabablar ham koʻrsatilgan bizdagi maʼlumotlarda, odilona va obʼyektiv baho berilgan.
+uz_0231	Ichkaridagi muxolif guruhlarni kimlar boshqaradi?
+uz_0232	Sharhlovchilar deydiki, uygʻurlar xalqaro hamjamiyatdan najot kutmoqda.
+uz_0233	Singapur va Tayvandagi tadqiqotchilar ham kvant texnologiyasini oʻrganishda davom etmoqda.
+uz_0234	Just such great energy.
+uz_0235	Oʻzbekistonda qishloq xoʻjaligi anʼanaviy, uzoq tarixga ega soha.
+uz_0236	Ularga qarshi asab-falaj va xlor gazlari qoʻllangan boʻlishi mumkin.
+uz_0237	Deyvid Luis deydiki, masala nihoyatda murakkab.
+uz_0238	Bir litr yogʻ oʻttiz ming soʻm turadi.
+uz_0239	Bu boʻshliq birinchi navbatda aholining matbuotga nisbatan ishonchsizligi, matbuot imkoniyati hukumat tomonidan cheklangani bilan boʻgliq.
+uz_0240	Belgiya va Lyuksemburgda ham virus yana boʻy choʻzmoqda.
+uz_0241	Suvga choʻkib ketganlar bor.
+uz_0242	Mening ismim Farrux.
+uz_0243	Bolalar, begunoh insonlar shafqatsizlarcha tajovuz, qatl qilingan.
+uz_0244	Medvedev boshchiligidagi Rossiya qanday boʻladi?
+uz_0245	Marhum Virjiniya shtatidagi musulmonlar qabristonida dafn etiladi.
+uz_0246	Chikagodagi ushbu inshoot bugun koronavirusga qarshi kurashda qoʻllanmoqda.
+uz_0247	Barcha oʻn matros sogʻ-salomat ekani aytiladi.
+uz_0248	Albatta, tabiiy, savdogar oʻzining narsasini oʻzi moʻljallagan narxda oʻtkazish kerak.
+uz_0249	Ammo Uilyamsning eʼtirof etishicha, akademiya oʻzgarishlarga muhtoj.
+uz_0250	Bagʻdodning shialar yashaydigan qismida bayram kayfiyati, xursandchilik hukm surmoqda.
+uz_0251	Gamburg shahrida Afgʻoniston turkiylari madaniy federatsiyasi yigʻin oʻtkazdi.
+uz_0252	Toʻgʻri, oxirgi nusxasi emasdir.
+uz_0253	Chikagoda yashovchi vatandoshlar tarkibi rang-barang.
+uz_0254	Afgʻonistonda esa ocharchilik, iqtisodiy yetishmovchilik, ishsizlik, moliyaviy inqiroz hukmron.
+uz_0255	Bugun Mongoliya barqaror demokratiya.
+uz_0256	Ombudsman toʻgʻrisidagi qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar boʻladi.
+uz_0257	Yaʼni xabarning dolzarbligi yoʻqoladi.
+uz_0258	Ammo xalqaro kuchlar oldida hali qilinadigan ishlar koʻp, deydi Kempbel.
+uz_0259	Ilm-fan jamoasi bu kutubxonani mislsiz deb biladi.
+uz_0260	Hukumat, shuningdek, xorijdagi tanqidchilarni nishonga olmoqda.
+uz_0261	Aerodrom Afgʻonistondagi operatsiyada muhim tranzit nuqtasi sanaladi.
+uz_0262	Muxlisa aka, kechirasiz, universitet qayerda joylashgan?
+uz_0263	Tashrif munosabati bilan oʻzbek matbuotida Chovushoʻgʻlining yirik maqolasi ham eʼlon qilindi.
+uz_0264	Yoʻqsillikdan qiynalayotgan mamlakatlarda beqarorlik vujudga kelishi tabiiy hol.
+uz_0265	Koalitsiya taxminicha, faollar pinhona kuzatilgan.
+uz_0266	Bir kilogramm shakar necha pul?
+uz_0267	Mahalladagi doʻkon nega yopilib ketdi?
+uz_0268	Yaʼni yalpi ichki mahsulot ishlab chiqarish koʻrsatkichiga.
+uz_0269	Dmitriy Medvedev prezident boʻlishini hamma biladi.
+uz_0270	Pennsilvaniya universiteti yaqinda bir tadqiqot natijalarini eʼlon qildi.
+uz_0271	Dmitriy Medvedev tashrifi mobaynida ikki tomonlama hamkorlikni kengaytirishga qaratilgan hujjatlar imzolanishi kutilmoqda.
+uz_0272	Baʼzilar qoʻshni Polshaga qochmoqda.
+uz_0273	Mushtlashuvda boshidan jarohatlangan Sobirjon kasalxonaga yotqizilgan.
+uz_0274	Ammo razvedka idoralari maʼlumotni tasdiqlamayapti.
+uz_0275	Yangi prezidentning qasamyod marosimi, yaʼni inauguratsiya yigirmanchi yanvarga belgilangan.
+uz_0276	Yevropa rasmiylarining taʼkidlashicha, tekshiruv shaffoflikni taʼminlash uchun olib borilgan.
+uz_0277	Prezident tinch namoyishlarni eshitishga tayyorligi, isyonchilarga nisbatan shafqatsiz choralar, xususan, ogohlantirishsiz otib tashlash chorasi qoʻllanilishini maʼlum qildi.
+uz_0278	Faqat byudjetdan mablagʻlar sarflanadi xolos.
+uz_0279	Bir dona tuxum necha pul?
+uz_0280	Shuningdek, guruh Turkiya ichkarisidagi isyonchi kurdlarni qoʻllab-quvvatlashda ayblanadi.
+uz_0281	Turar-joylar, bozor va tugʻruqxona zarar koʻrgan.
+uz_0282	Matbuotchilar, jumladan muxbirlar va blogerlar buni doimiy tahdid deya taʼriflaydi.
+uz_0283	Ilhom ikki ming oʻttizinchi yilda tugʻilgan.
+uz_0284	Oʻn minglab namoyishchi Lukashenkoni toʻqqizinchi avgustda oʻtgan saylovlarda ovozlarni soxtalashtirganlikda ayblab, isteʼfoga chaqirmoqda, yangi saylovlar oʻtkazilishini talab qilyapti.
+uz_0285	Choʻchqa goʻshti isteʼmoli borasida hali hech qanday cheklovlar qoʻyilmagan.
+uz_0286	Ertaga soat beshda uygʻot.
+uz_0287	Matbuotida tez-tez koʻrish mumkin.
+uz_0288	Iqlimdagi salbiy oʻzgarishlarni bartaraf etish, atrof-muhitni asrab-avaylash uchun Qozogʻiston ilgʻor texnologiya va zamonaviy imkoniyatlarga tayanadi, deydi hukumat.
+uz_0289	Yulduz ikki ming beshinchi yilda tugʻilgan.
+uz_0290	Ikkinchidan, ularni ishga joylash ham qiyin kechyapti.
+uz_0291	Virjiniya shtatining Sharlotsvil shahridamiz.
+uz_0292	Stoltenberg Yevropa davlatlari mudofaa bobida yaqinroq hamkorlik qilayotganini olqishladi.
+uz_0293	Yigirma sakkiz ming soʻm.
+uz_0294	Shveytsariyadagi muzokaralarda Eronning yadro dasturi boʻyicha dastlabki kelishuvga erishildi.
+uz_0295	Kongressdagi muhokamada ekspertlar Andijon fojiasiga alohida toʻxtaldi.
+uz_0296	Fors koʻrfazidagi eksportyor davlatlarga ham tarqalsa, qimmatchilik krizisdan endi chiqayotgan global iqtisodiyotning beliga tepgan boʻladi.
+uz_0297	Gulchehra aka, kechirasiz, vokzal qayerda joylashgan?
+uz_0298	Bugungi mablagʻni jamiyatimizning qayta qurilishiga sarflaymiz.
+uz_0299	Ukrainaliklar eksport tugul ichki ehtiyojni qondirish muammo boʻlishini bashorat qilmoqda.
+uz_0300	Toʻqson sakkiz ming soʻm.
+uz_0301	Ombudsman tergovning oxirigacha borishiga ishonmaydi.
+uz_0302	Odamlar qashshoqlik, taʼqib va mojarolardan qochmoqda.
+uz_0303	Ayni paytda mazkur jamgʻarmada mingga yaqin yordamga muhtoj insonlarning roʻyxati bor.
+uz_0304	Nomzodlar respublikachilarni nishonga olishda Trampning soʻzlaridan foydalanmoqda.
+uz_0305	Universitet soat sakkizdan yigirma qirqgacha ishlaydi.
+uz_0306	Fojia tagiga yetish uchun xalqaro miqyosda tekshiruv oʻtkazib, Qirgʻizistonga tinchlikparvar kuchlarni kiritish chaqiriqlari tobora balandroq yangramoqda.
+uz_0307	Suv tubidan oltin chiqarishga moʻljallangan gidravlik mexanizmni ixtiro qildi.
+uz_0308	Sayohat mehmonxonasida hisobchi boʻlib ishlagan.
+uz_0309	Assalomu alaykum, men Shoxrux Ahmedov, sizga universitet masalasida qoʻngʻiroq qilyapman.
+uz_0310	Ammo koʻpchilik nomzodlar asosan goʻdaklarni istaydi.
+uz_0311	Chunki, deydi parlament aʼzolari, ferghana.ru fojea haqida noxolis xabarlar tarqatgan.
+uz_0312	Jasur ikki minginchi yilda tugʻilgan.
+uz_0313	Assalomu alaykum, men Sherzod Ismoilov, sizga bogʻcha masalasida qoʻngʻiroq qilyapman.
+uz_0314	Oʻquv kurslari uzrli sabablarga koʻra qoldirgan taqdirda ragʻbatlantirish toʻlovlari toʻxtatilmaydi.
+uz_0315	Shartnoma toʻqqizinchi fevral kuni imzolandi.
+uz_0316	Xalqaro qutqaruv qoʻmitasi maʼlumotiga koʻra, yanvarning dastlabki uch haftasida oʻttiz olti ming qochoq Yevropaga kirgan.
+uz_0317	Britaniyadagi konservativ kuchlar Makronning takliflarini qoʻllab-quvvatlamoqda.
+uz_0318	Kamsitilish bugun jiddiyroq muammo.
+uz_0319	Jefferson Qurʼonni ham ingliz tilida oʻqigan.
+uz_0320	Davriy bosma nashrlarning majburiy nusxalari yuboriladigan muassasa va tashkilotlarning roʻyxatini tasdiqlash toʻgʻrisida.
+uz_0321	Xorijdagi minglab oʻzbekistonliklar charter reyslarga navbat kutmoqda.
+uz_0322	Namozxonlar ibodatlarini tugatgan, lekin politsiyachidan qoʻshimcha mashgʻulot olish uchun kutib oʻtirishibdi.
+uz_0323	Parlament faollashib, masʼuliyatli rol oʻynay oladimi?
+uz_0324	Baydenni quvvatlovchi guruh noanʼanaviy platformalarda ham reklama bermoqda.
+uz_0325	Shaumen hosil mavsumida atrofni quruq koʻrishga oʻrgangan.
+uz_0326	Jons Xopkins universitetida oʻtgan davra suhbatida tadqiqotchilar shu mavzu atrofida fikr yuritdi.
+uz_0327	Patz xonim nazarida Oʻzbekistonning hukumati sinovdan oʻtishi kerak.
+uz_0328	Yevropa rahbarlari chegara xizmati Shengen zonasida xavfsizlikni taʼminlashga yordam beradi degan umidda.
+uz_0329	Oʻttiz uch ming soʻm.
+uz_0330	Qirgʻiziston janubidagi xunrezlikdan Oʻzbekistonga qochib, qochqinlar lagerida boshpana topgan oʻzbeklar oʻtgan hafta vataniga qaytib ketgan edi.
+uz_0331	Pripyat shahri uzra radiatsiya tarqala boshlaydi.
+uz_0332	Qirgʻiz rahbariyati, deydi Makfol, qirgʻin boʻyicha xalqaro tergov oʻtkazish taklifiga ochiq.
+uz_0333	Aniq emas.
+uz_0334	Qoʻmita rahbarlarining asosiy funksional majburiyatlari.
+uz_0335	Ellik daqiqaga taymer qoʻy.
+uz_0336	Vashingtonda keskin bahsu-munozaralar avjiga chiqsa ajabmas.
+uz_0337	Suhrobjon Ismoilov shu sabab ham komissiya bilan ishlash kerak deydi.
+uz_0338	Qirgʻizistonda qiz-juvonlar haq-huquqlarini himoya qiluvchi nohukumat tashkilotlar birlashmasi yoshlar orasida qiz olib qochish koʻrinishini oʻrgangan.
+uz_0339	Qirgʻizistonda referendum tugab, davlat arboblari boshqaruvni mustahkamlashga vaʼda bermoqda.
+uz_0340	Menimcha, rus muxbirlari ancha operativ, faolroq ishlashadi.
+uz_0341	Sinfimizda yigirma nafar oʻquvchi bor.
+uz_0342	Moskva koʻchalarida vatanparvarlik hissini uygʻotuvchi plakatlar oʻrnatildi.
+uz_0343	Bir kilogramm guruch yigirma ming soʻm turadi.
+uz_0344	Davlat ham gʻamxoʻrlik koʻrsatgan.
+uz_0345	Murodga xabar yoz.
+uz_0346	Yangisi texnologik jihatdan mukammalroq boʻladi.
+uz_0347	Jamoatchilikda koronavirusga chalinganlar toʻgʻrisida maʼlumotlarni toʻplab boradigan alternativ platforma yaratilmagan.
+uz_0348	Ammo xorijdan noqonuniy ravishda Amerikadagi saylovlarga mablagʻ yoʻnaltirishni cheklash kerakligi masalasida koʻpchilik hamfikr.
+uz_0349	Lizing obyekti hisoblangan transport vositalarini roʻyxatdan oʻtkazish.
+uz_0350	Jarayonning shaffof ekanini taʼminlash aynan kimning zimmasida?
+uz_0351	Trampning navbatdagi nishoni Xitoy.
+uz_0352	Musiqa qoʻy.
+uz_0353	Eng yaqin poliklinika qayerda?
+uz_0354	Jouns yanvar boshida qasamyod keltiradi.
+uz_0355	People respond very positively.
+uz_0356	Lekin Gazprom, agar xohlasa, mavjud quvurlar orqali koʻproq gaz joʻnatishi mumkin.
+uz_0357	Vashington esa yumshoqroq yondashuvni targʻib qildi.
+uz_0358	Saylovda matbuotning roli beqiyos.
+uz_0359	Yulduz Saidovaning raqami yetmish bir sakkiz yuz ellik oʻn yigirma yetti, yozib oling.
+uz_0360	Hozirda mazkur inshootlarning ahvoli qanday?
+uz_0361	Masjid musulmonlarining aksariyati qrim-tatarlar.
+uz_0362	Voqea butun mamlakatni dahshatga keltirdi, maxfiy xizmatni ham.
+uz_0363	Ular qatorida tuzumga muxolif deb koʻrilgan shaxslar, korrupsiya hollarini fosh etganlar, nozik mavzularni yoritgan jurnalistlar va taqvodorlar.
+uz_0364	Geosiyosiy kuchlar manfaatiga toʻgʻri kelmasligini taʼkidlaydi.
+uz_0365	Ammo Xitoydan kuchli raqobat, xomashyo qimmatlashgani, ishchilarni sugʻurta va pensiya bilan taʼminlash majburiyati daromadning beliga tepdi.
+uz_0366	Ijodkorlar bunga boʻysunishga majbur.
+uz_0367	Jekson nomzodini demokrat qonunchilarning barchasi qoʻllab-quvvatladi.
+uz_0368	Texnik jihozlar, kompyuterlar ham yetarli emas.
+uz_0369	Filmdagi voqealar Xitoy tarixida roʻy bergan ikki qaqshatqich zilzila atrofida aylanadi.
+uz_0370	Albatta, neft qurilmalari oʻrnatilgach, ekolog mutaxassislar eʼtiroz bildirishi tabiiy.
+uz_0371	Qoʻshma Shtatlar razvedka maʼlumotlariga tayanishini taʼkidlaydi.
+uz_0372	Ilhom opa, ertaga dushanba kuni uyda boʻlasizmi?
+uz_0373	Bosqichma-bosqich oʻtkazilayotgani shular jumlasidan.
+uz_0374	Oʻzbekistonda arxeologik yodgorliklarni saqlash borasida soʻnggi yillarda talaygina muammolar tugʻilgan.
+uz_0375	Shu hafta Polshada tezkor javob qaytaruvchi old qoʻshinlar dastlabki mashgʻulotlarni oʻtkazdi.
+uz_0376	Kiyev Moskvani sharqdagi isyonchilarni qoʻllab-quvvatlayotganlikda ayblab keladi.
+uz_0377	Havo kemasini aerodrom boʻyicha harakatlanishini boshqaruvchi dispetcher quyidagilar uchun javobgardir.
+uz_0378	Hurmatli Komil Xolmatov, arizangiz koʻrib chiqildi.
+uz_0379	Professionallar, oliy maʼlumotli, shuningdek ishchi-mehnatkashlar.
+uz_0380	Panjsher vodiysidagi viloyat Tolibonga boʻysunmagan yagona hudud boʻlib qolmoqda.
+uz_0381	Yoqilgʻi narxlari normal edi.
+uz_0382	Ular xavfsizlik idoralari kuzatuvida hamda doʻq-poʻpisalar, jismoniy hujumlarga, ommaviy axborot vositalarida tuhmatga uchramoqda.
+uz_0383	Mutaxassislar inflyatsiyaga qarshi kurash tanazzulga yetaklashi mumkinligi haqida ogohlantirmoqda.
+uz_0384	Bugun xotin-qizlar erkaklar bilan tengma-teng mehnat qiladi, pul topadi, deydi ular.
+uz_0385	Tepadan balandparvoz gaplar koʻp aytilyapti, ammo mamlakatdagi real hayot mutlaqo boshqa.
+uz_0386	Diniy ekstremizm tahdidi qanchalik kuchli?
+uz_0387	Ofatning Xyustondagi kichik bizneslarga taʼsiri ham kam boʻlmadi.
+uz_0388	Ularni parchalab tashlagan maʼqulmi?
+uz_0389	Shila Gvoltni nomzodi oʻtgan yilning avgust oyida eʼlon qilingan.
+uz_0390	Halilzod regional dialogga ham qoʻshilib, Afgʻonistondagi xatti-harakatlar haqida gapirgan.
+uz_0391	Vashingtondagi mashhur Kennedi sanʼat markazi qisman ishga tushdi.
+uz_0392	Afyun savdosidan tushadigan pulga koʻpchilik oila boqadi.
+uz_0393	Partiyalarning platformalari rang-barang ijtimoiy va iqtisodiy dasturlarni olgʻa surgan.
+uz_0394	Inshootga bugungi hujumda yongʻin kelib chiqqan.
+uz_0395	Sport zali Lutfiy koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0396	Gabriella Giffords sogʻliqni saqlash tizimini isloh qilish uchun ovoz bergan.
+uz_0397	Boulder va Dushanbe orasidagi doʻstlik oʻttiz yildan oshiq boy tarixga ega.
+uz_0398	Ularning aksariyati Yevropa davlatlaridan boshpana topdi.
+uz_0399	Pedagog xodimlar uchun yillik uzaytirilgan mehnat taʼtili davomiyligi meʼyorlarini belgilash chora-tadbirlari toʻgʻrisida.
+uz_0400	Ikkinchi iyul kuni ommaviy tartibsizliklarga daʼvat qiluvchi videomurojaat tayyorlab, uni ijtimoiy tarmoqlar orqali tarqatganlikda ayblanmoqda.
+uz_0401	Saylovlarda maʼmuriy resurslarni qoʻllashga yoʻl qoʻymaslik uchun jamoatchilik uyushmalari tuzish tashabbusini suhbatdosh nooʻrin, deb hisoblaydi.
+uz_0402	Burhon Gʻaliun unga rahbarlik qiladi.
+uz_0403	Respublika matbuoti, televideniye va radiolari mavzuni juda cheklangan tarzda yoritmoqda.
+uz_0404	Bugungi kunda, Shengen shartnomasiga qarshi fikr bildirayotgan siyosatdonlar omma orasida obroʻ qozonmoqda.
+uz_0405	Och-nahor boʻlsak ham, bolalarimizni boqib uyda oʻtiribmiz.
+uz_0406	Ulugʻbek Rahmatullayev qoʻshiqlarini qoʻy.
+uz_0407	Person to person opportunities.
+uz_0408	Temuriylar muzeyidagi tadbirda xorijlik diplomatlar, jamoatchilikka taniqli oʻzbek yozuvchilari, shoirlari, yosh tarixchilar ishtirok etgan.
+uz_0409	Men Toshkent shahri, Shayxontohur tumani, Lutfiy koʻchasi, oltmishinchi uyda yashayman.
+uz_0410	Gretsiya, Ispaniyada fuqarolar ishsizlik, mehnatkashlar haq-huquqi poymol etilayotganidan gʻazabda.
+uz_0411	Ilhomga xabar yoz.
+uz_0412	Mutaxassislar taʼbiricha, Qirgʻiziston xalqaro harbiy yordamga muhtoj.
+uz_0413	Xorijdagi uygʻur faollarining jiddiy tanqidlaridan soʻng video oʻchirib tashlangan.
+uz_0414	Gonzalez zavodni yopish kampaniyasiga qoʻshildi.
+uz_0415	Davlat byudjetiga koʻmaklashuvchi dasturlar elakdan oʻtkazilsin.
+uz_0416	Qozogʻistonda rejim oʻzgarishi mumkinmi?
+uz_0417	Yulduzga xabar yoz.
+uz_0418	Madinaga qoʻngʻiroq qil.
+uz_0419	Makkeynga koʻra, muammoga ham diplomatik, ham harbiy, serqirra yechim kerak.
+uz_0420	Texasning Xyuston shahrida yashaydi.
+uz_0421	Venesuelaga birinchi insonparvarlik yordami yetib bordi.
+uz_0422	Nodir opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_0423	Global tarmoqda bu xususda son-sanoqsiz, rang-barang saytlarni topasiz.
+uz_0424	Men Toshkent shahri, Mirzo Ulugʻbek tumani, Mustaqillik koʻchasi, yetmish oltinchi uyda yashayman.
+uz_0425	Advokatura sud-huquq tizimini koʻzgusi.
+uz_0426	Soʻng hukumatlar yalpi ichki mahsulot hajmi haqida bergan rasmiy maʼlumotlarni sunʼiy yoʻldosh orqali olingan tasvirlarga qiyosladi.
+uz_0427	Gʻazodagi bugungi ahvol bizni tashvishga solmay qoʻymaydi.
+uz_0428	Muhojir nazarida Oʻzbekiston rahbari demokratik islohotlar haqida gapirib, xalqaro hamjamiyat tanqidini yengmoqchi.
+uz_0429	Poytaxt Bryusselda qattiq xavfsizlik choralari koʻrilgan.
+uz_0430	Ammo jyuri hayʼati ularni ommaviy qirgʻin qurolini qoʻllashga urinish va fuqaro huquqlariga qarshi fitnada aybdor deb topdi.
+uz_0431	Zarurat tugʻilsa, hujjatlar sud organlariga topshiriladi.
+uz_0432	Matbuotda referendum faqat ijobiy ruhda yoritilgan.
+uz_0433	Noyabrda Kongressga saylanishga umidvor qonunchilar xalqni oʻziga ogʻdirish harakatida.
+uz_0434	Taksi, iltimos, Bunyodkor koʻchasidagi universitet oldiga keling.
+uz_0435	Bozor sust, daromad roʻzgʻorga zoʻrgʻa yetadi.
+uz_0436	Kongressdagi koʻp respublikachilar Ukrainaga qoʻshimcha yordamdan foyda boʻlmasligini aytadi.
+uz_0437	Ayrim namoyishlarni Trampga aloqador guruhlar qoʻllab-quvvatlayapti.
+uz_0438	Otishma, toʻqnashuvlar kuchayar ekan, aholi qopqonga tushib qolganday.
+uz_0439	Peskovning aytishicha, Rossiyaning mudofaa byudjeti yalpi ichki mahsulotning olti butun oʻndan yetti foizini tashkil qiladi.
+uz_0440	Kutubxona Taras Shevchenko koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0441	Merilend universiteti tadqiqotchilari bu maqsadga erishishda koʻmaklashmoqda.
+uz_0442	Rossiyaning noanʼanaviy tarzda bunday talablarni olgʻa surishi baʼzi ekspertlarni taajjubga soldi.
+uz_0443	Ertaga soat besh oʻttizda uygʻot.
+uz_0444	Esposito Jorjtaun universitetida islomdan dars beradi.
+uz_0445	Butun jahon boʻylab investorlar demokrat va respublikachilar oʻrtasidagi achchiq bahsni kuzatib turibdi.
+uz_0446	Bagʻdod referendumni noqonuniy deb atadi.
+uz_0447	Mablagʻ yoʻqsil davlatlarda ochlikka qarshi kurash, qishloq xoʻjaligini rivojlantirishga sarflanadi.
+uz_0448	Qudratli lavozimlarda ayollar ozchilik.
+uz_0449	Menga yetti kilogramm olma bering.
+uz_0450	Bir kilogramm pomidor necha pul?
+uz_0451	Respublikachi nomzodni Tramp qoʻllab-quvvatlayapti.
+uz_0452	Hulkar opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_0453	Nilufar aka, kechirasiz, supermarket qayerda joylashgan?
+uz_0454	Bir kilogramm piyoz necha pul?
+uz_0455	Ammo Turkmaniston koronavirusning bilvosita tahdididan xoli emas.
+uz_0456	Darslar Skype orqali olib boriladi, talabalar soatiga oʻn besh dollar toʻlaydi.
+uz_0457	Butun mintaqa uzra mavhumlik hukmron.
+uz_0458	Propagandaga nega buncha zoʻr bermoqda?
+uz_0459	Ular vatanidagi qashshoqlik hamda jinoiy toʻdalardan qochmoqda.
+uz_0460	Menga toʻqqiz kilogramm goʻsht bering.
+uz_0461	Dilfuza aka, kechirasiz, teatr qayerda joylashgan?
+uz_0462	Qishloq xoʻjaligiga moʻljallangan yerlar quyidagi hollarda konservatsiya qilinadi.
+uz_0463	Botirov hozirda Yevropada, quvgʻinda.
+uz_0464	Uningcha buni genotsid deb taʼriflash oʻrinli.
+uz_0465	Hurmatli Nodir Qosimov, arizangiz koʻrib chiqildi.
+uz_0466	Tadbirkorlik subyekti huquqlarining ustuvorligi prinsipi.
+uz_0467	Mavzu ijtimoiy tarmoqlarda qizgʻin muhokama qilinmoqda.
+uz_0468	Gulchehra aka, kechirasiz, universitet qayerda joylashgan?
+uz_0469	Qonun loyihalari qonun hujjatlarida belgilangan tartibda umumxalq muhokamasiga qoʻyilishi mumkin.
+uz_0470	Yomon demayman, faqat obʼyektiv baho beryapmiz.
+uz_0471	Aholining tirikchiligi, ayniqsa, viloyatlarda, bevosita shu mablagʻga tayanadi.
+uz_0472	Investitsiya, tadbirkorlik uchun turli imtiyozlar vaʼda qilingan.
+uz_0473	Sabab, deya tushuntiradi hukumat, bu sahifalar igʻvo va mish-mish tarqatgan, goʻyoki Xitoyda harbiy toʻntarish boʻladi.
+uz_0474	Mariupol mudofaasi Rossiya armiyasiga ayovsiz qarshilik koʻrsatayotgan ukrain armiyasi timsoliga aylangan.
+uz_0475	Biroq Liviya rasmiy matbuoti bu xabarlar yolgʻon ekanini, hukumatni obroʻsizlantirish uchun uyushtirilgan igʻvo ekanini aytadi.
+uz_0476	Kurd jangchilari ayblovni inkor etyapti.
+uz_0477	Sarf-xarajatlar ham hisobga olingan.
+uz_0478	Xyustonda jiddiy demografik oʻzgarishlar kuzatilmoqda.
+uz_0479	Yevropaning moliyaviy ahvoli beqaror.
+uz_0480	Davlat-xususiy sheriklikni qoʻllab-quvvatlash turlari.
+uz_0481	Guruh Vashingtonda boshpanasiz odamlarga moʻljallangan markazga tashrif buyurdi.
+uz_0482	Hukumat isteʼfosi xalqni qondirishi gumon.
+uz_0483	Men Toshkent shahri, Uchtepa tumani, Bunyodkor koʻchasi, oltmishinchi uyda yashayman.
+uz_0484	Ular, oddiy qilib aytganda, ramsfeldchilar.
+uz_0485	Makgregor bilan uning Toshkentdagi ofisida suhbatlashdik.
+uz_0486	Yahudiylar uchun bu eng koʻhna dargoh.
+uz_0487	Riyod dastlab bu ayblovni rad etib, Qoshiqchi konsullikdan sogʻ-salomat chiqib ketganini aytadi.
+uz_0488	Shu qadar koʻpki, nima qilishni bilmaymiz.
+uz_0489	Oyligim toʻqqiz million soʻm, bu oilaga yetmaydi.
+uz_0490	Faollarga koʻra, namozxonlarga munosabat tobora keskinlashmoqda.
+uz_0491	Fransiya davlat madhiyasi yangradi.
+uz_0492	Taksi, iltimos, Taras Shevchenko koʻchasidagi supermarket oldiga keling.
+uz_0493	Tushunarli.
+uz_0494	Jukovskiy aybga iqror boʻlmagan.
+uz_0495	Koʻrilgan chora-tadbirlar xolislik, shaffoflikni taʼminladi.
+uz_0496	Hech qanday xursandchilik unga yoqmaydi ochigʻi.
+uz_0497	Boshpanaga murojaat qilgan shaxs kim?
+uz_0498	Mamlakatda tarqoqlik, ishonchsizlik kuchli.
+uz_0499	Tanqidlarni yumshatish uchun Rossiyaga nisbatan qattiqroq koʻrinishga harakat qildimi?
+uz_0500	Koronavirus yuzasidan kelishmovchiliklar avjga chiqqan payt.
+uz_0501	Avtoritar rejimlar, shuningdek, ekstremist toʻdalar mustaqil manbalarga bosimni oshirmoqda.
+uz_0502	Demokratlar bunga qatʼiyan qarshi.
+uz_0503	Amerika yalpi ichki mahsulotining oʻn yetti foizi sogʻliqni saqlashga sarflanadi.
+uz_0504	Uning aytishicha, ayniqsa Afrika qitʼasida bolalar koʻproq madadga muhtoj.
+uz_0505	Charxpalak daryo suvi, zarurat tugʻilganda esa, quyosh batareyalari yordamida aylanadi.
+uz_0506	Venesuela ham Tramp maʼmuriyati uchun boshogʻriq boʻlishda davom etyapti.
+uz_0507	Nomzodlarning hujjatlari saqlanishi uchun ishchi guruh rahbari masʼul hisoblanadi.
+uz_0508	Tartibsizlik, qonunsizlik, shafqatsizlik, masʼuliyatsizlik bu jamiyatda normal holat.
+uz_0509	Jamiyatda ishsizlik, korrupsiya, taʼqiblar hukmron.
+uz_0510	Xalqning turmushini yaxshilash, dehqonga yordam berish kerak, afyunga qarshi kurashning eng maʼqul yoʻli shu, deydi u.
+uz_0511	Ayrim saudiya rasmiylari mintaqadagi inqirozni allaqachon sunniy-shia muammosi sifatida koʻrsatmoqda.
+uz_0512	Jurnalistlar qoʻlga kiritgan maʼlumotlarga koʻra, gap mahbuslarni sunʼiy choʻktirish va ogʻziga suv quyish haqida ketmoqda.
+uz_0513	Geografik obyektlarga doir ayrim munosabatlarni tartibga solish chora-tadbirlari toʻgʻrisida.
+uz_0514	Narxning oshishiga muqobil yonilgʻi sababchi emas deydi.
+uz_0515	Xavf-xatarga qarshi qanday chora-tadbirlar amalga oshirilyapti?
+uz_0516	Misrda Suvaysh kanalining kengaytirilgan loyihasi foydalanishga topshirildi.
+uz_0517	Putinning taʼkidlashicha, Ukrainada xunrezlikni darhol toʻxtatish kerak.
+uz_0518	Islom opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_0519	Gʻarbdan saboq olmoqchi boʻlsangiz, bilingki, oʻzgarish uchun kurash toʻxtamaydi.
+uz_0520	Assalomu alaykum, men Zuhra Abdullayeva, sizga bogʻcha masalasida qoʻngʻiroq qilyapman.
+uz_0521	Buni qarangki, uch yilga moʻljallangan har ikki vosita haligacha parvoz qilmoqda.
+uz_0522	Ular afgʻon-Pokiston chegara hududlarida yashiringan.
+uz_0523	Vitse-prezident vazifalarini aʼlo bajaryapti.
+uz_0524	Tashqi dunyoga ochilishdan toʻxtamasdan, xalqaro hamkorlikni kuchaytirib, respublika oʻziga nisbatan ishonchni ham mustahkamlaydi, deydi Boyer.
+uz_0525	Rozenblum bugungi vaziyatni qanday baholaydi?
+uz_0526	Qoʻshma Shtatlar maxfiy xizmat toʻplagan maʼlumotlarni bu agentlikka topshirgan edi.
+uz_0527	Yoʻq, kerak emas.
+uz_0528	Ogʻzaki ariza bevosita sud majlisining bayonnomasida koʻrsatiladi.
+uz_0529	Vashingtonning Misr hukumatiga soʻzi oʻtadimi?
+uz_0530	Jamoatchilikka afv tartibi haqida qisqa izoh berilgan.
+uz_0531	Aytish kerak, sulhni Filippindagi barcha isyonkor guruhlar tan olganicha yoʻq.
+uz_0532	Millionlab aholi boshpanasiz, och-nahor, qashshoq, suv va dori-darmonsiz, tibbiy xizmatga muhtoj, deya tasvirlaydi tashkilot oʻz hisobotlarida.
+uz_0533	Kim boshqani takfiriy deyishi mumkin?
+uz_0534	Shuningdek, qandaydir sababga koʻra koʻpgina yuqori lavozimlarga odamlarni tayinlash sekin kechyapti.
+uz_0535	Shunisi aniqki, Suvaysh yopilsa, transport xarajatlari osmonga chiqadi.
+uz_0536	Menga uch kilogramm goʻsht bering.
+uz_0537	Telefonda ham intervyular qilinadi.
+uz_0538	Tahlilchilar nazarida Hindiston hujjatga tegmaydi.
+uz_0539	Guvohlardan biri shialar peshvosi Muqtada al-Sadrning nomini aytib hayqirgan.
+uz_0540	Mablagʻning qolgan qismi ilmiy tadqiqotlarni qoʻllab-quvvatlashga sarflanadi.
+uz_0541	Bogʻcha Bunyodkor koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0542	Shunda izquvar jurnalist yakkalanib qolmaydi.
+uz_0543	Greg Eduards nasha isteʼmoliga qarshi tashkilot asoschisi.
+uz_0544	Radio muxolifat oʻrtasidagi ixtilofga barham bermoqchi.
+uz_0545	Isyonchilarga qarshi janglar shiddatli kechyapti.
+uz_0546	Yana bir marta ayting.
+uz_0547	Karnegi jamgʻarmasidagi nutqida u zamonaviy tahdid manbalariga toʻxtalib, ularning global miqyosda ekani hammamizni birdek dahshatga solishi kerak, dedi.
+uz_0548	Kounterpart Oʻzbekistondagi mahalliy xodimlari kelajagidan ham xavotirda.
+uz_0549	Yuklar aeroport va omborxonalarda navbat kutmoqda.
+uz_0550	Zaporojyedagi atom stansiyasi oʻqqa tutildi.
+uz_0551	Uells xonim unga hamroh.
+uz_0552	Qariyb ming uch yuzta mehmonxona sotuvga qoʻyilgan.
+uz_0553	Sherali Joʻrayev qoʻshiqlarini qoʻy.
+uz_0554	Menga toʻqqiz qop un bering.
+uz_0555	Vashingtonda namoyishchilar qarshisiga elchixonadan hech kim chiqmadi.
+uz_0556	Prezident Jeenbekov ularning liderlarini muzokaraga chaqirgan.
+uz_0557	Taʼqibdan qochgan rohinjalar bugungi kunda Bangladeshdagi gavjum lagerlarda yashaydi.
+uz_0558	Dorixona Muqimiy koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0559	Harbiylarimizni tezroq tayyorlash kerak.
+uz_0560	Prezident Tramp nimada ayblanmoqda?
+uz_0561	Bu kimningdir katta sxemasi.
+uz_0562	Eng yaqin aeroport qayerda?
+uz_0563	Menga toʻqqiz kilogramm pomidor bering.
+uz_0564	Yuz mingdan ziyodi isyonchilar nazoratidagi hududlardan Mariupolga qochgan.
+uz_0565	Mahkumlar Kongressga saylana oladimi?
+uz_0566	Sababsiz masʼuliyatsizlik va beparvolik natijasi edi.
+uz_0567	Hamjihatlik va barqarorlikni taʼminlashda jurnalistlarning roli beqiyos.
+uz_0568	Ayrim holatlarda, hatto tinchlikparvar askarlarga ehtiyoj seziladi, deydi tahlilchi.
+uz_0569	Hududning aksar qismiga maxsus qoʻriqxona maqomi berilgan.
+uz_0570	Mutaxassislar hozir soʻnggi sinovlarni oʻtkazyapti.
+uz_0571	Omma kayfiyatidan boxabar demokratlar muxolifat bilan hamjihatlikka zoʻr bermoqda.
+uz_0572	Toʻy sakkizinchi dekabr kuni, payshanba boʻladi.
+uz_0573	Assalomu alaykum, men Farrux Saidov, sizga supermarket masalasida qoʻngʻiroq qilyapman.
+uz_0574	Putin esa buning aksi, deydi Makfol.
+uz_0575	Payshanba kuni esa vitse-prezidentlikka nomzodlar ilk bor yuzma-yuz bellashadi.
+uz_0576	Irqiy tengsizlik hukmron paytlarda afro-amerikaliklar uchun faqat alohida joylar ajratilar edi.
+uz_0577	Vashingtonga tashrif rejada yoʻq.
+uz_0578	Biz bu uyga ikki minginchi yilda koʻchib kelganmiz.
+uz_0579	Lekin Oʻzbekistonda iqtisod rivojlanishiga nisbatan xavfning kuchliligi bunga toʻsqinlik qiladi.
+uz_0580	Juftlik poytaxt Vashingtonda nikohdan oʻtadi.
+uz_0581	Taksi, iltimos, Bunyodkor koʻchasidagi kutubxona oldiga keling.
+uz_0582	Mamlakatning eng katta ikki muxolif partiyasi prezidentlik uchun oʻninchi avgustda boʻlib oʻtadigan saylovda Ehsonoʻgʻli nomzodini qoʻllab-quvvatlamoqda.
+uz_0583	Yevropa tariflardan vaqtincha mustasno.
+uz_0584	Razvedka Boshqarmasining sobiq agenti.
+uz_0585	Uilyams Afgʻonistondagi missiya muvaffaqiyatli amalga oshganiga ishonadi.
+uz_0586	Prezident administratsiyasi rahbari yangilandi.
+uz_0587	Koʻknor eksporti bu mamlakatda daromadbop biznes.
+uz_0588	Hind okeani ostidagi zilzila natijasida vujudga kelgan qudratli toʻlqinlar, yaʼni tsunamidan zarar koʻrgan janubiy-sharqiy Osiyo mamlakatlariga insonparvarlik yordami berilmoqda.
+uz_0589	Oliy Majlis aʼzolari nima qilayapti?
+uz_0590	Depozit shartnomalari toʻgʻrisidagi maʼlumotlar.
+uz_0591	Kongressdagi respublikachilar prezidentni moliyaviy masʼuliyatsizlikda ayblab, u taklif qilayotgan byudjet kamomadni yanada oshiradi deydi.
+uz_0592	Zaporojye front chizigʻida joylashgani jiddiy xavfsizlik choralari koʻrishni talab etadi.
+uz_0593	Ular buni suiisteʼmol qilyapti.
+uz_0594	Turkiyzabon davlatlar parlament assambleyasining uchinchi majlisi Qirgʻizistonda oʻtishi kutilmoqda.
+uz_0595	Manhettenda oʻz eshiklarini ochgan yangi moʻjaz restoran sal boshqacha.
+uz_0596	Ekspertlar Vashingtonning koalitsiya tuzish rejasini qoʻllab-quvvatlamoqda.
+uz_0597	Kempbell boshqa davlatlardan misol keltiradi.
+uz_0598	Pxenyan iqtisodiy imtiyozlar kutmoqda.
+uz_0599	Gazprom, oʻz navbatida, shartnoma boʻyicha olgan majburiyatlarini bajarayotganini taʼkidlaydi.
+uz_0600	Oʻsimlik dunyosi obyektlarining davlat kadastri maʼlumotlari davlat tilida lotin alifbosida shakllantiriladi.
+uz_0601	Bir kilogramm goʻsht necha pul?
+uz_0602	Qonunchilikda normativ-huquqiy hujjatlar loyihalarini huquqiy ekspertizadan oʻtkazishning boshqa muddatlari belgilanishi mumkin.
+uz_0603	Taksi, iltimos, Gʻafur Gʻulom koʻchasidagi vokzal oldiga keling.
+uz_0604	Ammo soʻnggi haftalarda afgʻon xavfsizlik kuchlariga qarshi hujumlar koʻpaygan.
+uz_0605	Assalomu alaykum, men Shoxrux Rahimov, sizga poliklinika masalasida qoʻngʻiroq qilyapman.
+uz_0606	Konservativ tahlilchilar Kongressni mablagʻ qanday sarflanishini diqqat bilan kuzatishga chaqirmoqda.
+uz_0607	Snayperlar aholini nishonga olgan.
+uz_0608	Eng yaqin masjid qayerda?
+uz_0609	Huquqiy ekspertiza doirasida normativ-huquqiy hujjatlar loyihalarining korrupsiyaga qarshi ekspertizasi.
+uz_0610	Shoxrux aka, kechirasiz, kutubxona qayerda joylashgan?
+uz_0611	Tabiiyki, kelajakda muammolar boʻladi, toʻgʻrimi?
+uz_0612	Men Toshkent shahri, Shayxontohur tumani, Mustaqillik koʻchasi, oltmishinchi uyda yashayman.
+uz_0613	Respublikachilar saylovda yutsa, taʼminot zanjirlarini mustahkamlashni, koronavirus kelib chiqishini qattiqroq tekshirishni vaʼda qilgan.
+uz_0614	Oʻzbekistonni iloji boricha yaqindan kashf etmoqchiman.
+uz_0615	Zelenskiyning Kongressga tashrifi koʻp ovoza qilinmadi.
+uz_0616	Ahmadzoy Tolibon nazorati ostida emasligidan mamnun.
+uz_0617	Qarabsizki, atmosferaga chiqadigan karbonad angidrid ham kamaydi.
+uz_0618	Bolam toʻqqiz yoshda, maktabga boradi.
+uz_0619	Bu jamgʻarmalar madaniyatni, taʼlimni rivojlantirishga sarflanadi.
+uz_0620	Uni ochiqchasiga savolga tutishga ichkarida hech kimning haddi sigʻmaydi.
+uz_0621	Radikal ruhdagi, ektremistik, Gʻarbga qarshi kayfiyat soʻnmagan.
+uz_0622	Xorijga sarmoya yotqizish katta surʼatlar bilan oʻsmoqda.
+uz_0623	Uttara ham, Gbagbo ham xalqni tinchlanishga, qurolni tashlashga undamoqda.
+uz_0624	Mening ismim Javohir.
+uz_0625	Tanazzulga uchrab, yalpi ishlab chiqarish hajmi deyarli toʻrt foizga qisqargan.
+uz_0626	Xoʻsh, diplomat nimalarni koʻzlamoqda?
+uz_0627	Muzeydan Qurʼon nusxalari ham oʻrin olgan.
+uz_0628	Talabnoma xoʻjalik yurituvchi subyektning rahbari yoki rahbarning oʻrinbosari tomonidan imzolanadi.
+uz_0629	Ammo bu mashhurlik rasmiylarning eʼtiborini tortdi.
+uz_0630	Muhojir bu mablagʻga qoʻshib, uyga joʻnatishi, oilasini boqishi mumkin.
+uz_0631	Isteʼfodagi admiral nazarida, Xitoyning rivojlanishi dunyoni shakllantirishda katta rol oʻynaydi.
+uz_0632	Menga sakkiz litr yogʻ bering.
+uz_0633	Ichkilikbozlik yoki boshqa nomaqbul ishlarni qilish bizga toʻgʻri kelmaydi.
+uz_0634	Hurmatli Yulduz Ismoilova, arizangiz koʻrib chiqildi.
+uz_0635	Uilson shaharchasida saylovga tayyorgarlik avjida.
+uz_0636	Qirgʻizistonda prezident saylovlari arafasida matbuot erkinligi dolzarb mavzu.
+uz_0637	Shoʻrolar paytida kutubxonalar butunlay davlat tomonidan taʼminlangan.
+uz_0638	Abdullaga qoʻngʻiroq qil.
+uz_0639	Bir litr yogʻ yigirma ming soʻm turadi.
+uz_0640	Biroq masala mablagʻ va investitsiyaga boʻgliq.
+uz_0641	Sochganlikda aybdor deb topgan.
+uz_0642	Qaysi davlat xalqaro hamjamiyatning bir qismi boʻlishga, obroʻ-eʼtiborga ega boʻlishga intilmaydi deysiz.
+uz_0643	Ashraf Gʻani prezidentlikka saylansa, qashshoqlikka qarshi kurashni kuchaytirib, boshqaruvni mustahkamlashga vaʼda bermoqda.
+uz_0644	Tadbirkorlik faoliyatini qoʻllab-quvvatlash jamgʻarmasi yordamni oshiradi.
+uz_0645	Bugungacha toʻqqiz bosqichda uchrashuvlar oʻtkazilgan.
+uz_0646	Bu mablagʻni savodxonlik loyihalari va kitob nashr qilish uchun sarflagan.
+uz_0647	Shuningdek, memorandum rasmiylarga sunʼiy idrok texnologiyalarini global miqyosda barqaror va xavfsiz tarzda qoʻllash uchun xalqaro hamkorlikning ham muhim ekanligini taʼkidlaydi.
+uz_0648	Har kecha Qurʼondan bir pora oʻqiymiz.
+uz_0649	Bugungi saylovda ham Tramp ochiq qoʻllab-quvvatlagan koʻplab nomzodlar qatnashyapti.
+uz_0650	Qoʻshnilariga qaraganda tezroq rivojlanmoqda.
+uz_0651	Pxenyanga qarshi propagandani toʻxtatgan.
+uz_0652	Mashgʻulotlarda olti mingdan ortiq askar qatnashyapti.
+uz_0653	Siyosatshunos nazarida, zikr qilingan harbiy inshootlarning strategik ahamiyatini hisobga olganda, Moskva ularning yopilishiga osonlikcha imkon bermaydi.
+uz_0654	Nafaqat taom, balki oshxona jihozlari ham yetishmayapti.
+uz_0655	Yadroviy tahdid, Zaporojyedagi atom stansiyasi bilan bogʻliq taranglik bu hafta oliy darajadagi uchrashuvda muhokama qilindi.
+uz_0656	Ozarbayjon esa quruqlikdagi yoʻl gumanitar yuklar, favqulodda vaziyatlar xizmatlari va tinchlikparvar kuchlar uchun ochiqligini aytmoqda.
+uz_0657	Koʻpchilikni ilojsizlik, umidsizlik qiynaydi.
+uz_0658	Konditsionerni oʻn toʻqqiz darajaga qoʻy.
+uz_0659	Matbuot xizmati va reklama shuʼbasi.
+uz_0660	F-oʻn olti rusumidagi qiruvchi samolyot uchuvchisi.
+uz_0661	Nazarimda, respublikachi daʼvogarlardan koʻpi Trampdan qoʻrqadi.
+uz_0662	Rahbariyat nazarida gʻalayon ajnabiy kuchlarning provokatsiyasi.
+uz_0663	Murodga qoʻngʻiroq qil.
+uz_0664	Gorbachyov Amerikaga dushman sifatida qaramagan.
+uz_0665	Shuning uchun u chet ellik investorlarga umid qilgandan koʻra, xorijga borib tajriba oʻrgangan afzalroq degan fikrda.
+uz_0666	Respublika harbiy jihatdan qanchalik kuchli?
+uz_0667	Huquqshunos, xalqaro xavfsizlik boʻyicha mutaxassis.
+uz_0668	Parijdagi anjuman ishtirokchilari koʻtarinki kayfiyatda.
+uz_0669	Petreus maxfiy axborotni oshkor qilgan emasman, deb keladi.
+uz_0670	Kim?
+uz_0671	Bu ibodatxonani Ibrohim paygʻambar qurgan deyishadi.
+uz_0672	Birimqulov deydiki, Oʻzbekiston bilan anʼanaviy aloqalar tiklangani ahamiyatli koʻrinish.
+uz_0673	Ayrim tarixchilar fikricha bahsli monumentlar muzeyga koʻchirilgani maʼqul.
+uz_0674	Soatni och.
+uz_0675	Oʻzbekiston xalqaro hamjamiyat tavsiyalariga qanchalik tayanmoqda?
+uz_0676	Qarangki, hujumlarda unga uncha zarar yetmadi.
+uz_0677	Nega bu hududda qurolli toʻqnashuvlar tez-tez sodir boʻlmoqda?
+uz_0678	Roʻzgʻor tebratishga qiynalayotgan oilalar farzandlarini xususiy maktabga qoʻya olmaydi.
+uz_0679	Xamas yetakchilari esa jangni uzoqroq davom ettirishga tayyor ekanliklarini aytdi.
+uz_0680	Menga uch kilogramm piyoz bering.
+uz_0681	Mablagʻ federal hukumat byudjetidan keladi.
+uz_0682	Bir kilogramm goʻsht toʻqson ming soʻm turadi.
+uz_0683	Ozodbek Nazarbekov qoʻshiqlarini qoʻy.
+uz_0684	Uning oila aʼzolari fojiadan chuqur taassufda.
+uz_0685	Vokzal soat toʻqqiz ellikdan yigirmagacha ishlaydi.
+uz_0686	Ekspert Kavkazga alohida toʻxtaladi.
+uz_0687	Ukrainaliklarning baʼzilari sayyohlik vizasiga hujjat topshirgan, biroq immigratsiya masalalari bilan shugʻullanuvchi huquqshunoslarga koʻra, bu qonunga xilofdir.
+uz_0688	Lekin hukumat doirasidagi siyosatshunoslar bunday ittifoqqa shubha bilan qarashmoqda.
+uz_0689	Nisbatan barqaror boy davlatlar bu qopqonga tushmasligi lozim, deydi Rays.
+uz_0690	Yulduz opa, ertaga seshanba kuni uyda boʻlasizmi?
+uz_0691	Qirgʻiziston janubida yozda roʻy bergan fojeadan soʻng xalqaro tashkilotlar jabrdiydalarga insonparvarlik yordami yetkazib, turmushni yaxshilashga koʻmaklashmoqda.
+uz_0692	Muzeyda koʻhna sanʼat asarlari bor.
+uz_0693	Soqʼliqni saqlash sifatining pastligi va iqtisodiy qiyinchiliklar ostida xalq qiynalyapti, deydi tahlilchi.
+uz_0694	Poraxoʻrlik, korrupsiya koʻpaygan avjida.
+uz_0695	Men Toshkent shahri, Uchtepa tumani, Mustaqillik koʻchasi, oltmish sakkizinchi uyda yashayman.
+uz_0696	Ikkinchidan, muxolifat yetakchilari orasida ham mahalliychilik bor.
+uz_0697	Myanma gʻarbidagi Rakxayn shtatida armiya oʻtkazgan amaliyot natijasida roxinjalik musulmonlarning oʻz uylariga qaytishiga umid yoʻqoldi.
+uz_0698	Harpers Ferri yozda gavjum.
+uz_0699	Respublika partiyasi mavqeini mustahkamladi.
+uz_0700	Isroil vazirlar mahkamasi kelishuvni seshanba oqshom tasdiqladi.
+uz_0701	Qochqinlar taqdiri qanday kechdi?
+uz_0702	Rossiyada podsho agʻdarilib, bolsheviklar inqilob qilganiga bu yil bir asr toʻladi.
+uz_0703	Bugun isteʼmolchilarning oʻziga ishonchi baland, qoʻrqmasdan xarajat qilishyapti.
+uz_0704	Inqilobiy Gvardiya oʻz mavqeini mustahkamlashda davom etmoqda.
+uz_0705	Feruza aka, kechirasiz, supermarket qayerda joylashgan?
+uz_0706	Bir-birimizdan bojxona tariflari olmaymiz.
+uz_0707	Bu qalloblik natijasida Qahhorov ikki ming yetti yilda taxminan olti yuz ming dollar daromad qilgan.
+uz_0708	Nangarhor viloyati afyun manbai boʻlib kelgan.
+uz_0709	Referendumga nisbatan norozilik bildirgan muxolifatdagi Sotsial-demokratlar partiyasi tadbirda qatnashmoqchi emas.
+uz_0710	Minnesota shtatida ham oʻxshash fojianing telefonga tushirilgan videosi ijtimoiy tarmoqlarga qoʻyilgach, norozilik namoyishlari avj oldi.
+uz_0711	Ular bilan Skype orqali oʻtkazilgan suhbatni quyida tomosha qiling.
+uz_0712	Qayerda?
+uz_0713	Anjumanda Afgʻonistondagi ahvolni barqarorlashtirish rejasi taqdim etilgan.
+uz_0714	Assalomu alaykum, men Hulkar Jurayeva, sizga teatr masalasida qoʻngʻiroq qilyapman.
+uz_0715	Uchrashuv soat sakkizda boshlanadi.
+uz_0716	Albatta, mumkin.
+uz_0717	Muxolifat matbuotga chiqa oladimi?
+uz_0718	Hududda ozchilik ruslar tahqirlanmoqda, deya izohlaydi Moskva oʻz qarorini.
+uz_0719	Ellik uch ming soʻm.
+uz_0720	Xalqaro hamjamiyatdan kelayotgan chaqiriqlar javobsiz qolayapti.
+uz_0721	Karta raqamining oxirgi toʻrt raqami ming sakkiz.
+uz_0722	Ushbu hol koalitsiya faoliyatiga taʼsir qiladimi?
+uz_0723	Korrupsiya negizida odamlarning masʼuliyat va javobgarlikdan qochishi yotibdi.
+uz_0724	Kirim hujjati bir nusxada tayyorlanadi.
+uz_0725	Gazetalarning ham byudjeti qisqarib bormoqda.
+uz_0726	Sanoat loyihalarini moliyaviy qoʻllab-quvvatlash ishlarini izchil davom ettirish boʻyicha qoʻshimcha chora-tadbirlar toʻgʻrisida.
+uz_0727	But Iʼm talking about students, about professionals, about training programs, about non-governmental organizations.
+uz_0728	Bir kilogramm olma necha pul?
+uz_0729	Davlat departamenti shov-shuvga hojat yoʻq, deb hisoblaydi.
+uz_0730	Deylik, qurol-aslaha, zirxli mashina, vertolyotlar, texnika yetarlimi?
+uz_0731	Chunki isteʼmolchi zaryadlash shoxobchalari boʻlmasa, elektromobillarni sotib olmaydi.
+uz_0732	Lekin choychilar hozir respublikachilarning tarafdorlarini oʻziga ogʻdira boshlagan.
+uz_0733	Moskva maqsad doʻq-poʻpisa ekanini rad etadi.
+uz_0734	Xavfsizlik choralarini roʻkach qilishmoqda, deydi fuqarolar.
+uz_0735	Petreusning aytishicha, hozirgi muvaffaqiyatlar nozik, ahvol esa qaltis.
+uz_0736	Nima darhol toʻxtatilishi kerak?
+uz_0737	Prezident oppozitsiya yurt ichkarisida shakllanishi lozimligini taʼkidlagan.
+uz_0738	Hech qaysisi ruscha gapirmaydi.
+uz_0739	Ravshan Jurayevning raqami toʻqson sakkiz yuz ellik yetmish yetti qirq uch, yozib oling.
+uz_0740	Xavfsizlikni taʼminlash dolzarb masala.
+uz_0741	Oliy sudyalar Obama toʻrt milliondan ziyod hujjatsiz immigrantni deportatsiyadan qutqarib ishlashga imkon berishda vakolatini suiisteʼmol qilganmi, yoʻqmi, oʻrganib xulosa chiqaradi.
+uz_0742	Yozuvchi qoʻshimcha ravishda oʻtkazilayotgan shu tekshiruvning xulosalarini ham kutyapti.
+uz_0743	Qidiruv-qutqaruv ishlariga halal bermaslik uchun safar rejasi poytaxt aerportida uchrashuvlar bilan chegaralangan.
+uz_0744	Jihodchilar bilan avvalroq Gamburg aeroportida farroshlik qilib yurgan paytlari tanishgan.
+uz_0745	Lyudmila sharqiy hududlarning Ukrainadan ajralib chiqishini qoʻllab-quvvatlamadi.
+uz_0746	Menga toʻqqiz kilogramm shakar bering.
+uz_0747	Qochqinlarga tibbiy, ijtimoiy xizmatlar koʻrsatilmoqda.
+uz_0748	Pandemiya boshlanganidan buyon aviakompaniyalar tanazzulda.
+uz_0749	Klub yigʻilishlari jahon moliya markazi Manhettenda oʻtadi.
+uz_0750	Tinchgina axborot texnologiyalari sohasida ishlamoqchi.
+uz_0751	Okrug kengashi ham qisman byudjet ajratadi.
+uz_0752	Xegset daʼvogarga oʻzaro kelishuv asosida pul toʻlaganini aytadi.
+uz_0753	Avtokratik hukumatlar, qashshoqlik va korrupsiya hukm surayotgan hududda islomiy ekstremizmning tarqalish xavfi ham tashvishga molik.
+uz_0754	Uni tarix axlat qutisiga isteʼfoga chiqaramiz.
+uz_0755	Bir qop un necha pul?
+uz_0756	Erdoʻgan kurd manfaatlarini himoya qiluvchi Xalq demokratik partiyasidan tashqari barcha muxolif guruhlar rahbarlarini tadbirga taklif etdi.
+uz_0757	Gruziya beqarorlikdan qochishni xohlaydi.
+uz_0758	Qorabogʻda yashovchi odamlar, millatidan qatʼi nazar, Ozarbayjon fuqarolari.
+uz_0759	Qurgʻoqchilik sabzavot yetishtirishga imkon bermaydi.
+uz_0760	Aksariyat davlatlar konferensiyaga yetakchi diplomatlarini joʻnatgan.
+uz_0761	Yaʼni muxbirlarni sudda maxfiy manbalarni oshkor qilishdan himoyalovchi qonun.
+uz_0762	Voqea afgʻon-Pokiston chegarasida roʻy bergan.
+uz_0763	Masalan, deydi tahlilchilar, Ozarbayjonda avtoritar rahbar hukmron.
+uz_0764	Avtonom oʻlkada bugundan favqulodda holat hukmron.
+uz_0765	Bolsonaru iqtisodiyotni inqirozdan saqlash maqsadida karantinga tezroq chek qoʻymoqchi.
+uz_0766	Muzqaymoq doʻkoni daromadli biznesga aylanishini istaydi.
+uz_0767	Oʻtkazilgan soliq tekshiruvlari natijalari.
+uz_0768	Dovutoʻgʻli Yevropa bilan qochqinlar boʻyicha erishilgan kelishuvning taʼsischisi va uning ijrosini taʼminlab kelayotgan arboblardan edi.
+uz_0769	Men Toshkent shahri, Chilonzor tumani, Taras Shevchenko koʻchasi, ikkinchi uyda yashayman.
+uz_0770	Yilning ilk oyida, prezidentlik saylovi va umumxalq referendumi oʻtkazildi.
+uz_0771	Barcha zarur maʼlumot kompyuterda, elektron shaklda saqlanadi.
+uz_0772	Koʻproq mablagʻ, koʻproq eʼtibor?
+uz_0773	Bekjon ozod etilishini mamlakatda hokimiyat oʻzgarishi bilan bogʻliq, deb hisoblaydi.
+uz_0774	Mehmondoʻstlik boshqa, ochilish boshqa, toʻgʻrimi?
+uz_0775	Qonun loyihasini muxolif respublikachilar ham qoʻllab-quvvatlamoqda.
+uz_0776	Rudenshiold fikricha, Kongress ildamroq harakat qilishi lozim, chunki maʼmuriyat olgʻa surgan tashabbuslarni qonunchilar maʼqullab, zarur mablagʻni ajratishi kerak.
+uz_0777	Aeroport xavfsizligini taʼminlovchi eng soʻnggi texnologiya tibbiyot sohasidan olingan.
+uz_0778	Afrika xavfli qitʼa emas deb ishontirish osonmi?
+uz_0779	Ammo ularnng qanchasi chekingani haqida aniq maʼlumot yoʻq.
+uz_0780	Bugun xristian dunyosi Rojdestvo ayyomini nishonlamoqda.
+uz_0781	Vakolatni suiisteʼmol qilish boʻyicha impichment eʼlon qilinyapti.
+uz_0782	Bu majmua toʻqson besh kishiga moʻljallangan.
+uz_0783	Yirik anjumanlar oʻtadigan inshootlar yotoqxonaga aylantirildi.
+uz_0784	Mening ismim Charos.
+uz_0785	Ziyolilarni koʻpchiligi qashshoqlar orasida.
+uz_0786	Umumiy jismoniy tayyorgarlikni baholashning taxminiy mezonlari.
+uz_0787	Dushanbe sammitidan nimalar kutilmoqda?
+uz_0788	Samolyotlar, xususan F-oʻn olti boshqaruvini oʻrganish esa yanada uzoqroq vaqt oladi.
+uz_0789	Trampni qoʻllab-quvvatlayotgan faxriy harbiylar ham respublikachilar qurultoyida soʻzga chiqdi.
+uz_0790	Yuqori texnologiya, farmasevtika, qishloq xoʻjaligi mahsulotlari savdosida Xitoy oʻz kompaniyalariga koʻproq imtiyoz bermoqda, deydi u.
+uz_0791	Neft narxining tushib ketishi, hukumatning sotsialist siyosati muvaffaqiyatsizlikka uchrashi va keng yoyilgan korrupsiya Venesuela iqtisodiyotini inqirozga boshladi.
+uz_0792	Masjid soat toʻqqizdan yigirma qirqgacha ishlaydi.
+uz_0793	Qilichdoroʻgʻli oʻzini progressiv musulmon deb hisoblaydi.
+uz_0794	Hurmatli Islom Xolmatov, arizangiz koʻrib chiqildi.
+uz_0795	Ertaga soat toʻqqizda uygʻot.
+uz_0796	Foizsiz qarz beradigan banklarni.
+uz_0797	Rassomchilik, shaxmat boʻyicha isteʼdodini namoyon qildi.
+uz_0798	Masalan, buyruqbozlik, davlat tomonidan nodavlat sektorga ajratilayotgan mablagʻ yetishmovchiligi.
+uz_0799	Ularga tennis, yoga va raqs mashgʻulotlari, shuningdek, moliyaviy savodxonlik, sogʻlom turmush tarzi va kasbga tayyorgarlik boʻyicha treninglar oʻtkazilmoqda.
+uz_0800	Bruklin deganda men rang-barang jamoatchilikdan oʻzga hech narsani tasavvur qilmayman.
+uz_0801	Sogʻligʻi toʻgʻrisida vrach xulosasi.
+uz_0802	Mening ismim Yulduz.
+uz_0803	Media koʻpincha Gʻarbni targʻib qilayotganlikda ayblanadi.
+uz_0804	Global tinchlikka bagʻishlangan Myunxen konferensiyasi oʻn yettinchi fevralda ochiladi.
+uz_0805	Unda virusning jiddiy alomatlari yoqʼligi, izolyatsiyada ekani aytilmoqda.
+uz_0806	Roxinjaliklar Myanmada fuqarolikdan mahrum.
+uz_0807	Jurnalist hech kimga bosh egmoqchi emas.
+uz_0808	Qrimda yashayotgan fuqarolarimizni koʻplarida tegishli tartibdagi Ukraina hujjatlari yoʻq.
+uz_0809	Oʻzbekistonning moliyaviy ahvoli qanday?
+uz_0810	Sharif Musharrafning isteʼfosini talab qilmoqda.
+uz_0811	Axborot vositalari saylov kampaniyasini ipidan ignasigacha yoritadi.
+uz_0812	Aeroport soat oʻndan yigirma qirqgacha ishlaydi.
+uz_0813	Chunki tarixning hozirgi bosqichida kollektiv kuchga ehtiyoj bor.
+uz_0814	Fentanil kuchli sunʼiy giyohvand modda.
+uz_0815	Unda Jeenbekov isteʼfo berishga qaror qilganini bildirgan.
+uz_0816	Xususiy korxonani davlat roʻyxatidan oʻtkazish.
+uz_0817	Poliklinika soat oʻndan yigirma qirqgacha ishlaydi.
+uz_0818	Sharhlovchilarga koʻra, atrof-muhit, tabiatni asrab-avaylash jamoatchilik ishtirokisiz amalga oshishi qiyin.
+uz_0819	Hurmatli Ravshan Qosimov, arizangiz koʻrib chiqildi.
+uz_0820	Nima?
+uz_0821	Fransiya prokuraturasi ayblovlarni tekshirmoqda.
+uz_0822	Nahotki, korporatsiya ustidan ketayotgan tekshiruv Pentagonga biror toʻsiq qoʻymagan?
+uz_0823	Aʼzolar yakdil, ittifoq mustahkam, deydi Stoltenberg.
+uz_0824	Komil ikki ming toʻrtinchi yilda tugʻilgan.
+uz_0825	Sakson.
+uz_0826	Radio yoq.
+uz_0827	Behzod Muhammadiy tayyorlagan navbatdagi lavha shu haqda.
+uz_0828	Hisobvaraqning debetida Respublika budjetining asosiy daromadlar hisobvaragʻiga oʻtkaziladigan mablagʻlar summasi aks ettiriladi.
+uz_0829	Kutubxona Choshtepa koʻchasida, metro bekatidan uncha uzoq emas.
+uz_0830	Andijondagi voqealarga nisbatan Kongressdagi kayfiyat salbiy.
+uz_0831	Mening telefon raqamim toʻqson uch yuz toʻqson oʻttiz ikki.
+uz_0832	Toʻfon tobora kuchga toʻlishi kutilayapti.
+uz_0833	Oʻzbekiston rahbarining tashrifi Qirgʻzistonda prezident saylovlari arafasida oʻtadi.
+uz_0834	Isteʼfodagi ayrim harbiylar Trampga qarshi chiqmoqda.
+uz_0835	Tinchlikparvarlik loyihalarini ishga solish.
+uz_0836	Gʻarbning qanday jihati rossiyaliklarning jigʻiga tegadi?
+uz_0837	Ukrainada hukumat veb-sahifalari xakerlik hujumiga uchragan.
+uz_0838	Shoxrux aka, kechirasiz, masjid qayerda joylashgan?
+uz_0839	Mavzu boʻyicha bahslar uzoq tarixga ega.
+uz_0840	Fuqarolarni gapdan toʻxtata olmaysiz.
+uz_0841	Karzay videodan gʻoyat tashvishda.
+uz_0842	Lekin Kongressda hukmron respublikachilar bunga yoʻl qoʻymayapti.
+uz_0843	Mamlakat neftga tobeligini kamaytirish maqsadida ilm-fanni rivojlantirishga zoʻr bermoqda.
+uz_0844	Kobulning Islomobodga nisbatan ishonchsizligi ikki davlat aloqalarining yaxshilanishiga gʻov boʻlmoqda.
+uz_0845	Gʻarb nazarida Kreml isyonchilarni qoʻllab-quvvatlamoqda.
+uz_0846	Bu vaʼdalar ijrosi qanday kechmoqda?
+uz_0847	Yulduz Mirzayevaning raqami toʻqson bir yuz yigirma oʻttiz uch oʻn, yozib oling.
+uz_0848	Dmitriy Medvedev munozaralarda qatnashishdan bosh tortgan.
+uz_0849	Jamoaga xalqaro masshtabda xodimlar yigʻilgan, Yevropa bilan cheklanmagan.
+uz_0850	Telefonda gaplashib turganida ogʻzini nishonga olishgan.
+uz_0851	Ularning jamiyatdagi mavqei qanday?
+uz_0852	Metyu Brayza buni rad etmoqda.
+uz_0853	Bogʻcha soat toʻqqiz ellikdan yigirmagacha ishlaydi.
+uz_0854	Ekologiya va atrof muhitni muhofaza qilish shuʼbasi.
+uz_0855	Xodim suhbatdosh haqiqatda oʻz vatanida tazyiq ostida ekaniga amin boʻlsa, navbatdagi bosqichda hujjatlar immigratsiya boʻyicha sudga topshiriladi.
+uz_0856	Xitoyda oʻsish suʼrati yetti foizga tushdi.
+uz_0857	Imtihon toʻqqizinchi avgustda boʻlib oʻtadi.
+uz_0858	Fransiya fuqarolarini evakuatsiya qilish qarorida qatʼiy.
+uz_0859	Xitoy madaniyati Xyustonning ajralmas qismiga aylangan.
+uz_0860	Vyetnamliklar muhojirlar orasida koʻpchilik.
+uz_0861	Afgʻoniston razvedka xizmatiga qarashli Kobuldagi mashgʻulot markaziga qurolli hujum uyushtirildi.
+uz_0862	Tarixchilarga koʻra, sobiq prezidentning yutuqlari oz.
+uz_0863	Muhim axborotni oʻgʻirlash uchun kiber-hujumlar uyushtirilmoqda.
+uz_0864	Oʻzingiz faxrlanadigan biror yutuqni?
+uz_0865	Erdogʻan Putinni sulhga koʻndirishga umid qilmoqda.
+uz_0866	Oltmish.
+uz_0867	Vashadze birlashgan muxolifatdan nomzod.
+uz_0868	Salvadorlik Alvarado va singlisi hujjatsiz immigrant.
+uz_0869	Iqtisodiy tanazzul muhojir ishchilar dushmanlaridan biri xolos.
+uz_0870	Veterinariya xizmatidan foydalanishda isteʼmolchilarning huquq va majburiyatlari.
+uz_0871	Tunis sudi bin Alini korrupsiyada va mansabni suiisteʼmol qilganlikda aybdor deb topdi.
+uz_0872	Oxirgi voqealar koʻrsatdiki, Afgʻoniston tojiklari mamlakatda oʻz mavqeiga ega.
+uz_0873	Taksi, iltimos, Oybek koʻchasidagi universitet oldiga keling.
+uz_0874	Hozircha nisbatan kichik hajmda.
+uz_0875	Ayrim fikrlarga koʻra, oʻzbek-qirgʻiz adovati, millatchilik haqidagi daʼvolarni hozir koʻtarmagan maʼqul.
+uz_0876	Bundan tashvishlangan guruh aʼzolari Yevropada namoyishlar oʻtkazdi.
+uz_0877	Tadqiqotchi deydiki, Oʻzbekiston ancha pragmatik.
+uz_0878	Tashqi begʻaraz koʻmak mablagʻlarini jalb etish mexanizmlarini va donorlar bilan ishlashni takomillashtirish chora-tadbirlari toʻgʻrisida.
+uz_0879	Tramp koʻchmas mulk magnati boʻlib, keyinchalik prezidentga aylangan va doim ushbu qonunning ashaddiy tanqidchisi boʻlib kelgan.
+uz_0880	Men xoʻjayin boʻlsam hisob-kitobni oʻzim qilaman.
+uz_0881	Peggi Uitson ilk bor ikki ming ikkinchi yilda fazoni zabt etgan.
+uz_0882	Qirgʻiziston xalqaro tashkilotlar berib kelayotgan yordamdan minnatdor, deydi Jeenbekov.
+uz_0883	Oʻzbekistonning Afgʻonistonda ikki vakolatxonasi mavjud.
+uz_0884	Kempbel nazarida Afgʻonistonda odamlarni giyohvandlik changaliga tashlayotgan ijtimoiy-iqtisodiy omillarni ham hisobga olish kerak.
+uz_0885	Jahongir Ortiqxoʻjayevning jurnalistlarga nisbatan tahdidi xalqaro jamoatchilik, mamlakatdagi diplomatik korpus vakillarini ham befarq qoldirmadi.
+uz_0886	Muhojirlar yurti hisoblanmish Amerikada hajviya oʻziga xos, boy bir sanʼat.
+uz_0887	Qirgʻiziston tajribasini mazkur platforma orqali yetkazishga harakat qilyapmiz.
+uz_0888	Bugun havo qanday?
+uz_0889	Konditsionerni yigirma sakkiz darajaga qoʻy.
+uz_0890	Barcha harakati, signallar toʻxtovsiz yetib boradi.
+uz_0891	Shavkat Mirziyoyev boshqaruvidagi besh yil nihoyasiga yetmoqda.
+uz_0892	Nega fuqarolik sudlariga topshirildi bu ishlar?
+uz_0893	Qozogʻistonning bu mintaqasi yangi Dubay boʻladi, degan orzu-umidlar bor.
+uz_0894	Dehqonchilik, joʻxori ekishni yoʻlga qoʻyib boʻlmadi.
+uz_0895	Xoʻsh, poytaxtda masofaviy taʼlim qanday kechmoqda?
+uz_0896	Avvalroq saylovni yettinchi iyulda oʻtkazish moʻljallangan edi.
+uz_0897	Chunki ijtihod toʻxtab qoldi.
+uz_0898	Assad maʼmuriyati xalqaro hamjamiyat olgʻa surgan sulhni puchga chiqarmoqchi, deydi oppozitsiya.
+uz_0899	Qoʻshimcha sarf-xarajat byudjetga ogʻir tushishini taʼkidlayotgan raqib partiya vakillari bilan muzokara boshlangan.
+uz_0900	Oʻzbekiston rahbariyati uchun, eng qizigʻi shundaki, demokrat yutib chiqsa afzalroq.
+uz_0901	Germaniya texnologiyasi, tajribasi, investitsiyasi, yengil sanoat rivojlanishi yuzasidan katta istiqbollar mavjud.
+uz_0902	Mirziyoyevning tashrifi respublikaning barcha telekanallarida toʻxtovsiz yoritib borildi.
+uz_0903	Dadamga qoʻngʻiroq qil.
+uz_0904	Mening ismim Sherzod.
+uz_0905	Rossiya qitʼadan sabzavot mahsulotlarini sotib olishni butunlay toʻxtatgan.
+uz_0906	Ellik.
+uz_0907	Prognoz qancha aniq boʻlsa shuncha yaxshi.
+uz_0908	Buning ustiga, sogʻliqni saqlash tizimi oʻzini-oʻzi moliyalaydi.
+uz_0909	Polshada ham shunday inshoot barpo etilmoqda.
+uz_0910	Chetdan tinmay qurol soʻrayotgan Zelenskiy hozircha qarshilikni davom ettirishni afzal koʻrmoqda.
+uz_0911	Xoldorov aksilkonstitutsiyaviy harakatda, jamoatchilikka xavf tugʻdiruvchi yolgʻon axborot tarqatganlikda, noqonuniy tashkilotlar tuzish va davlat chegarasini buzishda ayblangan.
+uz_0912	Taksi, iltimos, Bunyodkor koʻchasidagi masjid oldiga keling.
+uz_0913	Navbatda turgan baʼzilar uchun vaqt tezroq oʻtyapti.
+uz_0914	Bu tashrifdan orzu-umidlar katta, xavotirlar ham yetarli.
+uz_0915	Menga oʻn kilogramm pomidor bering.
+uz_0916	Ikki mingga yaqin rossiyalik tinchlikparvar kuchlar sulh ijrosini nazorat qilmoqda.
+uz_0917	Bu voqeani biz Shinjon, uygʻurlar avtonomiyasi misolida koʻrib turibmiz.
+uz_0918	Sulh davomiy boʻlishini taʼminlash uchun diplomatik saʼy-harakatlar avjida.
+uz_0919	Bu choʻqqiga Oʻzbekiston sogʻliqni saqlash tizimi qanchalik tayyorligi mavhum.
+uz_0920	Mavhum huquqbuzarlik uchun qattiq jazo belgilangan.
+uz_0921	Menga oʻn kilogramm piyoz bering.
+uz_0922	Ammo qishloq xoʻjaligi, savdo-sotiq bilan mashgʻul loʻlilar ham kam emas.
+uz_0923	Savitskiy muzeyini yaqin kelajakda nimalar kutmoqda?
+uz_0924	Menga oʻn kilogramm guruch bering.
+uz_0925	Jinoiy toʻdaning xorijdagi mablagʻlari haqida hech narsa aytilmagan.
+uz_0926	Bir kilogramm guruch oʻttiz ming soʻm turadi.
+uz_0927	Qanday siljishlar, dolzarb masalalar va rejalar mavjud?
+uz_0928	Oʻzbekiston qochqinlarga insonparvarlik yordami yetkazishda xalqaro hamjamiyatdan koʻmak soʻramoqda.
+uz_0929	Soʻnggi yillarda xorijiy qoʻshinlar saʼy-harakatlari, xalqaro hamjamiyatning moddiy koʻmagiga qaramasdan Afgʻonistonda koʻknori yetishtirish suʼrati bir necha baravar ortgan.
+uz_0930	Davlatchilik, siyosat va mafkura haqida Gʻaniyev kimdan oʻrgangan?
+uz_0931	Yetmish.
+uz_0932	Maxsus mashgʻulotlarda kichkintoylar oʻyinchoqlar yasashi mumkin.
+uz_0933	Kennedi televidenie orqali xalqni oʻziga rom qila olgan.
+uz_0934	Ravshan opa, ertaga payshanba kuni uyda boʻlasizmi?
+uz_0935	Ammo Moskva birjasida koʻrsatkichlar tushib, savdo toʻxtatilgan.
+uz_0936	Medvedev Rossiyani hech kimga bosh egmaydi degan.
+uz_0937	Soipov konsullik roʻyxatida turmagan.
+uz_0938	Roʻzgʻorga tutilsa boʻladi, yaxshi, sifatli.
+uz_0939	Nega xalqaro tashkilotlar va jahon hamjamiyati Turkmanistondagi sogʻliqni saqlash inqiroziga eʼtibor bermayapti?
+uz_0940	Mahalliy oʻzbeklar nazarida Gʻarbning nufuzli gazetasi hukumatda janjal chiqarishga urinmoqda.
+uz_0941	Mazkur taklifga Qohiraning javobi hozircha nomaʼlum.
+uz_0942	Buddist koʻpchilik musulmon ozchilikni ezishga tushdi.
+uz_0943	Bir kilogramm piyoz besh ming soʻm turadi.
+uz_0944	Tabiiyki, davlat uni qoʻllab-quvvatlab turibti.
+uz_0945	Oʻzbek-qirgʻiz chegarasi qachon ochiladi?
+uz_0946	Jahon boʻylab faoliyati sabab tazyiqqa uchragan tadqiqotchilarning ism-sharifi xatlab boriladi.
+uz_0947	Qisqa fursatda mamlakat va dunyo xushxabar eshitadi.
+uz_0948	Xususan, Avstraliya qonunchilaridan birining taʼkidlashicha, yuz minglab uygʻurlar majburiy mehnatga tortilgan.
+uz_0949	Unchalik kamaymadi, deya ogohlantirmoqda razvedka agentliklari.
+uz_0950	Kongress zarur mablagʻni ajratadi.
+uz_0951	Sanʼatkorlarni qoʻllab-quvvatlaydigan hech qanday tashkilot yoʻq, deydi suhbatdosh.
+uz_0952	Norozilik namoyishlari tasvirlangan videoga hayvonlar rasmini chizadi.
+uz_0953	Gabbard, shuningdek, Snouden taqdiri yuzasidan prezident va adliya vaziriga aslo tavsiya bilan chiqmaslikni vaʼda qilgan.
+uz_0954	Keyinchalik aybnomalar roʻyxatiga firibgarlik ham qoʻshilgan.
+uz_0955	Atrof-muhitga ham eʼtibor berilishini istashadi.
+uz_0956	Migrantlar davlat organlarida roʻyxatga olingunga qadar ana shunday yurishga majbur.
+uz_0957	Bir litr sut necha pul?
+uz_0958	Xoʻp.
+uz_0959	Qirgʻzistonda oʻzbekzabon badiiy adabiyot taraqqiyoti uchun nima kerak?
+uz_0960	Bir kilogramm pomidor yigirma ming soʻm turadi.
+uz_0961	Assalomu alaykum, men Shahnoza Qosimova, sizga pochta masalasida qoʻngʻiroq qilyapman.
+uz_0962	Shuningdek, mazkur bozorda oziq-ovqat, kiyim-kechak, meva-sabzavotlar savdosi uchun maxsus oʻrinlar boʻladi.
+uz_0963	Oftobdan quvvat oluvchi ilgʻor uskunalar mavjud.
+uz_0964	Konditsionerni yigirma besh darajaga qoʻy.
+uz_0965	Bu general Zalujniy ukrainlar orasida mashhurligi, unga ishonch oʻta mustahkamligi bilan bogʻliq.
+uz_0966	Haydovchisiz harakatlanuvchi transport vositalari anʼanaviy avtomobillarga qaraganda xavfsizroq va kamxarj boʻlishi aytiladi.
+uz_0967	Mening ismim Gulchehra.
+uz_0968	Yigirma daqiqaga taymer qoʻy.
+uz_0969	Hech narsa.
+uz_0970	Oʻzbekistondagi korrupsiya darajasi boshqaruvga bogʻliq.
+uz_0971	Ayrimlar hukumat ishini toʻxtatishga doʻq-poʻpisa qilmoqda, boshqalar reja uchun pulni muzlatib qoʻymoqchi.
+uz_0972	Elchi bilan eksklyuziv suhbatda bu va boshqa mavzularga bafurja toʻxtaldik.
+uz_0973	Nufuzli Dyuk universiteti shu yerda joylashgan.
+uz_0974	Itʼs starting to happen.
+uz_0975	Doʻq-poʻpisa bilan ish bitmaydi.
+uz_0976	Xunrezlikning boshlangʻich nuqtasi yettinchi aprel.
+uz_0977	Choʻchqa grippi choʻchqa goʻshtidan yuqishi mumkinligi haqidagi taxminlar muhokamada.
+uz_0978	Poytaxtdagi Markaziy mehmonxonada rasmiylar, qonunchi va vazirlar tez-tez yigʻiladi.
+uz_0979	Masʼuliyat va javobgarlik taʼminlangan.
+uz_0980	Zalujniy hozir Britaniyada elchi.
+uz_0981	Uni qaqshatqich janglar Shibirgʻonga qochib kelishiga majburlagan.
+uz_0982	Respublikachilar ishsizlikka qarshi qoʻshimcha mablagʻ ajratmoqchi emas.
+uz_0983	Kundalik matbuot anjumanlari qachon boshlanadi?
+uz_0984	Konsullik muassasasi binolari daxlsiz hisoblanadi.
+uz_0985	Braun doʻkonda oʻgʻrilik qilib, sotuvchini doʻpposlagan.
+uz_0986	Turfa xil mavzularda qizgʻin bahslar.
+uz_0987	Dilshod aka, kechirasiz, bogʻcha qayerda joylashgan?
+uz_0988	Mintaqashunoslar, siyosatshunoslar, jamiyatshunoslar, tilshunoslar, madaniyat va sanʼatshunoslar, tarixchilar, iqtisodchi, tahlilchi va jurnalistlar.
+uz_0989	Mazhablar-aro kelishmovchilik va xunrezlik davom etyapti.
+uz_0990	Koʻchmas mulk bozorida narxlar tushishi, jumladan uy-joy arzonlashishi uchun koʻproq qurilishga ruxsat berish kerak, deydi Volz.
+uz_0991	Qoraqalpogʻistonga tegishli bandlarni hammasini oʻzgarishsiz qoldirdi.
+uz_0992	Ikki oy muddatda idoraviy normativ-huquqiy hujjatlarni ushbu qarorga muvofiqlashtirsin.
+uz_0993	Koʻplab respublikachi yetakchilar Trampdan norozi.
+uz_0994	Oliygohga baho joʻnatiladi xolos.
+uz_0995	Tadqiqotchilarning ism-shariflarini ham oshkor etmagan.
+uz_0996	Sariq matbuot oldi-qochdi mavzularni yoritib, kun koʻrib kelmoqda, ammo ijtimoiy-siyosiy nashrlar ogʻir davrni boshdan oʻtkazmoqda.
+uz_0997	Har kuni men yangicha chuchvara tatib koʻraman.
+uz_0998	Moliyaviy savodxonlikni oshirish ham dolzarb vazifa.
+uz_0999	Sovet davri togʻ-kon sanoatidan qolgan oʻziga xos bu meros atrof-muhit va aholi uchun xavf tugʻdiradi.
+uz_1000	Jasur Sobirovning raqami toʻqson sakkiz yuz yetmish uch yigirma oltmish besh, yozib oling.
+uz_1001	Maxsus jamgʻarmadan pul ajratilgan.
+uz_1002	Samolyotdan kech qolmaslik uchun ilojsiz beradi.
+uz_1003	Karzayning taʼkidlashicha, Afgʻonistonda ishlayotgan kontraktorlar hech kimga boʻysunmay qoʻygan.
+uz_1004	Biroq maʼlumot faqat inglizchada.
+uz_1005	Qochqinlik azob, nochorlik, tinimsiz bosim va ilojsizlik, deydi muhojir.
+uz_1006	Nomzodni shunday hamroh bilan yuta oladimi?
+uz_1007	Bu yil yutqazsa, tarixiy voqea boʻladi.
+uz_1008	Rakxayn shtati poytaxti atrofida toʻqqiz lager barpo etilgan boʻlib, ularda uy-joyidan ayrilgan yuz yigirma ming roxinjalar xarob ahvolda hayot kechiradi.
+uz_1009	Shahzoda Salmon ularning ikki mingdan oshigʻini afv etishga buyruq berdi.
+uz_1010	Zaxiradan tushayotgan daromad qanday va qay surʼatda sarflanishi kerak?
+uz_1011	Quduqlarni loyihalashda qanday oʻzgarishlar qilgan maʼqul?
+uz_1012	Assalomu alaykum, men Ulugʻbek Ahmedov, sizga supermarket masalasida qoʻngʻiroq qilyapman.
+uz_1013	Bryussel ularning ahvoliga yetarli eʼtibor bermaganlikda ayblanmoqda.
+uz_1014	Xayr.
+uz_1015	Bu kampaniya Vashingtonni ishonchsiz ittifoqchi sifatida tasvirlashga qaratilgan.
+uz_1016	Orolboʻyi deb kelingan Qoraqalpogʻiston endilikda asosan choʻl.
+uz_1017	Ertaga soat oltida uygʻot.
+uz_1018	Xarid komissiyasi xarid qilish tartib-taomillari ishtirokchilari takliflarining tanlov hujjatlariga muvofiqligini baholaydi hamda gʻolibni aniqlaydi.
+uz_1019	Kounterpart Qoraqalpogʻistonda bolalar himoyasi boʻyicha dastur yuritadi.
+uz_1020	Global yadroviy xavfsizlik masalasiga bagʻishlangan yigʻin qanday ahamiyat kasb etadi?
+uz_1021	Har ikki tomonning konservativ arboblari Pxenyanga nisbatan sanksiyalarni kuchaytirish tarafdori.
+uz_1022	Maykl Jekson qanday inson edi?
+uz_1023	Deyvid Lara mashgʻulotlarni koʻtarinki kayfiyatda oʻtkazib, zobitlarni har qadamda ragʻbatlantirib turadi.
+uz_1024	Liberal nasroniylar tanqidiy qarasa, konservativ injilchilar Trampning tartibni tiklash rejasini olqishlamoqda.
+uz_1025	Ommaviy chiqishlar tartibsizliklarga yetaklashiga dunyo azaldan tez-tez guvoh boʻladi.
+uz_1026	Ertaga.
+uz_1027	Kreml Gʻarbni pullarini oʻgʻirlaganlikda ayblaydi.
+uz_1028	Lekin Kabiriy fikricha bu qonunlar yoshlarni, ayniqsa oʻsmirlarni mutaassib toʻdalar quchogʻiga otmoqda, yashirin guruhlar vujudga kelmoqda.
+uz_1029	Pnevmoniyaga uchrab, kasalxonaga borgan edik.
+uz_1030	Ertaga Toshkentda havo qanday boʻladi?
+uz_1031	Toʻqnashuvdan keyingi muhitda jurnalistlar hukumat tazyiqiga uchramaslik uchun nima qilishlari mumkin?
+uz_1032	Iʼve been so fortunate.
+uz_1033	Xodimlar amnistiya tufayli afv qilingan edi.
+uz_1034	Vashingtondagi mehmonxonada yigʻilgan hujjatsiz muhojirlar oʻzgarish istayapti.
+uz_1035	Markazi Jenevada joylashgan tuzilma mazkur kelishuvlarning soʻzsiz ijrosini taʼminlaydi.
+uz_1036	Eng yaqin stadion qayerda?
+uz_1037	Idoraviy normativ-huquqiy hujjatlarni ushbu qarorga muvofiqlashtirsinlar.
+uz_1038	Oʻzbekistonda diniy eʼtiqodi uchun taʼqibga uchraganlarning koʻpi musulmonlar boʻlsa-da, keyingi paytda nasroniylarga ham tazyiq kuchaygani taʼkidlanmoqda.
+uz_1039	Hindistondan keltirilgan goʻdaklar esa kiyim-kechak korxonalarida ekspluatatsiya qilinadi.
+uz_1040	Xudoga shukr, kollejga oʻqishga kirdi.
+uz_1041	Musulmonlarni toʻgʻri tasvirlagan ijodkorlarga maxsus sovgʻa ham joriy etildi.
+uz_1042	Oʻzbekistonda navbatdagi majburiy mehnat kampaniyasi boshlangan.
+uz_1043	Oʻzbek-qirgʻiz orasida janjal chiqmasin deb oʻrtada maxsus koridor taʼsis etiladi.
+uz_1044	Tojikistonda favqulodda yuzaga chiqqan bu toʻqnashuv turli farazlar uygʻotgan, isyonchi guruh maqsadi mavhum ekan, taxminlar kuchaygan.
+uz_1045	Bir kilogramm goʻsht yuz ming soʻm turadi.
+uz_1046	Lekin Ahmadzoy prezident islohotlar tarafdori emas, deya daʼvo qilgan.
+uz_1047	Siyosatshunos Birimqulov deydiki, ertami-kech mazkur masalalarni ham yechishga toʻgʻri keladi.
+uz_1048	Bu demokratiyaga qaqshatqich zarba.
+uz_1049	Fond birjasi sinfxonada va onlayn joylashgan.
+uz_1050	Pnevmoniya uning holatini yanada ogʻirlashtirgan.
+uz_1051	Tramp maʼmuriyati Kongressga uzatgan byudjet loyihasi maʼqullanishiga ishonch juda past.
+uz_1052	Hurmatli Jasur Abdullayev, arizangiz koʻrib chiqildi.
+uz_1053	Nikson esa oʻzi maqʼul koʻrib, ishdan boʻshagan.
+uz_1054	Guruhga Nazarboyevning kuyovi rahbar.
+uz_1055	Yulduz ikki ming toʻqqizinchi yilda tugʻilgan.
+uz_1056	Ular oziq-ovqat, turar-joy, tibbiy xizmatga muhtoj.
+uz_1057	Seshns Trampning immigratsiya va xavfsizlikka doir qarashlari bilan hamfikr.
+uz_1058	Ozarbayjon bilan hamkorlik yaxshi.
+uz_1059	Masalan, Pitsburgdagi sinagogaga qilingan qonli hujumdan keyingi baʼzi gaplari.
+uz_1060	Dastlabki natijalar uning gʻalabasini aytib turibti.
+uz_1061	Ilhom opa, ertaga yakshanba kuni uyda boʻlasizmi?
+uz_1062	Mening ismim Nodir.
+uz_1063	Ushbu koʻrsatkichni Obama maʼmuriyatining muvaffaqiyati deb atash mumkin.
+uz_1064	Faxriylarga kasb-hunar oʻrgatuvchi programmalar ham bor.
+uz_1065	Ammo tabiatparvar faollar boshqacha fikrda.
+uz_1066	Hayvonot dunyosi obyektlarining davlat kadastri boʻyicha maʼlumotlar.
+uz_1067	Advokatning saʼy-harakatlari bilan vaqti-vaqti bilan eridan xat-xabar kelib turadi.
+uz_1068	Avvalo, Latviya senzura uchun matbuot faollari va jurnalistlar tanqidiga uchradi.
+uz_1069	Direksiya Jamgʻarmaning ijro organi hisoblanadi.
+uz_1070	Tojikiston uning hududidan oʻtuvchi daryolarda gidroelektrostansiyalar qurib, energetik mustaqillikka erishmoqchi.
+uz_1071	Mening ismim Ravshan.
+uz_1072	Bunday moslamalarni dunyoning istalgan joyida ishlatish mumkin, ammo muammoning yechimi charxpalak emas, deydi Cheyz.
+uz_1073	Avtobus har yigirma daqiqada keladi.
+uz_1074	Myanmadagi taʼqiblardan Bangladeshga qochayotgan rohinja musulmonlari boshida yangi muammo.
+uz_1075	Masʼuliyat va javobgarlik darajasi qanday?
+uz_1076	Taksi, iltimos, Taras Shevchenko koʻchasidagi universitet oldiga keling.
+uz_1077	Universitet Nurafshon koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1078	Qarsakbozlik hukumatni ulugʻlash emasmi?
+uz_1079	Keyinroq.
+uz_1080	Direksiya faoliyati maqsadlariga muvofiq boʻlmagan mol-mulkni boshqacha tarzda tasarruf etish.
+uz_1081	Rus matbuoti nazarida sammitning asosiy natijasi shuki, dunyo boʻylab geosiyosiy ziddiyatlar qoʻzgʻagan Moskva ittifoqchilar tomonidan qoʻllab-quvvatlanmoqda.
+uz_1082	Jurnalistlar hozir axborotni qanday yigʻmoqda va uzatmoqda?
+uz_1083	Barcha komponentlar uzviy bogʻlangan.
+uz_1084	Toʻrt yuz sakson sahifadan iborat hisobotda mahbusni uyqudan ayirish, suvga choʻktirish kabi haddan tashqari usullar taʼriflanadi.
+uz_1085	Oʻzimiz ham monitoringni kuzatamiz.
+uz_1086	Gʻazoda oʻt ochishni toʻxtatish boʻyicha xalqaro saʼy-harakatlar davom etar ekan, Isroil kuchlari hujumlarga zoʻr bermoqda.
+uz_1087	Ulugʻbek aka, kechirasiz, vokzal qayerda joylashgan?
+uz_1088	Xitoy ichidagi kayfiyat qanday?
+uz_1089	Media savodxonlik zarurati tinimsiz tilga olinadi.
+uz_1090	Mutaxassislar deydiki, hukumat iqtisodni erkinlashtirish qarorida qatʼiy.
+uz_1091	Vashington guruhga aʼzo boʻlmasa-da, Ukrainaning yaqin ittifoqchilaridan.
+uz_1092	Afg ʻ oniston bilan chegarada vaziyat qaltis turgan bir paytda tojik-qirg ʻ iz chegarasida ham otishma yuz berdi.
+uz_1093	Asosan buddistlar yashovchi bu mamlakatning Rakxayn shtatida musulmonlar kamsitib kelingan.
+uz_1094	Amerika dunyo boʻylab insonparvarlik va begʻaraz yordamni aynan shu organ orqali koʻrsatadi.
+uz_1095	Oʻzi Balx universitetining adabiyot fakultetini tamomlagan.
+uz_1096	Prezidentlik demokratlar, yaʼni liberallar qoʻlidan respublikachilar, yaʼni konservatorlar qoʻliga oʻtadimi?
+uz_1097	Biroq auditoriyaning axborotga talabi oʻsha-oʻsha.
+uz_1098	Siyosatda bu guruhga nisbatan qattiqqoʻl boʻladimi?
+uz_1099	Ijara haqi oyiga uch million soʻm.
+uz_1100	Koʻpchilik lobbichi guruhlarni ayblaydi.
+uz_1101	Komil Yusupovning raqami toʻqson yuz sakson yigirma qirq bir, yozib oling.
+uz_1102	Guantanamodagi mashʼum inshootda mahbuslar kamayib bormoqda.
+uz_1103	Lekin bir narsa aniqki, ilojsizlikdan hammasi.
+uz_1104	Kingning soʻnggi nutqlari ham birdamlik, tenglik haqida edi.
+uz_1105	Ijtimoiy dasturlar, sogʻliqni saqlash, maorif va qishloq xoʻjaligi sohalariga masʼul.
+uz_1106	Ertaga soat olti ellikda uygʻot.
+uz_1107	Bu xomashyo bilan shuʼgullanuvchi kompaniyalar uchun juda yomon.
+uz_1108	Poroshenko prezidentlik vakolatini Zelenskiyga kelasi oy topshiradi.
+uz_1109	Kollejga hujjat topshirish va javobni olish uchun ancha xarajat qildim.
+uz_1110	Oʻzbekiston bu inshootlarni xalqaro miqyosda ekspertizadan oʻtkazishni talab qilmoqda.
+uz_1111	Notanish narsadan choʻchiydi, shubhalanadi.
+uz_1112	Hukumat maʼlumotiga koʻra, Ingushetiya aholisining yarmi ishsiz.
+uz_1113	Masalan, qurilish, qishloq xoʻjaligi, turizm, togʻ-kon, taʼlim, xizmat koʻrsatish.
+uz_1114	Pxenyan aholisi seshanba kungi muloqotni ijobiy qarshiladi.
+uz_1115	Uningcha, global tinchlik uchun hozirgidek kuch va mablagʻ sarflash notoʻgʻri.
+uz_1116	Ammo Erdoʻgʻan bu strategiyani rad etib, aksincha, past foiz stavkalari inflyatsiyani pasaytiradi va oʻsishni ragʻbatlantiradi, degan qarashda qatʼiy turibdi.
+uz_1117	Ishlaydi, qabul hayʼatiga masʼul.
+uz_1118	Oʻn sakkiztasi esa jangovar operatsiyalarga moʻljallangan.
+uz_1119	Qoʻshma Shtatlarni kashf qiladi.
+uz_1120	Baʼzan ilojsizlikdan ish beruvchi aytgan bahoga rozi boʻlishga toʻgri keladi.
+uz_1121	Hukumat asosan ijodkorlardan tashkil topgan demokratik muxolifatni quvgʻinga soldi, keskin tazyiqlar boshladi.
+uz_1122	Hukumat loyihani koʻrib chiqishni vaqtincha toʻxtatgan boʻlsa-da, Gonkong kelajagi mavhum.
+uz_1123	Mening telefon raqamim toʻqson yuz oʻn besh yetmish yigirma.
+uz_1124	Ayrim guruhlar festivalni isrofgarchilik uchun tanqid qiladi.
+uz_1125	Davlat sud-ekspertiza muassasalarini qoʻriqlash.
+uz_1126	Shoʻrolar davrida ushbu joydan farmasevtika zavodlariga katta hajmda quritilgan shifobaxsh oʻsimliklar yuborilgan.
+uz_1127	Milliy gvardiya organlarida xizmatni oʻtash bilan bogʻliq cheklovlar.
+uz_1128	Ixtilofga qanday omillar sabab?
+uz_1129	Bagʻdod hukumati Tehronning qoʻgʻirchogʻi.
+uz_1130	Yigitning eng soʻnggi kashfiyoti xavfli kimyoviy moddalar bilan zaharlangan suvni aniqlash va tozalash uchun apparat.
+uz_1131	Bu rahbarlarning xohish-irodasi bilan boʻgliq.
+uz_1132	Bu ehtiyojni qondirish uchun ishchilar yetarlimi?
+uz_1133	Sertifikatning ilovasi bosh buxgalter imzosi hamda uyushma muhri bilan tasdiqlanadi.
+uz_1134	Davom eting.
+uz_1135	Mavqeini saqlashga intilayotgan demokratlar targʻibot-tashviqot ishlariga zoʻr bergan.
+uz_1136	Deb hisoblaydi baʼzi sharhlovchilar.
+uz_1137	Abdullaga xabar yoz.
+uz_1138	Menga sakkiz qop un bering.
+uz_1139	Hujumchilar qanday qilib kasalxonaga kirgan?
+uz_1140	Menga toʻqqiz kilogramm olma bering.
+uz_1141	Yakshanba kungi referendumga tayyorgarlik avjida.
+uz_1142	Baʼzi masjidlar qatʼiy qoidalar ostida namozxonlar uchun ochiq, boshqalari yopiq.
+uz_1143	Komil Xolmatovning raqami oʻttiz uch besh yuz toʻrt qirq toʻqson sakkiz, yozib oling.
+uz_1144	Blumberg oʻz muvaffaqiyatini koʻz-koʻz qilib, saylovchilar koʻngliga yoʻl topmoqchi.
+uz_1145	Ayrim doʻkonlar konfederatsiya bayrogʻini va ushbu bayroq tasvirlangan mahsulotlarini sotishni toʻxtatgan.
+uz_1146	Netanyaxu Isroilda korrupsiya ayblovi bilan yuzlashmoqda.
+uz_1147	Har bir daqiqa gʻanimat, deydi Peggi.
+uz_1148	Yetti yuz oltmish bir ming soʻm.
+uz_1149	Transport, bojxona va energetika sohasida faoliyat yurituvchi ishchi guruhlar tashkil etilgan.
+uz_1150	Taʼlim-tarbiya jarayoni ishtirokchilarini ijtimoiy himoya qilish.
+uz_1151	Men Toshkent shahri, Mirzo Ulugʻbek tumani, Muqimiy koʻchasi, sakkizinchi uyda yashayman.
+uz_1152	Sogʻliqni saqlash vazirligi janubga shifokorlarni joʻnatmoqda.
+uz_1153	Xitoyning Vashingondagi elchixonasi buni inkor etadi.
+uz_1154	Men Toshkent shahri, Mirzo Ulugʻbek tumani, Nurafshon koʻchasi, yetmishinchi uyda yashayman.
+uz_1155	Jamoatchilik, fuqarolar, erkinlik tarafdorlari, tabiiyki, norozi.
+uz_1156	Investitsiya aktivlarini ishonchli boshqaruvchi quyidagi huquqlarga ega.
+uz_1157	Bino va inshootlar ehtiyojini bosqichma-bosqich toʻliq muqobil manbalar hisobidan qoplash tadbirlariga yoʻnaltirilishi belgilab qoʻyilsin.
+uz_1158	Ushbu mablagʻ korrupsiyaga qarshi saʼy-harakatlarni moliyalashtirish va inson huquqlari bilan bogʻliq muammolarni hal qilishga ham sarflanadi.
+uz_1159	Nega maxfiy xizmat ishni uddalay olmayapti?
+uz_1160	Suhbatdoshga koʻra, Qirgʻiziston jurnalistlarining bosimli qismiga huquqiy savodxonlik yetishmaydi.
+uz_1161	Tadbir judayam yaxshi oʻtyapti.
+uz_1162	Afgʻonistonni noqulay ahvolda tashlab ketishyapti.
+uz_1163	Tankerlar xavfsizligini Venesuela harbiy kuchlari taʼminlagan.
+uz_1164	Janob Emxoff nasroniy emas.
+uz_1165	Infrastruktura zamonaviy boʻlishini kim xohlamaydi?
+uz_1166	Kongress mavjud toʻsiqlarni yangilashga mablagʻ ajratdi, xolos.
+uz_1167	Muxolifat prezident Musharrafga xayrihoh kuchlarni saylovlarni soxtalashtirishga harakat qilayotganlikda ayblagan.
+uz_1168	Fikrimcha, prezident toʻgʻri aytdi.
+uz_1169	Pokiston Razvedka xizmati qarorgohi nishonga olingan.
+uz_1170	Ularning aksariyatini oʻzbekistonlik menhat muhojirlari tashkil etishi shubhasiz koʻriladi.
+uz_1171	Amerika hukumatiga koʻra, Gershkovichning sogʻligʻi yaxshi.
+uz_1172	Gruziya korrupsiyani qanday yengdi?
+uz_1173	Iʼve got a life here.
+uz_1174	Islom Saidovning raqami toʻqson yuz sakson bir yigirma ikki yetmish yetti, yozib oling.
+uz_1175	Assalomu alaykum, men Dilshod Rahimov, sizga dorixona masalasida qoʻngʻiroq qilyapman.
+uz_1176	Assalomu alaykum, men Gulchehra Ismoilova, sizga masjid masalasida qoʻngʻiroq qilyapman.
+uz_1177	Doʻstum ham Oʻzbekistonda muhokamaga chiqmaydigan mavzulardan.
+uz_1178	Jasur opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_1179	Yusuf ushbu cherkovni masjidga aylantirish jarayoniga boshidan guvoh.
+uz_1180	Oltmish toʻqqiz ming soʻm.
+uz_1181	Baʼzi tahlilchilar fikricha, uchrashuv ziddiyatlarni yumshatadi.
+uz_1182	Gvatemalada korrupsiyada ayblangan prezident isteʼfoga ketganidan soʻng saylovlarni kechiktirish daʼvatlariga qaramay, bugun mamlakatda prezident saylovlari oʻtkazilmoqda.
+uz_1183	Ilhom Boboyevning raqami toʻqson yuz ikki yigirma ellik toʻrt, yozib oling.
+uz_1184	Rossiyaning mintaqa energetik zaxiralari, gidroenergetika sohasidagi ishtiroki kuchli.
+uz_1185	Agar savollaringiz boʻlsa, toʻqson yetti yuz qirq uch sakson raqamiga murojaat qiling.
+uz_1186	Ombudsman oʻz faoliyati toʻgʻrisidagi axborotdan manfaatdor shaxslarning, shuningdek ommaviy axborot vositalarining qonunchilikda belgilangan tartibda foydalanishi imkoniyatini taʼminlaydi.
+uz_1187	Tramp Bayden inauguratsiyasiga keladimi?
+uz_1188	Biroq Kongressga yangi saylangan respublikachilar byudjet masalasida murosa qilmoqchi emas, hukumatni qisqartirish va uning vakolatini cheklash ahdida qatʼiy.
+uz_1189	Kamtarona ish keyinroq ijaraga olingan ofisga koʻchdi.
+uz_1190	Hisobot juma kuni boshlanayotgan Myunxen xavfsizlik anjumani ishtirokchilariga tarqatiladi.
+uz_1191	Ushbu koʻrgazma bolalarda tarixga qiziqish uygʻotadi.
+uz_1192	Poyezd soat yigirmada joʻnaydi, kechikmang.
+uz_1193	Ha.
+uz_1194	Bunda Agentlikka mazkur talabning ijrosi ustidan qatʼiy nazorat oʻrnatish yuklatiladi.
+uz_1195	Xalqaro talabalar orasida eng mashhur Amerika universitetlarida oʻqish uchun hujjat topshirayotgan xorijlik talabgorlar soni oshmoqda.
+uz_1196	Oʻzbekistonda qimmatbaho qogʻozlar bozorini kim rivojlantirmoqda?
+uz_1197	Doʻstlarimiz va ittifoqchilarimizni qoʻllab-quvvatlayman.
+uz_1198	Muzeyning oʻn besh galereyasida tasviriy sanʼatdan tortib Qurʼonning eng qadimgi noyob nusxalarini koʻrasiz.
+uz_1199	Afgʻonistonning oʻzida esa xunrezlik davom etyapti.
+uz_1200	Moskva hammasida Gʻarbni ayblaydi.
+uz_1201	Ayni paytda referendumga tayyorgarlik, taklif etilayotgan konstitutsiyaviy oʻzgarishlar targʻibotiga doir kampaniya mamlakat boʻylab avjga chiqqan.
+uz_1202	Xorijiy poraxoʻrlikni tekshirishning oqibatlari qanday?
+uz_1203	Bunday tashkilotga ehtiyoj bormi?
+uz_1204	Jumladan, rasmiy tashrif doirasida belgilangan Qozogʻistonga hoʻl mevalarni yetkazish haqidagi shartnoma ham hozir turli muammolarga uchrayotgani aytiladi.
+uz_1205	Yoʻq.
+uz_1206	Rasmiy Seulga koʻra, bu kabi doʻq-poʻpisalar xalqaro aviatsiya qoidalari va insonparvarlik tamoyillariga zid.
+uz_1207	Texnologik kompaniyalar qaysi nomzod tarafida?
+uz_1208	Tahlilchilarning aytishicha, kurd isyonchilari bilan olishuvlar oʻzaro ixtilofni kuchaytirgan.
+uz_1209	Ammo hukumatda hanuz mazhabiy boʻlinishlar mavjud.
+uz_1210	Eng yaqin bank qayerda?
+uz_1211	Federal tergovchilar Trampning prezidentlik muddati tugaganidan keyin noqonuniy ravishda maxfiy hujjatlarni qoʻlga kiritgan yoki kiritmagani yuzasidan tekshiruv oʻtkazmoqda.
+uz_1212	Yakunlangan haftada Ukraina front chizigʻida siljish kuzatilmadi.
+uz_1213	Bir bosqichdan muvaffaqiyatli oʻta olmagan nomzodlar keyingi bosqichga qoʻyilmaydi.
+uz_1214	Tojikistonda yangi gidroelektr inshootlari qurilmoqda.
+uz_1215	Alyans atrof-muhit, ijtimoiy beqarorlik, kibernetik xavfsizlik bilan ham shugʻullanadi.
+uz_1216	Poytaxtga kirib-chiqish qiyin, cheklovlar joriy etilgan.
+uz_1217	Mustaqillik yillari Qirgʻzistonda ibodatxonalar soni keskin koʻpaygan.
+uz_1218	Demografik jihatdan xilma-xilligi bilan ham mashhur.
+uz_1219	Alkogolli mahsulotlarni sotish taqiqlanadi.
+uz_1220	Kechirasiz?
+uz_1221	Islomga xabar yoz.
+uz_1222	Mening ismim Shoxrux.
+uz_1223	Vashingtonlik fuqarolardan iborat katta hayʼat Trampni toʻrtta punkt boʻyicha sudlashga ovoz bergan.
+uz_1224	Yigirma.
+uz_1225	Benzin qimmatlashib, oʻsimlik yogʻi, tovuq va choʻchqa goʻshti narxi koʻtarilgan.
+uz_1226	Tomonlar seshanbadan boshlab barcha jangovar harakatlarida tanaffus eʼlon qiladi.
+uz_1227	Bu yer texnologik kashfiyotlar maydoni, butun dunyodan mutaxassislar yigʻilgan.
+uz_1228	Respublikachi arbob qimmatbaho sovgʻalar olganlikda, poraxoʻrlikda ayblanmoqda.
+uz_1229	Konditsionerni yigirma toʻrt darajaga qoʻy.
+uz_1230	Majmua atrofiga Isroil xavfsizlik kuchlari joylashtirilgan.
+uz_1231	Taksi, iltimos, Bunyodkor koʻchasidagi supermarket oldiga keling.
+uz_1232	Har yili ushbu mashʼum kunni xotirlab shaharda yurishlar oʻtkaziladi.
+uz_1233	Bunda, shakllantirilgan roʻyxatlarga asosan.
+uz_1234	Birinchi ilova banklarda buxgalteriya hisobini yuritish boʻyicha meʼyoriy hujjatlar roʻyxatini koʻzda tutadi.
+uz_1235	Raqib demokratlar kuch-gʻayratga toʻla.
+uz_1236	Aviakompaniyalar Trampga suyana oladimi?
+uz_1237	Daish jangchilarining barchasi afgʻonlar.
+uz_1238	Oʻttiz daqiqaga taymer qoʻy.
+uz_1239	Global iliqlik hamda suvga ehtiyojning yanada oʻsishi ketidan suv tanqisligi dolzarblashmoqda.
+uz_1240	Yaʼni bu saylov Oʻzbekistonga obroʻ keltirmadi.
+uz_1241	Bolam uch yoshda, maktabga boradi.
+uz_1242	Bugungi kunda Xitoyda uygʻurlar ham alohida jumhuriyat boʻlib chiqishni rejalashtirmoqda.
+uz_1243	Ayni paytda Seytablayev hududiy mudofaa jangchisi.
+uz_1244	Oʻrmon fondi yerlaridan foydalanishda davlat-xususiy sheriklik mexanizmini yoʻlga qoʻyish.
+uz_1245	Kuch-gʻayratga toʻla yoshlar edi.
+uz_1246	Xitoy oldingi doʻq-poʻpisalariga qaramay, Pelosining tashrifiga toʻsqinlik qila olmadi.
+uz_1247	Mening ismim Komil.
+uz_1248	Xyustonning koʻplab mahallalarida toshqin asoratlarini koʻrasiz.
+uz_1249	Birlashsa, tez surʼatlarda rivojlanadi.
+uz_1250	Smitson hunarmandchilik shousi eng zoʻri, deydi u.
+uz_1251	Sobiq Sovet respublikalari fuqarolarining xorijga migratsiyasi haqida maʼlumot koʻp.
+uz_1252	Forschani Afgʻonistonda tugʻilgan ota-onasidan oʻrgangan.
+uz_1253	Ammo byudjet taqchilligi davrida Kongressning soʻralgan mablagʻni ajratishi aniq emas.
+uz_1254	Hisobvaraqning kreditida boʻlib-boʻlib toʻlashga realizatsiya qilinayotgan korxonaning toʻlangan qiymati aks ettiriladi.
+uz_1255	Chunki dunyoning turli chekkalarida soni koʻpayayotgan jihodchilarga koʻz-quloq boʻlishimiz kerak.
+uz_1256	Ertaga Nukusda havo qanday boʻladi?
+uz_1257	Qoʻshilish haqida murojaat qilib kelayapmiz, lekin ahvol oʻsha-oʻsha.
+uz_1258	Qirgʻiziston uchun Xitoy nafaqat iqtisod, infratuzilma loyihalari, balki ilgʻor texnologiya, jumladan sunʼiy idrok texnologiyasi boʻyicha hamkorlikda ham muhim strategik sherik.
+uz_1259	Kasalxona koʻchma klinika vazifasini bajargan avtobusni tashkilotga hadya qildi.
+uz_1260	Aksariyati qarz, begʻaraz grant emas.
+uz_1261	Ayniqsa Zaporojye atom elektrostansiyasidagi vaziyat alohida xavotirga molik.
+uz_1262	Lagerda kommunistik mafkura asosidagi targʻibot-tashviqot mashgʻulotlari oʻtkazilmoqda.
+uz_1263	Menga sakkiz quti qand bering.
+uz_1264	Shahzoda qoʻshiqlarini qoʻy.
+uz_1265	Favqulodda holatlar vazirligining matbuot xizmati axboroticha, hukumat fuqarolarga seysmologiya talablariga javob beruvchi turar-joylar loyihalarini tavsiya etmoqda.
+uz_1266	Uy-joy, zarur shart-sharoit bilan taʼminlang.
+uz_1267	Men Toshkent shahri, Uchtepa tumani, Taras Shevchenko koʻchasi, yetmish beshinchi uyda yashayman.
+uz_1268	Uning tanqidchilari Erdogʻanni avtoritarizmda ayblamoqda.
+uz_1269	Ikki guruh birlashsa, ajabmas.
+uz_1270	Muvofiqlikni baholashning asosiy prinsiplari quyidagilardan iborat.
+uz_1271	Margʻilongacha sakson kilometr yoʻl bor.
+uz_1272	Raqamim toʻqson yetti yuz ellik oltmish besh sakson toʻrt.
+uz_1273	Afgʻoniston shimolidagi Juzjon viloyatida oʻzbeklar koʻpchilikni tashkil etadi.
+uz_1274	Boshlangʻich professional taʼlim muassasalari boshqaruvi.
+uz_1275	Abu Saloh jihodchi toʻdaning moliya vaziri deya taʼriflanmoqda.
+uz_1276	Yetti nomzodga qaramasdan Ozarbayjonda prezidentlik uchun saylovda raqobat kuzatilmadi.
+uz_1277	Politsiya tomonidan shafqatsizlik, iqtisodiy tengsizlik kuchli.
+uz_1278	Razvedka agentliklari va siyosatdonlar Gʻarb hukumatlariga shu achchiq haqiqatni eslatmoqda.
+uz_1279	Oʻng qanot siyosatchilar migrantlarga oid qoʻrquvdan obroʻ topishga urinmoqda.
+uz_1280	Yangi haftadan Pitsburgdagi barcha maktablar ham majburiy taʼtilga chiqarildi.
+uz_1281	Bir kilogramm kartoshka toʻqqiz ming soʻm turadi.
+uz_1282	If any questions, Iʼm ready.
+uz_1283	Xorijda faoliyat olib borayotgan oʻzbekistonlik professionallar, mutaxassislar bu tashrif haqida qanday fikrda?
+uz_1284	Myanmaning Rakxayn shtatidagi mojaroning oxiri koʻrinmayapti.
+uz_1285	Mayli.
+uz_1286	Unda tashkilotchilik kuchli, quruq obroʻ emas.
+uz_1287	Trampning aytishicha, immigratsiya bobida tomonlar hamfikr.
+uz_1288	Afyundan esa geroin tayyorlanadi.
+uz_1289	Ular uysizlarga begʻaraz yordam koʻrsatishni istamaydi.
+uz_1290	Pompeo bu haqda Shveysariyaga tashrifi chogʻida soʻzlagan.
+uz_1291	Televizorni yoq.
+uz_1292	Partiyalarning saylov jamgʻarmasi qanday manbalardan tashkil topgan?
+uz_1293	Vokzal Choshtepa koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1294	Ekspertlarga koʻra, kelishuvga erishilmasa, Seul milliy xavfsizligi jiddiy tahdidlar qurshovida qoladi.
+uz_1295	Sammitda yuz qirq davlat rasmiylari oʻn yil oldin qabul qilingan Mingyillik taraqqiyot maqsadlari dasturini sarhisob qilmoqda.
+uz_1296	Bugun ular Bryusselda favqulodda majlisga yigʻilgan.
+uz_1297	Menga oʻn litr sut bering.
+uz_1298	Diniy motivlar boʻyicha sud-tergov ishlari avvalgi koʻlamda davom etmoqda.
+uz_1299	Kongressdagi respublikachilar Tramp maʼmuriyati xatti-harakatlarini yoqlamoqda.
+uz_1300	Universitet Lutfiy koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1301	Xorijdagi uygʻur faollari Xitoy hukumatini genotsidda ayblaydi.
+uz_1302	Gbagbo ustidan esa jinoiy ish ochilishi kutilmoqda.
+uz_1303	Supermarket soat oʻndan yigirma qirqgacha ishlaydi.
+uz_1304	Undan tashqari, futbol jamgʻarmasini ochgan.
+uz_1305	Blinken Stenford universitetida xavfsizlik, diplomatiya va texnologiya mavzusida davra suhbatida ishtirok etdi.
+uz_1306	Bu mablagʻning katta qismi koʻkka sovurildi, deydi Sopko.
+uz_1307	Zelenskiyga koʻra, taklifnoma ularga allaqachon joʻnatilgan.
+uz_1308	Nazarboyev Qozogʻistonni diktatura hukmron tuzumga aylantirdi.
+uz_1309	Vahshiylik va huquqbuzarlik keng ekan, iqtisodiy-ijtimoiy vaziyat ogʻirligicha qoldi.
+uz_1310	Rojdestvo bayramini koʻrib, bu yerdagi mushakbozlik, bayramona muhit bizni rosa quvontiradi.
+uz_1311	Qarabsizki, korrupsiya hayotni tebratmoqda.
+uz_1312	Tafsilotlarni yuqorida biriktirilgan audio lavhadan tinglang.
+uz_1313	Tramp tarafdorlariga reja manzur.
+uz_1314	Raqamim toʻqson yuz yetmish ellik sakkiz oltmish bir.
+uz_1315	Bu bosqichdan muvaffaqiyatli oʻtgach esa navbat suhbatga.
+uz_1316	Immigrant xotin-qizlarga yordam koʻrsatish uchun byudjetdan alohida mablagʻ ajratilgan.
+uz_1317	Mintaqa davlatlari uygʻur faollarini Xitoyga topshirmoqda.
+uz_1318	Ular banklardan qarz olmaslikni, foizsiz pul beradigan jamgʻarmalar tuzishni taklif qilyapti.
+uz_1319	Taksi, iltimos, Gʻafur Gʻulom koʻchasidagi kutubxona oldiga keling.
+uz_1320	Vazir Vashington yaqinidagi maxsus harbiy kasalxonada, xavfsizlik jihatdan mustahkam inshootda.
+uz_1321	Toʻfondan aziyat chekkanlar juda koʻp.
+uz_1322	Flinning advokatlari avvalroq Tramp huquqshunoslari bilan muloqot qilishni toʻxtatgan edi.
+uz_1323	Toʻlovga qobiliyatsizlik toʻgʻrisidagi qonunchilikni buzganlik uchun javobgarlik.
+uz_1324	Chunki sarmoyadorlar beqaror hududga mablagʻ kiritishni istamaydi.
+uz_1325	Anjuman uchun yangi inshootlar, majmualar, mehmonxonalar qurilishi rejalangan .
+uz_1326	Koʻp joylarga hujjat topshirdim.
+uz_1327	Ularning hayotiga eʼtibor past, koʻpchilik ishsiz, ilojsiz kun kechiradi.
+uz_1328	Madinaga xabar yoz.
+uz_1329	Eng yaqin hokimiyat qayerda?
+uz_1330	Bu faxr, iftixor emasmi?
+uz_1331	Qirq besh ming soʻm.
+uz_1332	Ertaga soat toʻqqiz qirqda uygʻot.
+uz_1333	Shaxsan taniyman, millatparvar siyosatchi.
+uz_1334	Ushbu mablagʻlar korrupsiyaga qarshi kurashish, demokratik boshqaruv, fuqarolik jamiyatini rivojlantirish, mustaqil sud tizimini mustahkamlash kabi saʼy-harakatlarga moʻljallangan.
+uz_1335	Olish hollari davom etmoqda va dindorlar tazʼyiq ostida.
+uz_1336	Koʻhna yodgorliklarni vayron qilishni guruh, shuningdek, global propaganda uchun qoʻllaydi.
+uz_1337	Pxenyan harbiy mashqlarga zoʻr bermoqda.
+uz_1338	Bu mablagʻning asosiy qismi sogʻliqni saqlash tizimiga moʻljallangan.
+uz_1339	Mulkchilik toʻgʻrisidagi qonun qani?
+uz_1340	Geografik obyektlarning nomlari toʻgʻrisidagi qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar boʻladi.
+uz_1341	Prezident Erdogʻanning mavqei ham hozir yaxshi emas.
+uz_1342	Fraksiya Ukrainaga yordamni toʻxtatishga chaqiryapti.
+uz_1343	Taksi, iltimos, Lutfiy koʻchasidagi supermarket oldiga keling.
+uz_1344	Bu uchrashuv Kremlning shubhaga asoslangan siyosatini qanchalik oʻzgartiradi?
+uz_1345	Bir kilogramm piyoz uch ming soʻm turadi.
+uz_1346	Ukrainada ertalabdan milliy bayroqlar koʻtarilib, madhiya yangradi.
+uz_1347	Shu paytgacha Ukraina mahsulotni arzonroq narxda sotib olayotgan edi.
+uz_1348	Donald Tramp shu yil kuzda oʻtadigan prezidentlik saylovlarida yevangelchi nasroniylar va boshqa diniy guruhlar qoʻllab-quvvatlovini olishga shay.
+uz_1349	Boshqalar esa keng-qamrovli jinsiy tarbiya dasturini, yaʼni kontraseptiv vositalardan foydalanish va yoshlarga ular haqida maʼlumot berish gʻoyasini olgʻa suradi.
+uz_1350	Elektr quvvati hozirgi hajmda ichki ehtiyojni qoplashga yetmayapti.
+uz_1351	Ertaga soat toʻqqiz ellikda uygʻot.
+uz_1352	Lekin koʻproq maʼlumot berishadi, shaffofroq boʻlishadi va pirovardida Qoraqalpogʻiston voqealarida aybdorlar javobgarlikka tutiladi, degan umiddamiz.
+uz_1353	Tanqidchilar fikricha, Qozogʻistonda konstitutsiyaviy oʻzgarishlarga jiddiy ehtiyoj yoʻq.
+uz_1354	Mamlakatda ishsizlik kuchaymoqda, inflyatsiya oʻsyapti.
+uz_1355	Myuller surishtiruvi maxfiy tarzda amalga oshirilmoqda.
+uz_1356	Bugun ertalab Bryusselda ushbu mavzuda favqulodda majlis oʻtkazilgan.
+uz_1357	Mening ismim Dilfuza.
+uz_1358	Shahnoza aka, kechirasiz, kutubxona qayerda joylashgan?
+uz_1359	Vashingtonda, ayniqsa Kongressda uygʻurlarga gʻamxoʻr arboblar juda koʻp.
+uz_1360	Buning ostida esa achchiq tarix yotibdi.
+uz_1361	Investitsiya asosan neft sektorida.
+uz_1362	Uningcha, bunday kayfiyat uzoqqa choʻzilmaydi.
+uz_1363	Yaʼni, deydi u, xorij matbuotiga bergan intervyusida, Qozogʻiston bugun koʻp-partiyaviy parlamentga ega.
+uz_1364	Xalqaro hamjamiyat, yordamchi davlatlar ham saylov shaffofligini taʼminlashga masʼul, deydi suhbatdosh.
+uz_1365	Oyligim besh million soʻm, bu oilaga yetmaydi.
+uz_1366	Golodomor deya tarixga kirgan bu davrni izchil tadqiq qilgan.
+uz_1367	Sayyod Ahmad masjidda sport oʻyinlari koordinatori.
+uz_1368	Bayden impichment tekshiruvini qoʻllab-quvvatlamoqda.
+uz_1369	Masjid faoliyatini moliyalashtirishni bir guruh saxovatpesha oʻzbekistonlik vatandoshlar oʻz zimmalariga olgan.
+uz_1370	Kompyuter texnologiyalari tibbiyot sohasiga olamshumul yangiliklarni olib kirdi.
+uz_1371	Abdulhakim Juzjoniy oʻz fikrini qoʻllab-quvvatlash uchun shariatga ishora qiladi.
+uz_1372	Nodir opa, ertaga dushanba kuni uyda boʻlasizmi?
+uz_1373	Toʻy sakkizinchi fevral kuni, yakshanba boʻladi.
+uz_1374	Dehqonlarga esa majburiy narx belgilaydi?
+uz_1375	Aeroport soat toʻqqiz qirqdan yigirma ellikgacha ishlaydi.
+uz_1376	Hisobotning ikkinchi nusxasi fuqarolar yigʻinida saqlanadi.
+uz_1377	Hurmatli Islom Ahmedov, arizangiz koʻrib chiqildi.
+uz_1378	Mahsulotlar eksporti boʻyicha hozirgi toʻqqizta bosqichli bojxona rasmiylashtiruvi uch barobarga qisqaradi.
+uz_1379	Pentagonga koʻra, muloqot qisqa va loʻnda kechgan.
+uz_1380	Netanyaxu, shuningdek, millioner doʻstlaridan qimmatbaho sovgʻalar qabul qilganlikda ham ayblanmoqda.
+uz_1381	Ayniqsa, Ramazon oyida musulmonlarning haq-huquqi atrofida bahs-munozaralar kuchaygandan kuchayadi.
+uz_1382	Ijtimoiy sahifalar demokratik jarayonga salbiy taʼsir qilyaptimi yoki ijobiy?
+uz_1383	Normativ-huquqiy hujjatlarning va ular loyihalarining raqobatga taʼsirini baholash.
+uz_1384	Ularning intervyu berishga haddi sigʻmaydi.
+uz_1385	Kongress xorijdan pul olishimizga ruxsat bermayapti.
+uz_1386	Insoniyat nimalarni kashf qilmayapti?
+uz_1387	Ertaga soat toʻqqizda shifokor qabuliga yozilganman.
+uz_1388	Ehtiyojmand, yolgʻiz bolalarga kiyim-bosh, oʻyinchoq, mayda-chuyda ulashiladi.
+uz_1389	Ijtimoiy soʻrov natijalariga koʻra, saylovchilar respublikachilar tomon ogʻmoqda.
+uz_1390	Men Toshkent shahri, Mirzo Ulugʻbek tumani, Mustaqillik koʻchasi, toʻqson sakkizinchi uyda yashayman.
+uz_1391	Yangi Orleanda tramvay yura boshlaganiga yuz ellik yildan oshdi.
+uz_1392	Afgʻonistonga qoʻshimcha harbiy joʻnatish shular jumlasidan.
+uz_1393	Muxolif partiyalar roʻyxatdan oʻtganmi?
+uz_1394	Boshqa shaxslar quyidagilarga majbur.
+uz_1395	Tartibsizliklar tufayli maktablar yopiq.
+uz_1396	Har ikki qalʼa sayyohlar bilan gavjum, shahar turizmdan yaxshigina daromad qiladi.
+uz_1397	Mintaqa doirasida faoliyat yuritayotgan uyushmalar, jumladan bojxona ittifoqi va Shanxay hamkorlik tashkiloti ham integratsiya nuqtai nazaridan zaif.
+uz_1398	Respublikachilar safida prezidentlikka ehtimoliy nomzodlar koʻp.
+uz_1399	Tomoshaga kelganlarga ham rang-baranglik maʼqul.
+uz_1400	Romni vitse-prezidentlikka nomzod qidirmoqda.
+uz_1401	Prezidentlikka daʼvogar respublikachi arboblar shtatma-shtat kezib, tanqidga zoʻr berayapti.
+uz_1402	Imomoʻgʻli avtobus tepasiga chiqib gapirayotgan edi.
+uz_1403	Deyvid Braun afsusda emas, umidga toʻla.
+uz_1404	Buning uchun F-oʻn sakkiz rusumli jangovar samolyotlar qoʻllanmoqda.
+uz_1405	Chorshanba tongda poytaxt Bayrut atrofi hujumga uchragan.
+uz_1406	Bu hukumatlar byudjetning katta boʻlagini yonilgʻi va oziq-ovqat ehtiyojlarini qoplashga sarflamoqda.
+uz_1407	Mudofaa, razvedka va diplomatik ishlar haqida izchil hisobot bergan.
+uz_1408	Taksi, iltimos, Choshtepa koʻchasidagi kutubxona oldiga keling.
+uz_1409	Diplomatning aytishicha, Afgʻoniston boʻyicha hamkorlik tufayli demokratiya va inson huquqlari masalasi chetda qoladi deyish nooʻrin.
+uz_1410	Ha, xohlayman.
+uz_1411	Qoʻshni Venesuela siyosiy jihatdan tushkunlikda, repressiv diktatura.
+uz_1412	Barchasi kelajakda professional futbolchi boʻlishni orzu qiladi.
+uz_1413	Bu shunchaki quruq doʻq-poʻpisa emas.
+uz_1414	Xalqaro hamjamiyat hujumni qoralab, Rossiya xalqiga hamdardlik izhor etmoqda.
+uz_1415	Komil opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_1416	Ilyosxon Toshxoʻjayev suhbat davomida diniy markazlarning milliy markazlardan ustunligiga urgʻu berdi.
+uz_1417	Qirgʻziston va Tojikistonda xitoyliklarga qarshilik kuchaygan.
+uz_1418	Keyinroq Erdogʻanga qoʻngʻiroq qilib, uzr soʻradi.
+uz_1419	Assalomu alaykum, men Gulchehra Toshmatova, sizga stadion masalasida qoʻngʻiroq qilyapman.
+uz_1420	Internetda fosh etilgan maxfiy diplomatik hujjatlardan shunisi ayonki, bunday achchiq tanqidlar Karimov rahbariyati uchun nozik masala.
+uz_1421	Konservativ boshqaruv tuzgan bu maxsus boshqaruv, deydi tahlilchilar, Isroil siyosiy doiralaridagi hukmron keskin kayfiyatni aks ettiradi.
+uz_1422	Jasur opa, ertaga payshanba kuni uyda boʻlasizmi?
+uz_1423	Ikki qitʼadagi tanazzul oʻsish surʼati global miqyosda sekinlashadi degani.
+uz_1424	Eskirgan yadro inshootlari qattiqroq tekshiruv va xavfsizlik choralariga muhtoj, deydi olim.
+uz_1425	Berilgan kelishilgan chora-tadbirlar komplekslari reyestri.
+uz_1426	Ittifoqi Rossiya bilan keng-qamrovli muzokaralarni qoldiradi.
+uz_1427	Madriddagi markaziy hukumat referendumni noqonuniy deb, siyosatchilarni qidiruvga bergan, davlat mulkini talon-taroj qilishda, xalqni isyonga undashda ayblagan.
+uz_1428	Prezident Mirziyoyev bugungi nutqida xalq eʼtiboridagi qator masalalarga toʻxtaldi.
+uz_1429	Respublikachilar esa jipslashgan, qurultoyni aʼlo oʻtkazishdi.
+uz_1430	Dehqonlar turli sabzavotlarni yetishtiradi.
+uz_1431	Vashington nazarida Oʻzbekistonda avtoritar rejim hukmron.
+uz_1432	Qarabsizki, qisqa vaqt ichida umumtaʼlim maktablari shaklan va mohiyatan rivojlangan.
+uz_1433	Malayziyadan soʻng davlat kotibi Vyetnamga safar qiladi.
+uz_1434	Pentagonning byudjeti oshganda oshdi.
+uz_1435	Eng yaqin maktab qayerda?
+uz_1436	Uygʻurlarni xalqaro maydonda kimlar quvvatlayapti?
+uz_1437	Xohlaydimi, energetik muammolarni hal etishda koʻmaklashishni?
+uz_1438	Savol shuki, iqtisodiyotning oʻzi bu okrugda respublikachilar ustunligini taʼminlash uchun kifoya qiladimi?
+uz_1439	Konsert vatanni sogʻingan muxlislarning kayfiyatini koʻtardi.
+uz_1440	Komil ming toʻqqiz yuz yetmishinchi yilda tugʻilgan.
+uz_1441	Hurmatli Ilhom Saidov, arizangiz koʻrib chiqildi.
+uz_1442	Edvards saylov kampaniyasida kuchliroq.
+uz_1443	Hayotjon deydiki, Qirgʻiziston togʻ turizmi sohasida ulkan imkoniyatlarga ega va ulardan oqilona foydalana bilish kerak.
+uz_1444	Assalomu alaykum, men Farrux Saidov, sizga pochta masalasida qoʻngʻiroq qilyapman.
+uz_1445	Xavfsizlik boʻyicha ekspertlar fikricha, hozir byudjetni qisqartirish mavridi emas.
+uz_1446	Nazarboyev yigʻinlarda nega qozoqcha gapirmaydi?
+uz_1447	Tojikiston ahli, tabiiyki, bu inshoot bilan faxrlanishini aytadi.
+uz_1448	Tixanovskaya saylovdan soʻng mamlakatni tark etib, Litvada boshpana oldi.
+uz_1449	Bu uyda bolsheviklar elitasi hisoblangan inqilobchilar yashagan.
+uz_1450	Dehli qoʻshni Pokistonni isyonchilarni qoʻllab-quvvatlayotganlikda ayblab keladi.
+uz_1451	Ichki va tashqi matbuot orasidagi tafovutni yoʻqotish mumkinmi?
+uz_1452	Sulhga koʻra, Hikmatyor tarafdorlari qurolli qarshilikni zudlik bilan toʻxtatadi.
+uz_1453	Afgʻonistonda afyun yetishtirish kamaygani, hosil sakson foizga pasaygani olqishlanmoqda.
+uz_1454	Afgʻonistonga qanchalik taʼsir qilmoqda?
+uz_1455	Admiral Afgʻonistondagi vaziyatni ayanchli deb taʼriflamoqda.
+uz_1456	General Doʻstum oʻzbeklarga haq-huquq berilmaganidan norozi.
+uz_1457	Xalqaro miqyosda referendumni kechiktirish yoki umuman oʻtkazmaslikka undayotganlar koʻp.
+uz_1458	Xoagland, keksa diplomat, bu taklifni konstruktiv deb hisoblamaydi.
+uz_1459	Ishchilar ilojsizlikdan bunga koʻngan.
+uz_1460	Biz ushbu saʼy-harakatlarni ragʻbatlantirishimiz va qoʻllab-quvvatlashimiz lozim.
+uz_1461	Travma faqatgina psixologik emas.
+uz_1462	Tashkilotning Malayziyada musulmonlarni nasroniylikka undagani tanqidlarga uchragan.
+uz_1463	Shuningdek, kichik biznesni tiklashga koʻmak beryapmiz.
+uz_1464	Taraflar orasida ishonchsizlik kuchli.
+uz_1465	Menga sakkiz dona non bering.
+uz_1466	Bugun.
+uz_1467	Kaliforniya shtatida diniy totuvlikni madh etuvchi ilk oliygoh oʻz eshigini ochdi.
+uz_1468	Men Dushanbe shahrining hammadan kambagʻalroq joyida yashayman.
+uz_1469	Unda dolzarb muammolar qatorida korrupsiya, iqtisodiy tanazzul, millatchilik kayfiyatlari zikr qilingan.
+uz_1470	Taʼlim, ilm-fan sohasini mustahkamlash uchun aynan nima qilmoq zarur?
+uz_1471	Yaqin-yaqingacha Qirgʻizistonda loʻlilar hayoti, muammolariga u qadar eʼtibor boʻlmagan.
+uz_1472	Mahalliy huquq himoyachilari bu yilni ham koʻpgina safdoshlariga koʻrsatilgan bosimlar, tazʼyiqlar bilan eslaydi.
+uz_1473	Yangiliklarni oʻqib ber.
+uz_1474	Davlat idoralari bugʻdoy uchun bojxona toʻlovlarini pasaytirgan.
+uz_1475	Senatdagi respublikachilar olgʻa surayotgan yumshoqroq choralar esa demokratlarga maʼqul emas.
+uz_1476	Trampning vaʼdalari hozircha soʻzda.
+uz_1477	Buni bilgan Tramp tashqi dunyodagi tahdidni ichkaridagi xavfga ulaydi.
+uz_1478	Tramp tvit qilishicha, u uchrashuvdan umidvor.
+uz_1479	Eshitmadim.
+uz_1480	Ravshan opa, ertaga juma kuni uyda boʻlasizmi?
+uz_1481	Qirollik mazhablar-aro xunrezlikning oldini olish uchun qattiq choralar koʻrishga majburmiz, deya kechagi hujumni himoya qilmoqda.
+uz_1482	Ertaga soat yettida uygʻot.
+uz_1483	Xegset harbiylar safidan ayollarni chiqarib tashlash tarafdori.
+uz_1484	Ishchilarni, iqtisodiyotni qoʻllab-quvvatlash lozim albatta.
+uz_1485	Islom ikki minginchi yilda tugʻilgan.
+uz_1486	Eʼtiboringizga elchi bilan oʻtkazilgan intervyuni havola qilamiz.
+uz_1487	Afgʻoniston dunyodagi eng qashshoq davlatlardan boʻlib, qishloq xoʻjaligi yaxshi rivojlanmagan.
+uz_1488	Asosiy maqsadi Oʻzbekistonda hukmron tuzumni agʻdarish.
+uz_1489	Atrof-muhitni tozalash koʻp vaqt oladi.
+uz_1490	Shveytsariyada hamda Pxenyan harbiy akademiyasida taʼlim olgan.
+uz_1491	Albatta.
+uz_1492	Misr qashshoqlik, ishsizlik, savodsizlik va ijtimoiy tengsizlik domida yashayotgan jamiyatlardan biri.
+uz_1493	Sopko zarur hujjatlarni qoʻlga kiritishda Kongressdan yordam soʻramoqda.
+uz_1494	Ajratilayotgan mablagʻlardan maqsadli foydalanilishi uchun masʼuliyat Qashqadaryo viloyati hokimligiga yuklansin.
+uz_1495	Muhammad Bekjon bu ayblovlarni tan olmagan.
+uz_1496	Yetti yuz sakson toʻqqiz ming soʻm.
+uz_1497	Sulh kelishuvi shartlarini Rossiyaning tinchlikparvar qoʻshinlari nazorat etmoqda.
+uz_1498	Uning taʼbiricha, tashabbus hayotga tadbiq qilinishi uchun Qozoʻgiston faol harakat qilishi kerak.
+uz_1499	Chet davlatlar Katrina toʻfoni jabrdiydalariga yordam sifatida, asosan kiyim-kechak, pul, samolyotlar, qayiqlar ba qutqaruv guruhlari joʻnatmoqda.
+uz_1500	Seul voqeada Pxenyanni ayblamoqda.
+uz_1501	Netanyaxuga har tarafdan bosim kuchayarkan, Isroil rahbari qanday yoʻlni tanlaydi?
+uz_1502	Ha, toʻgʻri.
+uz_1503	Qutqaruv guruhlari mavsumga tayyorlanmoqda.
+uz_1504	Yaqinda chiqqan kitobida Bjezinskiy darz ketgan global mavqeni tiklash uchun nimalar qilinishi kerakligi haqida yozadi.
+uz_1505	Holbuki, baʼzi davlatlar masʼuliyatdan qochishni maʼqul topmoqda.
+uz_1506	Tashkilotga koʻra, Ozarbayjonda matbuot erkinligi yoʻq.
+uz_1507	Amerika yadroviy tahdidga bosh egmaydi.
+uz_1508	Asror ikki minginchi yilda tugʻilgan.
+uz_1509	Uning nomiga ochilgan majmuada marhum xotirasiga Qurʼon tilovat qilingan.
+uz_1510	Qarangki, bugun amerikalik talant u yurtni zabt etmoqda.
+uz_1511	Hurmatli Ravshan Ahmedov, arizangiz koʻrib chiqildi.
+uz_1512	Oʻttiz.
+uz_1513	Taksi, iltimos, Nurafshon koʻchasidagi vokzal oldiga keling.
+uz_1514	Oʻzbekistondagi diniy taʼqiblardan qochgan koʻplab fuqarolar Turkiyadan boshpana topgan.
+uz_1515	Yevropaning ayrim mamlakatlari boʻhrondan chiqib olganicha yoʻq.
+uz_1516	Taqvodor qatlam orasida parlament saylovlariga nisbatan befarqlik, sustlik koʻzga tashlanadi.
+uz_1517	Oʻzining haq-huquqlarini tushunishi lozim.
+uz_1518	Quvur yotqizishga qarshi tabiatparvar faollar loyihaning atrof-muhitga taʼsiri haqida eslatmoqda.
+uz_1519	Polsha chegarasigacha avtomobillar navbati oʻttiz kilometrgacha choʻzilgan.
+uz_1520	Gʻazoda masjidlar yopilgan, ijtimoiy tadbirlar cheklangan.
+uz_1521	Tadqiqotchilar global miqyosda maʼlumot toʻpladi.
+uz_1522	Baʼzi faollar referendumni boykot qilishga chaqirishmoqda.
+uz_1523	Belarus muxolifati Lukashenkoni ovozlarni oʻgʻirlaganlikda ayblamoqda.
+uz_1524	Qachon?
+uz_1525	Shahar atrofida tekshiruv punktlari barpo etilgan.
+uz_1526	Maxfiy maʼlumotlarga qoʻli tegmagan.
+uz_1527	Mazkur pozitsiya oʻzgarmas ekaniga ishonch yetarli, deydi Vaytz.
+uz_1528	Shunisi aniqki, internet sahifalar ham haqqoniy, ham soxta maʼlumotlar tarqalishi uchun qulay platformalar boʻlib qolaveradi.
+uz_1529	Chaves siyosiy mavqeini mustahkamlashga, ittifoqchilarni koʻpaytirishga harakat qilmoqda.
+uz_1530	Respublikachilarga koʻra, Koen yolgʻonchi, demokratlar esa uning koʻrsatmasidan impichment daʼvo qilishda foydalanmoqchi.
+uz_1531	Arxeologlar uni oʻrgangan, koʻp ashyolar topilgan.
+uz_1532	Ellik besh daqiqaga taymer qoʻy.
+uz_1533	Albatta, qoʻzgʻolonlar bir-biriga oʻxshab ketishi mumkin.
+uz_1534	Ammo shu bilan birga Anqarani gʻarbparast deb ham koʻrmaydi.
+uz_1535	Insonparvarlik yordami bilan shugʻullanayotgan tashkilotlar ommaviy ocharchilik haqida ogohlantirmoqda.
+uz_1536	Qirgʻiziston koʻproq elektr quvvati ishlab chiqarish maqsadida gidroelektrostansiyalar qurilishiga zoʻr beryapti.
+uz_1537	Zamonaviy, dolzarb sanʼat yoʻnalishlarida ishlaydigan ijodkorlar sanoqli.
+uz_1538	Tasvirni aniqlovchi texnologiya hozircha boshlangʻich bosqichda.
+uz_1539	Baliqchilik ham mavsumiy mashgʻulot.
+uz_1540	Parvoz muvaffaqiyati minglab insonlarning mehnati mahsulidir.
+uz_1541	Rossiya Donbassga qoʻshimcha kuchlar safarbar etyapti.
+uz_1542	Isroil koʻp hollarda tajovuzkor davlat deya taʼriflanadi.
+uz_1543	Taqdimot paytida ushbu axborot vositasining taʼsischilari siyosatdan olis insonlar ekani urgʻulandi.
+uz_1544	Yulduz opa, ertaga juma kuni uyda boʻlasizmi?
+uz_1545	Giyohvandlikdan qutulishni xohlaydiganlar koʻp.
+uz_1546	Fergyuson shahrining yigirma bir ming aholisi boʻlsa, yetmish foizi qora tanlilar.
+uz_1547	Mahbuslarni uyqudan qoldirish, suvga boʻktirish, tibbiy jihatdan taqiqlangan usullar bilan majburlab ovqatlantirish keng qoʻllangan.
+uz_1548	Eski tramvaylar ham ishlab turibdi.
+uz_1549	Yanvar oyi oxirigacha markaziy bank foiz stavkalarini keskin kamaytirishni rejalagan.
+uz_1550	Gazpromning bozori ancha katta.
+uz_1551	Latakiyada namoyishchilarga qarshi qaqshatqich hujumlar kuzatilmoqda.
+uz_1552	Ahvolni yaxshilash uchun byudjetga jiddiy oʻzgarishlar kiritildi.
+uz_1553	Bu hisobotni tayyorlashda guruh mutaxassislari telefon va Skype orqali voqea guvohlari, mahalliy faollar bilan gaplashgan.
+uz_1554	Qarzdor yuridik shaxsga nisbatan quyidagilar manfaatdor shaxslar deb eʼtirof etiladi.
+uz_1555	Sakkiz daqiqaga taymer qoʻy.
+uz_1556	Avtomobilni unga mahalliy nohukumat tashkilot tadqim etdi, past narxda.
+uz_1557	Harakat, shuningek, hujumlarni kuchaytirmoqda.
+uz_1558	Assalomu alaykum, men Gulchehra Toshmatova, sizga universitet masalasida qoʻngʻiroq qilyapman.
+uz_1559	Oʻzbekistondan Rossiyaga eksport qilinayotgan meva-sabzavotlar hajmi oʻsgani alohida taʼkidlab oʻtildi.
+uz_1560	Gulnoraga qoʻngʻiroq qil.
+uz_1561	Syuzen Stivenson bepul tibbiy xizmatga oldinroq navbatda turish uchun tunni mashinasida oʻtkazdi.
+uz_1562	Prezident saylovlari nimani anglatadi?
+uz_1563	Bekjon Zarafshondagi maxsus zonada.
+uz_1564	Tinchlik va kelajak izlanishi uchun transmilliy jamgʻarma asoschisi Yevropada narxlarning oshishini va ijtimoiy ziddiyatlarni mazkur sanksiyalar bilan bogʻlaydi.
+uz_1565	Jiddiy mojaro ehtimoli mavjudmi?
+uz_1566	Tramp Myunxen konferensiyasida qatnashmadi.
+uz_1567	Hozir Toshkent viloyatining oʻzida nurlangan kishilardan tuʼgilgan farzandlar yetti yuz nafarga yetgan.
+uz_1568	Eng koʻp tazyiqqa uchrayotganlar Shinjon viloyatidagi uygʻurlar.
+uz_1569	Ayni damda mustaqil siyosatshunos.
+uz_1570	Japarovga Blinkenning maktubi yoqmagan.
+uz_1571	Isroil kiberxavfsizlik sohasida yetakchi davlatlardan hisoblanadi.
+uz_1572	Tramp fikricha, qochqinlarni soʻzsiz bagʻriga olish davlatlarni xavf tomon yetaklaydi.
+uz_1573	Gulnoraga xabar yoz.
+uz_1574	Jasur ayol ikki ming yigirmanchi yilda afro-amerikaliklarning huquqlari haqidagi maqolalari uchun Pulitzer mukofoti bilan taqdirlandi.
+uz_1575	Bu ijtimoiy tengsizlik natijasidir.
+uz_1576	Biznesga ortiqcha aralashuv va tekshirishlarni kamaytirish choralari.
+uz_1577	Mamlakatda qoʻrquv hissi hukmron, deydi Xeystings.
+uz_1578	Oʻzbekistonda ayollar muammosi bilan shuʼgullanuvchi rasmiy nodavlat tashkilotlar koʻp.
+uz_1579	Shimoliy Virjiniyada dehqonlar koʻp.
+uz_1580	Komanchi qabilasi biznes, kazinolar, mehmonxonalar sohalarida erishgan muvaffaqiyatlaridan faxrlanadi.
+uz_1581	Jasur Xolmatovning raqami oʻttiz uch besh yuz qirq ikki yigirma uch toʻqson, yozib oling.
+uz_1582	Youʼre being too ambitious.
+uz_1583	Nomzodlar Trampga qarshi hujumlarga zoʻr bergan.
+uz_1584	Toʻqson.
+uz_1585	Bronzadan ishlangan bu sanʼat asari Shvarsenegger muzeyining bir qismi.
+uz_1586	Prezident respublikachi yoki demokrat boʻladimi, mintaqadagi manfaatlar oʻsha-oʻsha.
+uz_1587	Maykl Jeksonning hayotini baʼzilar mashhurlik va yolgʻizlik kabi iboralar bilan taʼriflaydi.
+uz_1588	Eng yaqin universitet qayerda?
+uz_1589	Shaxsiy yordamchi xoʻjaliklarida ishlovchi fuqarolarning bandligini tasdiqlovchi maʼlumotnoma.
+uz_1590	Va bozor oʻzini-oʻzi oʻnglab oladi.
+uz_1591	Belgilansinki, infratuzilmalarni yaratish boʻyicha tadbirlar Davlat budjeti mablagʻlari hisobidan bosqichma-bosqich amalga oshiriladi.
+uz_1592	Psixiatriya sohasi yetuk xodimlarga muhtoj.
+uz_1593	Menga toʻqqiz litr sut bering.
+uz_1594	Janaoʻzenda favqulodda holat eʼlon qilingan.
+uz_1595	Yuk hujjatlarini yuborish uchun pnevmatik pochta.
+uz_1596	Sentabrga kelib, tashkilotning oʻttizdan ortiq shoʻbasi ish boshladi.
+uz_1597	Assalomu alaykum, men Nilufar Ergasheva, sizga dorixona masalasida qoʻngʻiroq qilyapman.
+uz_1598	Yigirma sakkiz daqiqaga taymer qoʻy.
+uz_1599	Donbassda qaqshatqich janglar ketmoqda.
+uz_1600	Bagʻdoddagi elchixona diplomatlar bilan gavjum.
+uz_1601	Ayrim davlatlarda choʻchqa goʻshti sotuvdan olinmoqda.
+uz_1602	Koʻpchiligi ishsizlik, qashshoqlik yoki nogironlik oqibatida shu ahvolga tushgan.
+uz_1603	Bugun shtatda zavod-fabrikalar qayta ochilmoqda.
+uz_1604	Har ikkisi lavozimini suiisteʼmol qilish, poraxoʻrlikda ayblanmoqda.
+uz_1605	Yulduzga qoʻngʻiroq qil.
+uz_1606	Tomonlar hujjatni bugun Bingʻozi shahrida imzolagan.
+uz_1607	Besh yuz yigirma olti ming soʻm.
+uz_1608	Doimiy doʻq-poʻpisalar, hayotingiz uchun qoʻrquv.
+uz_1609	Oppozitsiya Nazarboyevni avtoritar boshqaruvni mustahkamlashda, soʻz erkinligini boʻgʻish, muxolifatga nisbatan tazyiqlarni kuchaytirishda ayblab keladi.
+uz_1610	Dushanba favqulodda yigʻilish oʻtkazmoqda.
+uz_1611	Yaponiya bilan hamkorlikni rivojlantirish jamgʻarmasi.
+uz_1612	Jasur ikki ming oʻttizinchi yilda tugʻilgan.
+uz_1613	Oʻzingizni yaxshi haydovchi deb hisoblaysizmi?
+uz_1614	Malayziyadan kelgan qochqinlarning bir qismi Filadelfiya shtatiga joylashdi.
+uz_1615	Hukumatga nisbatan ishonchsizlik kuchaygan.
+uz_1616	Mahalliy matbuotning ham bu mavzuni yoritishga haddi sigʻmaydi.
+uz_1617	Islom Toshmatovning raqami toʻqson sakkiz yuz oʻttiz besh oʻn olti ellik uch, yozib oling.
+uz_1618	Turli madaniyatlarni bir-biriga yaqinlashtirishda sanʼat, xususan hajviya juda qoʻl keladi.
+uz_1619	Aksariyat qochqinlar poytaxt Bagʻdoddan gʻarbdagi lagerlarga joylashtirildi.
+uz_1620	Geografiya, afsuski, iqtisodiy koʻrsatkichlarga ham taʼsir qiladi.
+uz_1621	Nega?
+uz_1622	Raufxon yangi diniy siyosatga doir takliflari bilan Mirziyoyev qabulxonasiga murojaat qilgan.
+uz_1623	Amerikadagi yoqilgʻi quyish shoxobchalarida narxning koʻtarilgani bunga bir misol.
+uz_1624	Doʻkonlar baʼzi mahsulotlarini xayriya uchun ajratgan.
+uz_1625	Rossiyaliklar anʼanaviy qadriyatlar tarafdori.
+uz_1626	Ziyoda qoʻshiqlarini qoʻy.
+uz_1627	Raisiyning nomzodini Xomeneiy qoʻllab-quvvatlamoqda.
+uz_1628	Toʻfonlar mavsumi hukmron ekan, bu yilning oʻzida Atlantika okeanidan oʻn ikki marta kuchli dovul kelgan.
+uz_1629	Dorixona soat oʻndan yigirma ellikgacha ishlaydi.
+uz_1630	Menga toʻqqiz litr yogʻ bering.
+uz_1631	Xomeneiyning aytishicha, Eron xalqaro inspektorlarga harbiy inshootlarni koʻzdan kechirishga ruxsat bermaydi.
+uz_1632	Soʻng milliy va mumtoz kuy-qoʻshiqlar, raqslar ijro etildi.
+uz_1633	Afgʻonistonda dehqonlar afyun hosilini yigʻishtirishga tayyorgarlik koʻrmoqda.
+uz_1634	Guruh sharqdagi hukumat tarafdorlari uy-joyini tashlab, poytaxt Kiyevga koʻchayotganini maʼlum qilmoqda.
+uz_1635	Baʼzi rasmiylarning aytishicha, mashʼum voqealarning yuz yilligini nishonlash muhimdir, chunki mamlakatda qora tanlilar haligacha kamsitilmoqda.
+uz_1636	Mirziyoyevdan boshqa hech kim hokimiyatga daʼvogar emas ekan, unda Oʻzbekiston prezidentligi uchun navbatdan tashqari saylovlarni oʻtkazishdan maqsad nima?
+uz_1637	Haloyiq Amerikaga laʼnatlar aytib hayqirgan.
+uz_1638	Moskva gʻarb sanksiyalaridan jiddiy noroziligini izhor qilib, sharqiy Ukrainada davom etayotgan isyonga hech qanday aloqasi yoʻqligini aytadi.
+uz_1639	Katta rahmat!
+uz_1640	Ilm-fan rivojlanishiga juda katta salbiy taʼsir qiladi.
+uz_1641	Iqtisodiyoti zaifroq mamlakatlar bu tashabbusga qarshi.
+uz_1642	Keyingi qoʻshiq.
+uz_1643	Hujjatsiz muhojirlar saylovchilar roʻyxatiga tushib qolishi mumkinmi?
+uz_1644	Soʻnggi paytdagi qarorlari yuzasidan gaplashyapmiz.
+uz_1645	Mutaxassislar ayni paytda hozirda foydalanilgan lotin alifbosidagi kamchiliklarni isloh qilish tarafdori.
+uz_1646	Agar aeroport xavfsiz boʻlmasa, diplomatik vakolatxonalar Afgʻonistonni tark etadi.
+uz_1647	Roʻyxatda prezident Bashar al-Assadning borligi taxmin qilinmoqda.
+uz_1648	Nodir ikki minginchi yilda tugʻilgan.
+uz_1649	Bugunning achchiq haqiqati, dedi guvohlar.
+uz_1650	Juzjon viloyatida qirq uchta tarixiy obida va yodgorliklar bor.
+uz_1651	Atrofda odam, velosipedchilar koʻp.
+uz_1652	Ijtimoiy tarmoqlarda yonayotgan avtobus tasvirlangan videolar tarqaldi.
+uz_1653	Sopko yordamning kesilishi Vashington siyosatiga ham taʼsir qilishini aytdi.
+uz_1654	Soʻgʻd viloyatida oʻzbeklar maʼnaviyat va maʼrifat markazi tarixchi olimlar, siyosatshunos va ijodkorlarni bir davraga toʻplab, munozara oʻtkazdi.
+uz_1655	Rossiya futbol jamoasi soʻnggi yillarda muxlislarini xushnud eta olmayapti.
+uz_1656	Supermarket Lutfiy koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1657	Menga oʻn kilogramm shakar bering.
+uz_1658	Braunbek Kongressning sobiq aʼzosi.
+uz_1659	Muxbirning advokati hukmni apellyatsiya qilishini bildirgan.
+uz_1660	Qirgʻiziston gidroelektr inshootlarini asosiy energiya manbai deb koʻradi.
+uz_1661	Menga oʻn kilogramm kartoshka bering.
+uz_1662	Sanoat xavfsizligi ekspertizasi tizimi qatnashchilari.
+uz_1663	Boshqa oliygohlardan farqi shu, deydi talaba, taqvodorlar koʻp.
+uz_1664	Shahar juda ixcham, tabiati goʻzal, aholisi juda yumshoq.
+uz_1665	Politsiyachilar, kerak boʻlsa, xavf-xatar tomon yuguradi.
+uz_1666	Islom ikki ming oʻttizinchi yilda tugʻilgan.
+uz_1667	Ertaga Angrenda havo qanday boʻladi?
+uz_1668	Roʻzi Nazar haqiqiy vatanparvar, millatparvar inson edi, deydi suhbatdoshimiz.
+uz_1669	Vashingtonda Jorjtaun degan shaharcha bor.
+uz_1670	Sayyohlar uchun moʻljallangan kemani sinovdan oʻtkazmoqchi.
+uz_1671	Bundan tashqari Ulugʻbek kollej parlamentining senatori.
+uz_1672	Ertaga Fargʻonada havo qanday boʻladi?
+uz_1673	Ehsonoʻgʻli saylov kampaniyasida ijtimoiy va iqtisodiy muammolarga eʼtibor qaratmoqda.
+uz_1674	Sirakyuz shahridagi cherkov bugun musulmonlar uchun masjidga aylangan.
+uz_1675	Xavfsizlikni taʼminlash boʻyicha asosiy masʼuliyat mahalliy kuchlar ixtiyoriga oʻtkazilmoqda.
+uz_1676	Sinfimizda qirq nafar oʻquvchi bor.
+uz_1677	Ravshan Ismoilovning raqami toʻqson besh yetti yuz yetmish qirq sakson sakkiz, yozib oling.
+uz_1678	Anʼanaviy islomning hukumat targʻiboti uchun ishlayotgani, diniy jamoatchilikning jamiyat muammolariga befarqligi aksariyat musulmonlarda taassuf uygʻotadi.
+uz_1679	Qirgʻiziston parlamenti korrupsiyada ayblanayotgan Atambayevni sobiq rahbar sifatida daxlsizlik huquqidan ayirgan.
+uz_1680	Mirziyoyev Qirgʻizistonga borganida bu mavzu koʻtarilsa ajabmas.
+uz_1681	Xoʻsh, qizgʻin bahslarga sabab boʻlayotgan qochqinlar kim?
+uz_1682	Vakillar Palatasida hukmron respublikachilar bu taklifni oktabr oyigacha koʻrib chiqmoqchi emas.
+uz_1683	Mavzu yaqinda Vashingtonda oʻtgan simpoziumda muhokama qilindi.
+uz_1684	Tartibsiz evakuatsiya paytida aeroportga zarar yetgan.
+uz_1685	Farzandlarim bogʻchaga, maktabga borganidan keyin ijod uchun koʻproq vaqt topdim.
+uz_1686	Pekin sanksiyalarni yumshatishga vaʼda berib, yadroviy qurolsizlanish masalasida Pxenyanni shoshilmaslikka undayotgani taxmin qilinmoqda.
+uz_1687	Tinchlik korpusi faoliyati toʻxtatilgan.
+uz_1688	Soʻnngi oylarda jurnalistlar va huquq himoyachilari ustidan tazyiqlar yanada oshdi.
+uz_1689	Makfarland esa telekanallardan tushmay kelayotgan tahlilchi.
+uz_1690	Tixanovskaya saylovdan soʻng Litvaga chiqib ketgan.
+uz_1691	Men Toshkent shahri, Yashnobod tumani, Mustaqillik koʻchasi, oʻttizinchi uyda yashayman.
+uz_1692	Qirʼgiziston mavzusini davom ettirgan holda.
+uz_1693	Tojikiston faol ravishda gidroelektrostansiyalar qurmoqda.
+uz_1694	Yovvoyi hayvonlarni saqlashda quyidagilarga yoʻl qoʻyilmaydi.
+uz_1695	Tadbirkorlik xavfini sugʻurta qilish.
+uz_1696	Iltimos, toʻqson uch yuz oʻn besh ellik sakson raqamiga qoʻngʻiroq qiling.
+uz_1697	Kechga borib anʼanaviy mushakbozlik boshlanadi.
+uz_1698	Bugungi sulh Rafahga taalluqli emas, hududda janglar davom etayapti.
+uz_1699	Panjsherda esa Tolibonga qarshi harakat kuch toʻplamoqda.
+uz_1700	Jeenbekov lavozimdan voz kechdi.
+uz_1701	Vashingtonda rejalangan rasmiy uchrashuv Qirgʻizistondagi soʻnggi voqealar bois qoldirilgan.
+uz_1702	Vaziyat, ayniqsa, Gvatemalada ayanchli.
+uz_1703	Qarabsizki, avtomobil bozori biroz jonlangan.
+uz_1704	Begʻaraz yordam shular jumlasidan.
+uz_1705	Byudjet loyihasi Vakillar palatasida payshanba kuni tasdiqlangan.
+uz_1706	Kafeda quyidagi maʼlumotlar mavjud.
+uz_1707	Qonundagi xarajatlar hisob-kitob qilingan va byudjetga ogʻiri tushmaydi.
+uz_1708	Kutubxona soat oʻndan yigirma ellikgacha ishlaydi.
+uz_1709	Millatchilikni nega targʻib qilishadi?
+uz_1710	Ularga odatda boʻhton uyushtirib, obroʻsizlantirish harakatlari koʻp.
+uz_1711	Menga toʻqqiz kilogramm kartoshka bering.
+uz_1712	Moskvada bir nechta zamonaviy sanʼat institutlari mavjud.
+uz_1713	Ruhoniy Trampning gaplarini safsata va quruq doʻq-poʻpisa deb atadi.
+uz_1714	Kongressda Trampni impichment qilish boʻyicha tekshiruv ketmoqda.
+uz_1715	Soʻnggi haftada bir nechta aholi punktlari ishgʻol qilingan.
+uz_1716	Hozirda Pokiston guruhning kulrang roʻyxatida.
+uz_1717	Qaddafiyning oilasi Yevropada moʻmaygina pul gʻamlab qoʻygani taxmin qilinadi.
+uz_1718	Vietnamda parranda grippi tarqalayotgani kuzatilmoqda.
+uz_1719	Ramsfeldchilar , ulardan oldin kelib ketganlar singari, eʼtiborni ijtimoiy-iqtisodiy taraqqiyotga qaratadi, yaʼni birinchi navbatda xalqning tirikchiligi osonlashishi lozim.
+uz_1720	Dushanba kuni floridalik sudya Trampni maxfiy hujjatlarni uyida saqlaganlikda ayblovchi federal jinoiy ishni bekor qildi.
+uz_1721	Sandersning platformasi davlat kollejlarida bepul oʻqishni hamda davlat byudjetidan toʻlanadigan sogʻliqni saqlash tizimini nazarda tutadi.
+uz_1722	Menga toʻqqiz quti qand bering.
+uz_1723	Kvettadagi oʻzbek oilalar guruh-guruh boʻlib yashaydi.
+uz_1724	Deyvid Montgomeri bu taʼrifni tubdan rad etadi.
+uz_1725	Nega ayirmachi kuchlarning aʼzolari va tashkilotchilari sudga alohida-alohida tortilmoqda?
+uz_1726	Barcha oilalarda ham masofaviy taʼlim uchun zarur texnik asbob-uskuna yetarlimi?
+uz_1727	Ular orasida Gazprom bor.
+uz_1728	Maktabgacha yoʻl koʻrsat.
+uz_1729	Prezident va uning oilasi, doʻstlari va xodimlarini tasvirlaydigan qahramonlar oʻtmishdagi Rojdestvo voqealarini jonlantirmoqda.
+uz_1730	Bugun shia mazhabiga mansub hutiy isyonchilar janubdagi Taiz shahrida aeroportni nazoratga olgan.
+uz_1731	Mening ismim Zuhra.
+uz_1732	Haqqoniy va uning oʻgli Siroj boshqaradi.
+uz_1733	Braziliya okean tubida ulkan neft zaxiralarini kashf etdi.
+uz_1734	Bundan buyon eʼtibor ixcham va zamonaviy, muayyan tahdidni bartaraf eta oladigan tezkor, maxsus kuchlarni tayyorlashga qaratiladi.
+uz_1735	Dorixona soat toʻqqizdan yigirma ellikgacha ishlaydi.
+uz_1736	Masjid soat toʻqqizdan yigirmagacha ishlaydi.
+uz_1737	Keyinchalik turizm rivojlanib, dehqonchilik oʻz-oʻzidan barham topgan.
+uz_1738	Vokzal Nurafshon koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1739	Buyurtmangiz uch kun ichida yetkazib beriladi.
+uz_1740	Mavhumlik qimmatbaho qogʻozlar bozoriga salbiy taʼsir qilyapti.
+uz_1741	Eng yaqin supermarket qayerda?
+uz_1742	Har ikki tomonda vahimali va balandparvoz gaplar.
+uz_1743	Fazoviy kashfiyotlar va muvaffaqiyatlarni aks ettiradi.
+uz_1744	Afgʻonistondan esa hamon faqat mashʼum xabarlar kelmoqda.
+uz_1745	Youʼve got over oʻttiz million people.
+uz_1746	Quddusdagi koʻhna masjid eshiklari ham yopilgan.
+uz_1747	Pentagon masʼuliyatsizlikda ayblanib, keskin tanqid ostida.
+uz_1748	Bir kilogramm pomidor oʻttiz ming soʻm turadi.
+uz_1749	Musulmonlar idorasi xayriyadan tushgan mablagʻni nima qiladi?
+uz_1750	Amerikaning demokratik prinsiplariga xiyonat boʻlmaydimi?
+uz_1751	Agentlik tadqiqoti shuni koʻrsatganki, koʻplab qochqinlar xorijda duch kelayotgan qiyinchiliklar tufayli vatanga qaytishni afzal koʻradi.
+uz_1752	Mazhablararo ziddiyatni qanday yechish mumkin?
+uz_1753	Sooronbay Jeenbekov beshinchi oktabrda boshlangan muddatsiz mitinglar ortidan isteʼfo bergan.
+uz_1754	Joylarda ruhshunoslar, ijtimoiy pedagoglar, maktab oʻqituvchilari faoliyat koʻrsatayapti.
+uz_1755	Komil opa, ertaga seshanba kuni uyda boʻlasizmi?
+uz_1756	Dunyoda yangi epidemiya ehtimoli vujudga kelyapti.
+uz_1757	Men Toshkent shahri, Uchtepa tumani, Mustaqillik koʻchasi, sakkizinchi uyda yashayman.
+uz_1758	Men Toshkent shahri, Uchtepa tumani, Lutfiy koʻchasi, oltmishinchi uyda yashayman.
+uz_1759	Bir quti qand necha pul?
+uz_1760	Lekin hozir Afgʻoniston birlamchi mavzu, shunday emasmi?
+uz_1761	Ming toʻqqiz yuz sakson yettinchi yilda Tojikiston xalqidan qilingan tuhfa.
+uz_1762	Oʻzbekistonda advokatlar kasbiy imtihonlardan oʻtkazilmoqda.
+uz_1763	Mashgʻulotlar loyiha nomiga koʻra kutubxona oshxonasida oʻtadi.
+uz_1764	Majburiy ijro choralarini qoʻllash toʻgʻrisida ogohlantirish.
+uz_1765	Baʼzilari nisbatan xavfsizroq hududlardagi mehmonxonalarga joylashgan.
+uz_1766	Doʻstumning oʻzi esa hanuz quvgʻinlikda hayot kechirmoqda.
+uz_1767	Muxolifatdan nomzod Ehsonoʻgʻli esa hozirgi konstitutsiyaga amal qilgan holda prezident vakolatlarini cheklashni xohlaydi.
+uz_1768	Baydenning prezidentlik inauguratsiyasi yigirmanchi yanvarda oʻtadi.
+uz_1769	Anʼanaviy matbuot emas, global platformalar muhokamada.
+uz_1770	Bir quti choy necha pul?
+uz_1771	Ombudsmanning Qoraqalpogʻistondagi vakili marhumning oila aʼzolari bilan uchrashib, taʼziya bildirgan.
+uz_1772	Ruxsatsiz, hujjatsiz pul topishga majbur.
+uz_1773	Michiganlik yosh musulmon Husaynga koʻra, hozir umidsizlikka tushish mavridi emas.
+uz_1774	Yigʻinda sammit deklaratsiyasiga imzo qoʻyilib, turkiyzabon davlatlarning hamkorligini rivojlantirish konsepsiyasi qabul qilindi.
+uz_1775	Chovushoʻgʻlining Toshkentdagi uchrashuvlarida aloqalar rivojiga toʻsiq boʻlib turgan shu muammolar muhokama qilinishi taxmin qilinmoqda.
+uz_1776	Xitoycha internet sahifalariga kirish tashabbusi qoʻshni mahalladan chiqdi.
+uz_1777	Saudiya Arabistonini neft qazib olishni koʻpaytirishga koʻndirish mumkinmi?
+uz_1778	Diplomat deydiki, Janaoʻzen xalqaro va mahalliy axborot vositalari uchun ochiq.
+uz_1779	Menga toʻqqiz dona tuxum bering.
+uz_1780	Yaʼni, deydi respublikachilar, xususiy sektor ustidan nazoratni pasaytirib, iqtisodni hukumat emas, bizneslar idorasiga topshirish lozim.
+uz_1781	Assalomu alaykum, men Sanjar Ergashev, sizga kutubxona masalasida qoʻngʻiroq qilyapman.
+uz_1782	Lola Yoʻldosheva qoʻshiqlarini qoʻy.
+uz_1783	Xavfsizlik kuchlari reyd oʻtkazgan nashriyot ommaviy axborot vositalarini qoʻllab-quvvatlash jamgʻarmasi deb ataladi.
+uz_1784	Raqamim toʻqson yetti yuz oʻn toʻrt oltmish sakkiz yigirma.
+uz_1785	Xalqaro grantlarni hududga jalb qilish.
+uz_1786	Bizning oʻlkada mingtacha psixiatr bor.
+uz_1787	Soʻngra oʻn ikkigacha Qurʼonni oʻrganamiz.
+uz_1788	Ukraina bir necha oydan soʻng Shveysariyada tinchlik anjumanini oʻtkazmoqchi.
+uz_1789	Virjiniyada oʻrinbosar oʻqituvchi boʻlish uchun talab qilinadigan oʻttiz soatlik kollej kreditini allaqachon yigʻgan.
+uz_1790	Ular ijtimoiy-iqtisodiy vaziyat, gender, taʼbir joiz boʻlsa, kichik ozchiliklar mavzusini ehtiyotkorlik bilan chetlab oʻtadilar.
+uz_1791	Qrimdan Ukrainaga qatnayotgan soʻnggi poyezdlar edi.
+uz_1792	Poytaxt Vashington markazida bir paytlar tramvaylar yurgan.
+uz_1793	Yetishmovchilikda, qattiq mehnatda ulgʻaygan.
+uz_1794	Serqirra dialogni yoʻlga qoʻyish lozim.
+uz_1795	Xoʻsh, oppozitsiya bu yogʻiga nima qilmoqchi?
+uz_1796	Ushbu hujum poytaxtni larzaga solgan boshqa bir mudhish fojea ortidan roʻy berdi.
+uz_1797	Maʼmuriy buyruqbozlikka asoslangan tizim yangilana oladimi?
+uz_1798	Hujumga eʼtibor bermaslikni vijdonsizlik bilan qiyosladi.
+uz_1799	Politkovskaya Putinning ashaddiy tanqidchisi edi.
+uz_1800	Birimqulov taʼbiricha, turkiyzabon oʻlkalarning ayrim uyushmalari muloqotlari sinfdoshlar uchrashuvini eslatadi.
+uz_1801	Latviya poytaxti quvgʻindagi muxolifat matbuoti uchun markazga aylanmoqda.
+uz_1802	Moskva oʻshanda ham aybsiz ekanini taʼkidlagan.
+uz_1803	Maqsad ekolog olimlar, tashabbuskor va tabiatparvar insonlarni eʼzozlash.
+uz_1804	Bu cheklovlar koʻproq hukumat nuqtai-nazaridan ishonchsiz kishilarga qoʻllanilishi taʼkidlanadi.
+uz_1805	Tafsilotlarni yuqoridagi audio lavhadan tinglang.
+uz_1806	Geytsning tashrifi bu ixtilofni yumshatishga qaratilgan edi.
+uz_1807	Assad esa bugun Rossiya televideniyega bergan intervyusida qoʻzgʻolonni bostirish qarorida qatʼiy ekanini taʼkidladi.
+uz_1808	Hurmatli Jasur Xolmatov, arizangiz koʻrib chiqildi.
+uz_1809	Poytaxt Seulda oʻqib ishlaydi.
+uz_1810	Shaxs erkinligi nihoyatda muhim talab, deydi taqvodor.
+uz_1811	Avtobus har oʻttiz daqiqada keladi.
+uz_1812	Vashington va valiahd shahzoda oʻrtasidagi munosabatlar avvalgidek iliq emas.
+uz_1813	Konditsionerni yigirma darajaga qoʻy.
+uz_1814	Oʻzbekiston korrupsiyada ayblanganlarning ochiq elektron roʻyxatini tuzmoqchi.
+uz_1815	Imtiyoz narxda tarqatilayotgan koʻmirdan asosan shaharliklar bahramand boʻlayapti.
+uz_1816	Oziq-ovqat, uy-joy, dori-darmonga muhtojlar koʻpaydi.
+uz_1817	Bayden, respublikachilar iddao qilayotganidek, politsiyadan mablagʻni qirqmoqchi emas.
+uz_1818	Tojikiston Mingyillik taraqqiyot maqsadlarini amalga oshirishda sinov uchun tanlangan sakkiz mamlakatdan biridir.
+uz_1819	Ramsfeld bugun nima bilan mashgʻul?
+uz_1820	Gap Nazarboyevning oila aʼzolari va tarafdorlari nazoratidagi togʻ-kon, neft va gaz sohalarida ishlovchi kompaniyalar haqida ketmoqda.
+uz_1821	Tramp tanqidchilariga koʻra, uning jamiyatdagi tortishuvlari matbuot diqqatini prezidentning tibbiy sugʻurta narxlarini tushirish kabi bajarilmagan vaʼdalaridan chalgʻitmoqda.
+uz_1822	Vashingtonga koʻra, loyiha ishtirokchi davlatlar iqtisodiyoti uchun xavf tugʻdiradi.
+uz_1823	Mazkur guruh marhumlarning roʻyxatini tuzish bilan shugʻullanmoqda.
+uz_1824	Vazirlar Mahkamasi lotin yozuviga asoslangan oʻzbek alifbosiga bosqichma-bosqich oʻtish chora tadbirlari haqida qaror qabul qilgan .
+uz_1825	Uilyamsning kelishiga dasturxon tayyor, bolalari bagʻrida.
+uz_1826	Prezident qattiq tanqid, odamlarga yoqadigan maʼruza qilgani bilan vaziyat oʻzgarayotgani yoʻq-ku.
+uz_1827	Mohira aka, kechirasiz, pochta qayerda joylashgan?
+uz_1828	Surxondaryo viloyati hokimligi doimiy ravishda.
+uz_1829	Mamlakatga xorijiy axborot manbalari kerakmi?
+uz_1830	Isroilda hokimiyat tepasiga konservativ siyosatchilarning kelishi sulhga erishish umidlarini puchga chiqarmoqda.
+uz_1831	Nega rahbarlar iqtisodni yaxshilash uchun chora koʻrmayapti?
+uz_1832	Polsha chegarasiga yaqin Lvovda ham favqulodda holat hukmron.
+uz_1833	Qahramoni Makkeynga xavfsizlik bobida teng keladigani yoʻq.
+uz_1834	Registration has been made easier.
+uz_1835	Qolaversa, dindor namozxonlarga nisbatan adolatsiz munosabat.
+uz_1836	Islohot va liberalizatsiya toʻgʻrisida vaʼdalar berishyapti.
+uz_1837	Shunga qaramay respublikachilar tashkilotga mablagʻ ajratishni toʻxtatishga daʼvat etmoqda.
+uz_1838	Bunday tadqiqotlardan Oʻzbekistonga nima foyda?
+uz_1839	Konditsionerni oʻn sakkiz darajaga qoʻy.
+uz_1840	Bu koʻpchilikka hali ham qorongʻu.
+uz_1841	Gʻarbdagi hamkorlarning katta qismi Qilichdoroʻgʻli saylanishiga umidvor.
+uz_1842	Transport va turizm obyektlarida xavfsizlikni taʼminlashga oid qoʻshimcha chora-tadbirlar toʻgʻrisida.
+uz_1843	Konditsionerni yigirma uch darajaga qoʻy.
+uz_1844	Menga sakkiz dona tuxum bering.
+uz_1845	Nodir ikki ming beshinchi yilda tugʻilgan.
+uz_1846	Pxenyan sinovlarni toʻxtatmoqchi emas.
+uz_1847	Reychel Lloyd uchun eng muhimi, qizlar muvaffaqiyat qozonganini koʻrish.
+uz_1848	Ayni payt Liviyada ichki beqarorlik hukmron.
+uz_1849	Tanlov gʻolibi toʻgʻrisidagi maʼlumotlar.
+uz_1850	Tekebayev tarafdorlari voqeani darhol muxolifatchi qonunchiga qarshi qilingan igʻvo deb taʼriflagan edilar.
+uz_1851	Petreus hozirda Afgʻonistonda xalqaro koalitsiyaga qoʻmondonlik qilmoqda.
+uz_1852	Ekologlar eski inshootlarni yopishga chaqiryapti.
+uz_1853	Afgʻoniston boʻylab rasman senzura hukmron.
+uz_1854	Medvedev nohukumat tashkilotlarni kengroq hamkorlikka chorlamoqda.
+uz_1855	Guruhni qanday toʻxtatish mumkin?
+uz_1856	Eng yaqin pochta qayerda?
+uz_1857	Maxfiy hujjatlarga daxl qilinmagan.
+uz_1858	Lvovdagi oʻzbek ham boshpana izlayotgan qochqin.
+uz_1859	Bu hujjat qanchalik muhim?
+uz_1860	Iltimos, toʻqson uch sakkiz yuz besh oltmish ellik raqamiga qoʻngʻiroq qiling.
+uz_1861	Elflar harakati faqat Ukraina bilan cheklanmagan.
+uz_1862	Yalpi ichki mahsulotining deyarli toʻrt foizini mudofaaga sarflaydi.
+uz_1863	Farrux opa, ertaga chorshanba kuni uyda boʻlasizmi?
+uz_1864	Kiber-hujumlar va razvedkadan muddao shu, deydi ekspertlar.
+uz_1865	Soʻfiylar oʻzini erkin banda deb bilgan, hech kimga tobe boʻlishni istamagan.
+uz_1866	Ellik uch daqiqaga taymer qoʻy.
+uz_1867	Qoraqalpogʻiston voqealaridan keyingi jarayonlar haqida qanday fikrdasiz?
+uz_1868	Dunyoda hukmronlik qilamiz degan vaʼdalarga uchib, xorijga ketmoqda.
+uz_1869	Breyvikning advokatlari shunday maʼlumot bermoqda.
+uz_1870	Gruziya Ozarbayjonning hududiy yaxlitligini qoʻllab-quvvatladi.
+uz_1871	Bekmurodov deydiki, tanlov hayʼatiga yetuk mutaxassislar jalb etilmoqda, korrupsiyaga toqat yoʻq.
+uz_1872	Eng soʻnggida ishtirokchilar mashinadan chiqmay qasamyod keltirdi.
+uz_1873	Boshqacha qilib aytganda, Xitoy senzura tizimini xorijga eksport qilyapti.
+uz_1874	Estoniya ehtimoliy Rossiya bosqiniga javoban mudofaa byudjetini yalpi ichki mahsulotning ikki foiziga chiqardi.
+uz_1875	Tinchlikni saqlash uchun hukumat Rakxayn shtatiga kirish-chiqish yoʻllarini yopib qoʻygan.
+uz_1876	Oʻzbekistonda tuzum qachongacha tanqidchilarga hamla qilishda davom etadi?
+uz_1877	Shirkatning faoliyati quyidagi prinsiplarga asoslanadi.
+uz_1878	Lekin korrupsiyaga ixtisoslashgan avtoritar rejim oʻzgarmaydi.
+uz_1879	Institut shu mazmundagi hisobotini tayyorlashda razvedka agentliklari chop etgan arxiv hujjatlardan foydalangan.
+uz_1880	Ombudsman bugun qanchalik mustaqil?
+uz_1881	Ular keng-qamrovli strategiyaning bir qismi boʻlishi kerak.
+uz_1882	Baʼzilar elektron sigaretalarni tamaki mahsulotlaridan xavfsizroq deb hisoblaydi.
+uz_1883	Oʻzbekiston navbatdagi energetik inqirozga choʻkib, poytaxt aholisida norozilik kuchayar ekan, hokim Ortiqxoʻjayev bevosita javobgar boʻlmagan sohasi uchun ishdan olindi.
+uz_1884	Boʻhronlarni oʻrganuvchi xalqaro guruh dunyo hamjamiyatini Qirgʻizistondagi tanazzulni hal qilishga chaqirmoqda.
+uz_1885	Uning fikricha, davlat adashgan yoshlarni afv etish yoʻlini topishi, xavfsizligi, daxlsizligiga kafolat berishi maqsadga muvofiq.
+uz_1886	Investitsiya faoliyati subyektlarining oʻzaro munosabatlari.
+uz_1887	Koʻplab venesuelaliklar chegaradagi oziq-ovqat mahsulotlarining qachon va qayerga joʻnatilishini soʻramoqda.
+uz_1888	Poliklinika soat sakkiz qirqdan yigirmagacha ishlaydi.
+uz_1889	Uning aytishicha, razvedka xizmatlari Amerika uchun jihodchilardan xavf mavjudligini tasdiqlagani yoʻq.
+uz_1890	Mahoratli va tajribali muxbirlar, prodyuserlar va muharrirlar toliblar tahdididan qochdi.
+uz_1891	Koronavirusga qarshi kurashdan mahalliy faollar, bloggerlar ham chetda emas.
+uz_1892	Pensilvaniya shtati rasmiylari Tramp maʼmuriyati eʼlon qilgan favqulodda holatni qoʻllab-quvvatladi.
+uz_1893	Qirgʻin jabrdiydalari obʼyektiv baho beriladi degan umidda.
+uz_1894	Ushbu intervyular orqali doimiy ogʻzaki tarix toʻplami yaratilishi koʻzda tutilgan.
+uz_1895	Bangladeshda qochqinlar lagerlari gavjum.
+uz_1896	Bunday tadbirlarni oʻtkazish uchun mablagʻni mahalliy cherkov ajratadi, aʼzolarining koʻpi vyetnamliklar.
+uz_1897	Shuningdek, sobiq rahbar korrupsiya, vakolatlarini suiisteʼmol qilganlik va xalq mulkini oʻmarganlikda ayblanmoqda.
+uz_1898	Mazkur qonun bir yillik achchiq bahs-tortishuvlar mahsuli.
+uz_1899	Shuningdek, Kongressga tashrif buyuradi.
+uz_1900	Uningcha, Moskvaga qarshi keskinroq sanksiyalarni qoʻllash lozim.
+uz_1901	Dunyo ahli nega bu qadar xavotirga tushyapti?
+uz_1902	Myunxen anjumanida ana shunday ogohlantirishlar yangradi.
+uz_1903	Olimpiada ayrim sportchilar faoliyatidagi eng nufuzli platforma hamdir.
+uz_1904	Xususiy sektorda firibgarlik va isrofgarchilik koʻp.
+uz_1905	Tahdidga, tazyiqqa olinayotgan jurnalistlar safi kengaymoqda.
+uz_1906	Nomzodlar ularga soqʼliqni saqlash, sogʻliqni sugʻurta qilish masalasi, keksalarga zarur dori-darmonni olishda hukumatning yordami kabi masalalar xususida koʻp gapirishadi.
+uz_1907	Millionlab odamni qashshoqlikka yetaklaydi.
+uz_1908	Bakalavrlik va magistrlik unvoni bitilgan hujjatlarning notarius tasdiqlagan nusxasi talab qilinadi.
+uz_1909	Respublikachilardan prezidentlikka nomzodlar shunga ahd qilgan.
+uz_1910	Sirakyuz va Delaver universitetlarini bitirgan.
+uz_1911	Tanqidchilar nazarida Yevropa majburiyatdan qochayapti.
+uz_1912	Ertaga Urganchda havo qanday boʻladi?
+uz_1913	Harris Filippin vitse-prezidenti bilan ham uchrashgan.
+uz_1914	Fojea mamlakatni dahshatga solgan, internetdagi ijtimoiy tarmoqlarda keng muhokamada.
+uz_1915	Qurilish sohasiga axborot-kommunikatsiya texnologiyalarini keng joriy etish chora-tadbirlari toʻgʻrisida.
+uz_1916	Miqyosdagi nufuziga alohida ahamiyat qaratadi.
+uz_1917	Muhammad Bekjon shu yilning yigirma ikkinchi fevralida ozod qilindi.
+uz_1918	Gollivud prezident Bushning ashaddiy tanqidchisi.
+uz_1919	Yuqori stavkalar defoltga yetaklashi hech gapmas.
+uz_1920	Maskning fikricha, federal byudjetdan ikki trillion dollar miqdorida mablagʻni tejash imkoniyati mavjud.
+uz_1921	Ism-sharifi va koʻrinishiga qarab, rasmiylar ularni kavkazlik deb taʼriflamoqda.
+uz_1922	Oxirgi yillarda turkiylar oʻz mavqeini ancha mustahkamladi.
+uz_1923	Andijon voqeasi xalqaro hamjamiyatning koʻzini ochdi.
+uz_1924	Film inson fojeasini shafqatsizlarcha fosh etadi.
+uz_1925	Assalomu alaykum!
+uz_1926	Haligacha gʻolibni aniqlab bermagan avgust saylovlari bunga qisman sababchi.
+uz_1927	Liviyada prezidentlikka nomzodlar birin-ketin roʻyxatdan oʻtmoqda.
+uz_1928	Bir dona tuxum ming soʻm turadi.
+uz_1929	Xalqaro avtomobil qatnovi toʻgʻrisida.
+uz_1930	Kopengagenda oʻtayotgan anjumanda dunyoning yetakchi davlatlari atmosferaga zaharli gaz chiqarishni kamaytirish haqida bitimga kelishi kutilmoqda.
+uz_1931	Ushbu uchrashuvda muhokama etiladigan asosiy mavzular nimalardan iborat?
+uz_1932	Moskva yetakchiligidagi Yevrosiyo iqtisodiy ittifoqi miqyosida yangicha tijorat shakllanmoqda.
+uz_1933	Shavkat Mirziyoyev prezidentligining birinchi yilini qanday baholaysiz?
+uz_1934	Dunyo boʻylab mehmonxonalar, kazinolar va golf maydonlarini qurib, biznesni kengaytirdi.
+uz_1935	Izsiz qadam sifatida qarashadi, deydi admiral.
+uz_1936	Tanglik vujudga kelmasin deb.
+uz_1937	Jurnalist Trampdan shahzoda unga yolgʻon soʻzlagan boʻlishi mumkinmi deya soʻradi.
+uz_1938	Rasmiyning Germaniya gazetasiga bildirishicha, bunday masjidlar ekstremizm urugʻini sochmoqda.
+uz_1939	Vashington, shuningdek, Venesueladan neft olish uchun bu mamlakatga qoʻyilgan sanksiyalarni yumshatishi kutilyapti.
+uz_1940	Rossiya Qrimda tub aholiga nisbatan tazyiqlarni avjga chiqardi.
+uz_1941	Soʻnggi kunlarda manfaatlar toʻqnashuvi, harbiy ambitsiyalar keskin tus olayotgan Qora dengizda bezovtalik hukmron.
+uz_1942	Ayni paytdagi kelishuv yil oxirigacha moʻljallangan.
+uz_1943	Maʼmuriy javobgarlik toʻgʻrisidagi qonunchilik.
+uz_1944	Bizningcha, diniy erkinlikni ezish nomaqbul harakatlarga undaydi.
+uz_1945	Payshanba kuni ikkita inshootda elektr taʼminoti tiklanib, faoliyati jonlandi.
+uz_1946	Uch daqiqaga taymer qoʻy.
+uz_1947	Toʻrt yuz oltmish ikki ming soʻm.
+uz_1948	Rizoyan daʼvosini poytaxt Vashingtondagi sudga topshirdi.
+uz_1949	Baxmut uchun janglar ogʻir, shafqatsiz kechmoqda.
+uz_1950	Karimovga nisbatan Mirziyoyev oʻta pragmatik shaxs.
+uz_1951	Ammo, deydi Makglinchi, namozxonlarning kuchayishi tabiiy jarayon.
+uz_1952	Oʻzbek sanʼatini jahon miqyosida targʻib qilmoqchiman.
+uz_1953	Toʻqnashuvlar xalqaro hamjamiyatning keskin tanqidlariga uchradi.
+uz_1954	Azimjon Asqarov kim edi?
+uz_1955	Reyning taʼkidlashicha, Pekin iqtisodiy josuslik, xakerlik hujumlari, intellektual mulkni oʻgʻirlash, pora va shantaj vositasida dunyoni zabt etishga urinmoqda.
+uz_1956	Unga kimyoviy moddadan zaharlanish tashxisi qoʻyilgan.
+uz_1957	Oʻn ikki million xotin-qiz Afgʻonistonda insonparvarlik yordamiga muhtoj.
+uz_1958	Hujjatda bloggerlar masʼuliyati oshirilib, bundan keyin uydirma yoki quruq gap tarqatgan mualliflar uchun javobgarlik belgilangan.
+uz_1959	Inshootda kuchli xavfsizlik choralari oʻrnatilgan.
+uz_1960	Muxolifat yoki oppozitsion guruhga aʼzo emasman.
+uz_1961	Xalqaro hamjamiyat muntazam ravishda oʻqqa tutilayotgan Zaporojye atom elektrostansiyasida yadroviy fojia ehtimolidan xavotirda.
+uz_1962	Edvin Detroyt shahrida ulgʻaygan.
+uz_1963	Tramp bahsli fikrlari bilan mashhur.
+uz_1964	Impichment bu mansabdor shaxsni qonunbuzarlikda, oʻz lavozimini suiisteʼmol qilishda ayblash va uni tekshirish demakdir.
+uz_1965	Baholash obyekti toʻgʻrisidagi axborotni yigʻish quyidagilarni.
+uz_1966	Pauel bu mavzuda oshkora gapirgan ilk siyosatchi.
+uz_1967	Sanders esa Blumbergning boyligini nishonga olmoqda.
+uz_1968	Supermarket Gʻafur Gʻulom koʻchasida, metro bekatidan uncha uzoq emas.
+uz_1969	Oltmish toʻrt ming soʻm.
+uz_1970	Xudo koʻrsatmasin, hozir kimningdir boshiga kulfat tushsa, boshqa turkistonliklar darrov yordamga keladi.
+uz_1971	Haqiqiy tahdid uyushgan toʻdalardan.
+uz_1972	Prezident Tramp jabrlanuvchilarga kompensatsiya toʻlash jamgʻarmasini uzluksiz moliyalash toʻgʻrisidagi qonunga imzo chekdi.
+uz_1973	Xansen qishloqda, shuningdek, yetti yuz oʻquvchiga moʻljallangan katta maktab, yetmish oʻrinli bolalar bogʻchasi hamda kutubxona qurishni rejalashtirgan.
+uz_1974	Xyuston shahrida latino tadbirkorlar manfaatlarini himoya qiluvchi savdo palatasi faoliyat yuritadi.
+uz_1975	Svetlana Tixanovskaya jamoasida boshqa mashhur blogerlar ham bor.
+uz_1976	Hududda ishsizlik surʼati oshdi.
+uz_1977	Bekobod shahrida sakkizinchi maktab qayerda joylashgan?
+uz_1978	Islom opa, ertaga yakshanba kuni uyda boʻlasizmi?
+uz_1979	Qoʻzgʻolon uygʻongan Bingʻozi shahri hozir muxolifat qarorgohi rolini oʻtayapti.
+uz_1980	Raqamim toʻqson yuz yetti ellik sakson uch.
+uz_1981	Assalomu alaykum, men Farrux Abdullayev, sizga poliklinika masalasida qoʻngʻiroq qilyapman.
+uz_1982	Inflyatsiya xarid quvvatini zaiflashtirmoqda va markaziy banklarni foiz stavkalarini koʻtarishga majburlayapti.
+uz_1983	Internyus hech qachon yakka prodyuser boʻlmagan.
+uz_1984	Ravshan ikki ming oʻttizinchi yilda tugʻilgan.
+uz_1985	Uning taʼkidlashicha, Ortiqxoʻjayev faoliyati davomida xatolarga yoʻl qoʻygan, xususan shahar ekologiyasiga zarar keltirgan, ayrim kompaniyalar manfaatini surgan.
+uz_1986	Iqtisodchilarning ogohlantirishicha, siyosiy mavhumlik va savdo bobidagi ziddiyatlar global iqtisodiy taraqqiyotga salbiy taʼsir qilishi mumkin.
+uz_1987	Lekin tarixga obʼyektiv qarash mumkinmi?
+uz_1988	Koʻplar qoʻshni Bangladeshda boshpana topdi.
+uz_1989	Reyd chogʻida ularning faoliyatiga tegishli hujjatlar, telefon va kompyuterlar topilgan.
+uz_1990	Shundan keyinroq Jeenbekovning xizmatdan ketgani haqida maʼlumot chiqdi.
+uz_1991	Hammasi ham islomchilar mafkurasiga uchgan deb boʻlmaydi.
+uz_1992	Men Toshkent shahri, Uchtepa tumani, Abdulla Qodiriy koʻchasi, oʻttizinchi uyda yashayman.
+uz_1993	Kvartira besh qavatli uyning toʻqqizinchi qavatida joylashgan.
+uz_1994	Magnitskiy bugun hayot emas.
+uz_1995	Oldi-qochdi, balandparvoz gaplarga xalq ishonmaydi.
+uz_1996	Tarixdan maʼlumki, yangi prezidentlar rahbariyatining dastlabki oylarida ayniqsa qudratli boʻladi.
+uz_1997	Fiqh, iqtisod va tabiiy fanlar fakulteti.
+uz_1998	Qator taniqli jurnalistlar xafvsizlik maqsadida hududni tark etgan.
+uz_1999	Qalamkash dolzarb mavzuni koʻtargan.
+uz_2000	Menga toʻqqiz kilogramm guruch bering.
+uz_2001	Operatorning funksiyalari, huquqlari va majburiyatlari.
+uz_2002	Nega bunday eʼtiborsizlik qilinyapti?
+uz_2003	Kasalxonadan chiqqanidan soʻng tarafdorlariga video murojaat yoʻlladi.
+uz_2004	Barcha fermerlar bunday texnologiyadan foydalanishga tayyormi?
+uz_2005	Rayhon qoʻshiqlarini qoʻy.
+uz_2006	Amerika tub aholisi orasida savodsizlik, qashshoqlik, giyohvandlik va ichkilikbozlik keng tarqalgan.
+uz_2007	Koʻchada qoʻrqmasdan yurishni, sogʻ-salomat boʻlishni istaymiz.
+uz_2008	Bu manzarani Youtube dagi videolarda koʻrish mumkin.
+uz_2009	Bu mablagʻ qanday sarflangan?
+uz_2010	Oʻttiz uch daqiqaga taymer qoʻy.
+uz_2011	Paxta tolasini eksportga joʻnatish hajmlari boʻyicha oʻzaro solishtirish.
+uz_2012	Hududga rossiyalik tinchlikparvar kuchlar kiritildi.
+uz_2013	Menga toʻqqiz quti choy bering.
+uz_2014	Yigirma toʻqqiz ming soʻm.
+uz_2015	Toʻdaning Suriyadagi soʻnggi qalʼasi mart oyida quladi.
+uz_2016	Kongressda endi respublikachilar hukmron.
+uz_2017	Kechqurun, nihoyat, mushakbozlik boshlanadi.
+uz_2018	Bojxona toʻgʻrisidagi qonunchilik hujjatlarida nazarda tutilgan boshqa majburiyatlarni bajarish.
+uz_2019	Prezidentning tushuntirishicha, tadbirkorlarning uch trillion soʻmlik kreditlari foizini qoplashga jamgʻarmadan qoʻshimcha toʻrt yuz milliard soʻm yoʻnaltiriladi.
+uz_2020	Besh yuz sakson toʻqqiz ming soʻm.
+uz_2021	Taqvodorlar uchun hayajonli damlar.
+uz_2022	Isoqjon Zokirov shu masalaga tushib qolgan boʻlishi mumkin.
+uz_2023	Zavodni qoʻriqlayotgan gvardiyachilar ularni aniqlab, qirgʻoqqa chiqishlariga yoʻl qoʻymadi.
+uz_2024	Bugʻ ogohlantiruvchi quvurdan atmosferaga yoʻnaltiriladi.
+uz_2025	Taʼtil uchun boshqa joyga borishni afzal koʻrishdi.
+uz_2026	Soʻng huquqshunos ishtirokida korrupsiya mavzusida internetda video munozara uyushtirildi.
+uz_2027	Bu muayyan mafkuraviy bogʻliqlik.
+uz_2028	Seshanba oqshom prezident Kongressdagi yillik maʼruzasida yutuqlariga urgʻu beradi.
+uz_2029	Mehnat resurslarining hisob-kitob balansi.
+uz_2030	Dengiz tranziti quruqlikdagi infrastrukturani rivojlanishiga turtki bermoqda.
+uz_2031	Kreditor joylashgan manzilni tasdiqlovchi hujjat.
+uz_2032	Xom neft va benzin taʼminotini ushlab turibmiz.
+uz_2033	Xaritani och.
+uz_2034	Bir kilogramm kartoshka necha pul?
+uz_2035	Xorijdagi tanqidlarga nisbatan nima deysiz?
+uz_2036	Ilgʻor mudofaa texnologiyasini rivojlantirish uchun josuslik qilishga majbur boʻlyapti.
+uz_2037	Qurol-aslaha ushbu kasalxonaga oldindan joylashtirilgani ehtimoli mavjud.
+uz_2038	Vashingtonda ham bunga erishsa boʻladimi?
+uz_2039	Ukraina harbiy razvedkasi rahbarining aytishicha, F-oʻn olti samolyotlari jang uchun munosib variant emas.
+uz_2040	Juzjon oʻsha rivojlanmagan viloyatlardan biri.
+uz_2041	Guruh sunniylardan tashkil topgan boʻlsa-da, soʻnggi paytda kurdlar ham Bagʻdodni ularning manfaatlariga xiyonat qilganlikda ayblab chiqdi.
+uz_2042	Vashingtonning Yevropadagi ittifoqchilari xalqaro kelishuvdan chiqmoqchi emas.
+uz_2043	Salom!
+uz_2044	Kredit uyushmasining taftish komissiyasi.
+uz_2045	Lekin, deydi sanʼatkorlar, bugun oʻzgacha kayfiyat hukmron.
+uz_2046	Transchegaraviy daryolar boʻyicha Oʻzbekiston xalqaro hujjatlarni imzolagan.
+uz_2047	Mariupol port shahrida qattiq janglar kechmoqda.
+uz_2048	Keyingi saylovlarda u Jeenbekovni qoʻllab-quvvatlagan edi.
+uz_2049	Prezidentlikka nomzod demokratlarning barchasi impichmentni qoʻllab-quvvatladi.
+uz_2050	Telefonda dunyo yetakchilari bilan tinimsiz gaplashdim.
+uz_2051	Eng yaqin dorixona qayerda?
+uz_2052	Hazil aytib ber.
+uz_2053	Oʻzlarini Naqshbandiya tariqati izdoshlari sifatida tanitgan buxorolik namozxonlarning jinoiy javobgarlikka tortilishi koʻpchilikni hayratga soldi.
+uz_2054	Hurmatli Yulduz Ahmedova, arizangiz koʻrib chiqildi.
+uz_2055	Ichkarida esa kvartiralar boʻm-boʻsh.
+uz_2056	Oʻzbekiston ham integratsiya tashabbusiga roʻy-xush bermayapti.
+uz_2057	Farrux Yusupovning raqami toʻqson besh ikki yuz ellik yigirma bir, yozib oling.
+uz_2058	Global miqyosdagi oʻzgarishlarni oʻrganayapmiz.
+uz_2059	Qolaversa, Qozogʻistonda ham mahalliychilik, urugʻchilik juda kuchli.
+uz_2060	Kvartira besh qavatli uyning sakkizinchi qavatida joylashgan.
+uz_2061	Bir kilogramm guruch necha pul?
+uz_2062	Men Kongressga ushbu jabhadagi yetakchiligi uchun minnatdorchilik bildirmoqchiman.
+uz_2063	Haq-huquqini talab qiladi albatta.
+uz_2064	Xegset nomzodini Senat tasdiqlashi kerak.
+uz_2065	Bugun havo harorati besh daraja issiq boʻladi.
+uz_2066	Kongressdan koronavirusga qarshi ikki trillion dollarga yaqin iqtisodiy paket maʼqullashni soʻrayotgan prezident infrastruktura loyihasi vaziyatni yaxshilaydi, degan umidda.
+uz_2067	Diniy tafovutni yoʻqotish yoʻlida hajviya qoʻllash yangilik emas.
+uz_2068	Senator Shumer respublikachilarni vijdonsizlikda ayblaydi.
+uz_2069	Ukraina gʻarbida yashovchi vengerlar tarixiy vatanida boshpana topgan.
+uz_2070	Navbahor yaqinda nufuzli Garvard universitetini bitirdi.
+uz_2071	Kaunterpart tashkiloti vakolatxonasining faoliyati avvalroq Toshkent shahar fuqarolik sudining qarori bilan toʻxtatilgan edi.
+uz_2072	Goʻdaklar tashqariga chiqishga qoʻrqadi.
+uz_2073	Biroq tomoshabinlardan farqli yana jyuri hayʼati uni bosh sovringa loyiq topmadi.
+uz_2074	Qirgʻizistonda prezident saylovlarining dastlabki bosqichi, yaʼni nomzodlarni koʻrsatish jarayoni yakunlandi.
+uz_2075	Bu yerda huquqimiz bor deb, oʻzining shafqatsiz mafkurasini yoymoqda.
+uz_2076	Manfaatlar qay nuqtada uchrashadi?
+uz_2077	Oʻzbekistonga tashrif buyurayotgan amerikaliklar xavfsizlik boʻyicha soʻnggi maʼlumotlardan boxabar boʻlib turish uchun elchixonada roʻyxatdan oʻtishlari soʻralgan.
+uz_2078	Kutubxona Gʻafur Gʻulom koʻchasida, metro bekatidan uncha uzoq emas.
+uz_2079	Avstriya poytaxtiga temiryoʻl qatnovi toʻxtatib qoʻyilgan.
+uz_2080	Ushbu jangovar samolyotlar qiymati taxminan besh milliard dollar.
+uz_2081	Davlatga nisbatan ishonchni nima belgilaydi?
+uz_2082	Demokratlar endi Kongressda ozchilik.
+uz_2083	Pekin huquqbuzarlik roʻy berayotganini qatʼiyan rad etadi.
+uz_2084	Eng yaqin vokzal qayerda?
+uz_2085	Baʼzi fuqarolar oʻzbek dehqonlari hukumat eʼtiboriga ehtiyoj sezmoqda degan fikrda.
+uz_2086	Menga sakkiz quti choy bering.
+uz_2087	Japar Birimqulov fikricha, bu boshi berk koʻcha.
+uz_2088	Narxlar oʻsishda davom etadi, lekin sekinroq surʼatda, deydi mutaxassislar.
+uz_2089	Qanday?
+uz_2090	Toshkentda, xususan, texnik xizmat markazi ochgan.
+uz_2091	Amerikada favqulodda vaziyat eʼlon qilinishi nimani anglatadi?
+uz_2092	Kutubxona soat toʻqqiz ellikdan yigirmagacha ishlaydi.
+uz_2093	Qaysi soha mablagʻga muhtoj?
+uz_2094	Assanjning oʻzi sogʻligʻining yomonlashgani bois sudga bormadi.
+uz_2095	Oʻzbekistonning bugungi hukumati mediani qanchalik tushunadi?
+uz_2096	Itʼs a good point.
+uz_2097	General Doʻstum ishxonasiga bormay qoʻygan.
+uz_2098	Koʻpgina fermer xoʻjaliklari ehtiyojni kamaytirish uchun suvni tejab ishlatishga oʻtgan.
+uz_2099	Uchrashuv soat toʻqqizda boshlanadi.
+uz_2100	Xufyona sud jarayonlari oʻtkazish Oʻzbekiston hukumatining oʻz boʻyniga olgan xalqaro majburiyatlariga xilofdir.
+uz_2101	Odamlarni tartibsiz nishonga olishyapti.
+uz_2102	Oʻn daqiqaga taymer qoʻy.
+uz_2103	Tinchlikparvar kuchlar asosan Filippin askarlaridan iborat ekani maʼlum.
+uz_2104	Kompaniya kichik mehmonxonalarni taʼmirlash bilan shugʻullanadi.
+uz_2105	Gʻarb, shuningdek, Rossiya neftiga narx chegarasini belgiladi.
+uz_2106	Tashkilot taxminicha, ayrimlar tuzumni agʻdarishga uringanlikda ayblanib, sudlanishi mumkin.
+uz_2107	Xoʻsh, F-bir vizasi kimlarga beriladi?
+uz_2108	Voqealaridan soʻng mustaqil matbuotga nisbatan senzura kuchaygan.
+uz_2109	Oq uy voqeani yovuzlik, vahshiylik deya taʼrifladi.
+uz_2110	Latin alifbosiga nisbatan qarama-qarshi fikrlar mavjud.
+uz_2111	Kamerani och.
+uz_2112	Koʻchalardagi yozuvlar ham, asosan, xitoycha.
+uz_2113	Tashkilot bunday tengsizlikka barham berishga chaqirmoqda.
+uz_2114	Mintaqa tarixchilari hamkorlik qiladimi?
+uz_2115	Taksi, iltimos, Gʻafur Gʻulom koʻchasidagi supermarket oldiga keling.
+uz_2116	Avvalroq, ular atrof-muhitga taʼsiri oʻrganib chiqilmaguncha loyihani toʻxtatib turishga vaʼda bergan edi.
+uz_2117	Toshpoʻlat Yoʻldoshev bunga guvoh boʻlmagan.
+uz_2118	Balandparvoz gaplarga zoʻr bermoqda.
+uz_2119	Tojikistondagi bugungi milliy mafkura, ziyolilar nazarida, ijtimoiy ixtiloflarga yetaklamoqda.
+uz_2120	Itʼs over oʻttiz million people.
+uz_2121	So many different people.
+uz_2122	Jeyms Vensning aytishicha, rafiqasi siyosatga qiziqmaydi.
+uz_2123	Tirikchilik osonlashib, borib-kelib yurdik.
+uz_2124	Ayrim chechenlar Qodirovni shafqatsizlik va huquqbuzarlikda ayblaydi.
+uz_2125	Sizningcha, Erdogʻan tashabbusining istiqboli qanday?
+uz_2126	Turkmaniston sunʼiy koʻl barpo etdi.
+uz_2127	Hamfikr, bir-birimizga qadrdon edik.
+uz_2128	Nazarboyev hokimiyatni topshirishiga koʻpchilik ishonmaydi, ayniqsa muxolifat.
+uz_2129	Yevrozonaga aʼzo Finlyandiya tashabbusni nihoyat maʼqullagan.
+uz_2130	Oʻttiz besh daqiqaga taymer qoʻy.
+uz_2131	Islomga qoʻngʻiroq qil.
+uz_2132	Stoltenberg aʼzolikka intilayotgan boshqa mamlakatlarni qoʻllab-quvvatlashga chaqirdi.
+uz_2133	Musulmonlar salbiy ruhda tasvirlab kelingan.
+uz_2134	Ertaga soat oʻnda shifokor qabuliga yozilganman.
+uz_2135	Rasmiy Pekin esa guruhni buzgʻunchilikda ayblaydi.
+uz_2136	Biz bu uyga ikki ming oʻttizinchi yilda koʻchib kelganmiz.
+uz_2137	Yosh goʻdaklar bilan bogʻliq voqealar ham dahshatli.
+uz_2138	Okeandan toʻfonlar kelsa, eʼtibor oshadi, yangiliklarda koʻproq yoritiladi.
+uz_2139	Taksi, iltimos, Gʻafur Gʻulom koʻchasidagi sport zali oldiga keling.
+uz_2140	Tibetning quvgʻindagi hukumati Hindistondan qoʻnim topgan.
+uz_2141	Anqara uchrashuvi tafsilotlari mavhumligicha qolmoqda.
+uz_2142	Kongress aʼzolari maxfiy xizmatdan hisobot soʻragan.
+uz_2143	Koʻpchilik erkaklar uchun achchiq haqiqat.
+uz_2144	Juzjon va Faryobdan yordamchi kuchlar borgan.
+uz_2145	Mening ismim Ilhom.
+uz_2146	Isroil rahbari tashqi bosimga boʻyin egmasligini bildirdi.
+uz_2147	Mazkur muolajada miyaning zararlangan qismiga magnit orqali elektron quvvat yuboriladi.
+uz_2148	Yulduz Usmonova qoʻshiqlarini qoʻy.
+uz_2149	Sunʼiy intellekt uzoq parvozlar davomida vositachilik qila oladimi?
+uz_2150	Real manzara biroz boshqacha, deydi Makglinchi.
+uz_2151	Kamchiliklarga Oʻzbekistonni aybdor qilmoqchi.
+uz_2152	Doʻstumni zulmda ayblaydigan siyosatchilar eʼtiroz bildirmoqda.
+uz_2153	Respublika miqyosida oʻtkaziladigan tanlov komissiyasi aʼzolari.
+uz_2154	Yaʼni muammolarda konservatorlar ayblandi.
+uz_2155	Pensilvaniyada ham kurash qizgʻin boʻlyapti.
+uz_2156	Charxpalak yordamida suv sifati ham yaxshilanadi, chunki aylangan suvda kislorod koʻpayadi.
+uz_2157	Xakerlar kompaniya kompyuter tizimidagi maxfiy va nozik maʼlumot nusxasini koʻchirib, pul toʻlanmasa, maʼlumotlar jamoatchilikka oshkor etilishi haqida doʻq-poʻpisa qiladi.
+uz_2158	Mafkurasidan ilhomlangan koʻplab maydaroq guruhlar bor.
+uz_2159	Taxmin shuki, ijtimoiy-siyosiy kampaniya jamiyatda inqilobiy kayfiyatni avj oldirish uchun ataylab qoʻzgʻatilgan.
+uz_2160	Gamburgda katta namoyishlar oʻtmoqda.
+uz_2161	Shuningdek, eʼtibor ishchilar huquqlarida.
+uz_2162	Ular yangi qoidalarga tezda moslashib, kemalarni oʻzini-oʻzi boshqarishga oʻtkazayapti.
+uz_2163	Qozogʻiston haddan tashqari koʻp vaʼda berayotgani yoʻqmi?
+uz_2164	Xeyg Assadni isteʼfoga chaqirmoqda.
+uz_2165	Har biriga toʻxtalmayman, ammo bu yoʻldan bormaslik afzalroq.
+uz_2166	Hisob-kitobni quyidagi talablarga muvofiq ishlab chiqish lozim.
+uz_2167	Rivojlangan mamlakatlarda ombudsmanning ana shunday vakolatlari mavjud.
+uz_2168	Ukraina harbiy texnik yordamga muhtoj.
+uz_2169	Janubda oʻzbek aholi yuzlab mingni tashkil etadi.
+uz_2170	Maxfiy xizmat ham, tabiiyki, faoliyatini kengaytirgan.
+uz_2171	Raqamim oʻttiz uch toʻrt yuz ellik sakkiz sakson yetmish.
+uz_2172	Toshpoʻlat Yoʻldoshev bu koʻrsatkichlarga shubha bilan qarashini bildiradi.
+uz_2173	Sharhlovchilar fikriga koʻra, Oʻzbekiston tashqi siyosatda qatʼiy oʻzgarishlar rejalamoqda.
+uz_2174	Pichoqlab ketilgan oʻzbekistonlik ayni paytda ogʻir ahvolda kasalxonaga yotqizilgan.
+uz_2175	Texnologiya bizneslari asoschilari orasida ham xotin-qizlar juda oz.
+uz_2176	Ilhom Ahmedovning raqami toʻqson uch sakkiz yuz oʻttiz toʻrt yetmish qirq toʻqqiz, yozib oling.
+uz_2177	Diplomatik saʼy-harakatlar muvaffaqiyatsiz tugasa, shundagina kuch ishlatish mumkin.
+uz_2178	Buyurtmangiz toʻrt kun ichida yetkazib beriladi.
+uz_2179	Eng yaqin bogʻcha qayerda?
+uz_2180	Immigratsiya va bojxona xizmatining resurslari cheklangan.
+uz_2181	Bir qop un yuz oltmish ming soʻm turadi.
+uz_2182	Uch yuz oltmish toʻqqiz ming soʻm.
+uz_2183	Ehsonoʻgʻli olim boʻlib, oʻtmishda Islom konferensiyasi tashkilotini boshqargan.
+uz_2184	Yevropadagi ayrim mamlakatlar Trampning daʼvosiga eʼtiroz bildirmoqda.
+uz_2185	Xalqaro miqyosda mushohada qilinmoqda.
+uz_2186	Xalqni muammodan ogoh qilsin.
+uz_2187	Bu iqtisodni, tinchlikni mustahkamlaydi.
+uz_2188	Raqamim toʻqson bir yuz qirq oltmish ikki oʻttiz toʻrt.
+uz_2189	Nodir Ahmedovning raqami toʻqson toʻrt olti yuz yetmish sakkiz oʻn yigirma uch, yozib oling.
+uz_2190	Mening ismim Jasur.
+uz_2191	Ayrim diplomatlar Mistura saʼy-harakatlari muvaffaqiyat keltirishiga ishonmaydi.
+uz_2192	Kasb-hunar kollejlari va ishchilarni trening bilan taʼminlash markazlari ochdik.
+uz_2193	Siyosiy inqiroz tufayli Afgʻonistonda koronavirusdan emlash surʼati, test topshirish susaygan.
+uz_2194	Poroshenko voqeani izchil tergov qilishga chaqirdi.
+uz_2195	Xavfsizlik xizmati ogoh turibdi.
+uz_2196	Shirkat xoʻjaligining boʻlinmas jamgʻarmasi.
+uz_2197	Shanba kungi hujjat batafsilroq.
+uz_2198	Shoxrux Xolmatovning raqami oʻttiz uch toʻrt yuz yigirma sakson bir, yozib oling.
+uz_2199	Myanmadan kelayotgan xabarlar dahshatli.
+uz_2200	Un savdosi bilan shugʻullanuvchi firmalar qoʻshni Qozogʻistonda bugʻdoy narxi oʻsganini taʼkidlaydi.
+uz_2201	Qishloq xoʻjaligi boʻyicha ulkan eksportyor.
+uz_2202	Eng yaqin sport zali qayerda?
+uz_2203	Vokzal soat yetti qirqdan yigirma ellikgacha ishlaydi.
+uz_2204	Bishkekdagi simpoziumdan maqsad nima?
+uz_2205	Texnik reglament talablari buzilgani uchun javobgarlik.
+uz_2206	Bilingki, biz tizimni yaxshilash, osonroq qilish ustida ishlayapmiz.
+uz_2207	Hozir.
+uz_2208	Shoʻrlanish yoki qurgʻoqchilikning oldini olish mumkin.
+uz_2209	Ular qanday orzu-umidlar bilan yashamoqda?
+uz_2210	Shu tariqa ittifoqchilar Pxenyanga ogohlantirish bermoqchi.
+uz_2211	Qaddafiy diplomatik jabhada ham faolligini oshiryapti.
+uz_2212	Seulga koʻra, Pxenyan chegaraning janubga qarashli tomonida minalar oʻrnatgan.
+uz_2213	Loren Gbagbo oʻtgan yilning noyabrida prezident saylovlarida magʻlubiyatga uchradi, lekin taslim boʻlmoqchi emas.
+uz_2214	Ertak aytib ber.
+uz_2215	Vatandoshlarni tashvishlantirayotgan asosiy muammolar nimalardan iborat?
+uz_2216	Vashington Moskvaning ushbu daʼvosini inkor etgan.
+uz_2217	Yaʼni yer, qishloq xoʻjaligi mahsulotlari ishlab chiqarish dehqonning ixtiyorida.
+uz_2218	Vazirlar Mahkamasining muvofiqlashtiruvchi ishchi guruhi.
+uz_2219	Ungacha tomonlar bir necha bor xufyona uchrashgan.
+uz_2220	Tashkilotning eʼtirof etishicha, referendumga texnik jihatdan puxta hozirlik koʻrilgan.
+uz_2221	Oʻzbekiston islomiy harakatining Afgʻonistonda bugungi mavqei qanday?
+uz_2222	Jizzaxlik baliqchi tadbirkor diniy radikalizmga umuman aloqasi yoʻqligini aytadi.
+uz_2223	Biroq ekspertlar oʻz-oʻziga afv eʼlon qilish prezident manfaatlariga muvofiq emasligini bildirgan.
+uz_2224	Baʼzi mafkuraviy gʻoyalar qoldiqlari.
+uz_2225	Muxolifat Lukashenkoni toʻqqizinchi avgust saylovlarida berilgan ovozlarni soxtalashtirganlikda ayblarkan, uni isteʼfoga chiqishga, yangi saylov oʻtkazilishiga chaqirmoqda.
+uz_2226	Eng yaqin teatr qayerda?
+uz_2227	Qirgʻiziston Afgʻonistonda tinchlikni taʼminlash tashabbusini qoʻllab-quvvatlamoqda.
+uz_2228	Pxenyan bunga qanchalik tayyor?
+uz_2229	Hurmatli Nodir Abdullayev, arizangiz koʻrib chiqildi.
+uz_2230	Unga koʻra, qoʻshinlarning qisqarishi Xalilzod jamoasiga qoʻshimcha masʼuliyat yuklaydi.
+uz_2231	Salbiy stereotiplarga chek qoʻyish uchun tashkilot Gollivud aktyorlari, rejissor va prodyuserlar bilan ishlovchi byuro ochdi.
+uz_2232	Korrupsiyalashgan tizim, rasmiylarning masʼuliyatdan qochishi, matbuotni yolgʻonda ayblash.
+uz_2233	Dzyudo boʻyicha Qatarda oʻtayotgan jahon chempionatida ham ukrainalik sportchilar yoʻq.
+uz_2234	Prezident, shuningdek, infrastrukturani yaxshilash uchun Kongressdan uch trillion dollar soʻramoqchi.
+uz_2235	Turkiyada karantin yumshatilishi bilan yetti hafta uyda oʻtirgan bolalar, tabiiyki, muzqaymoq yeyishga chiqmoqda.
+uz_2236	Targʻibot-tashviqot ishlariga eʼtibor ortmoqda.
+uz_2237	Bir dona non necha pul?
+uz_2238	Guruh maʼlumotiga koʻra, isyonchilar va ularning tarafdorlari mulkka zarar yetkazib, uy va kasalxonalarni oʻmargan, Qaddafiyga xayrixoh odamlarni doʻpposlagan.
+uz_2239	Guruhning bugun chop etilgan hisobotida jurnalistlarga nisbatan hujumlar, doʻq-poʻpisalar, tahqirlashlar tergov qilinmay, aybdorlar jazosiz qolayotgani tilga olinadi.
+uz_2240	Loyiha Kongressdan oʻtish-oʻtmasligi hali aniq emas.
+uz_2241	Ular shuningdek gripp choʻchqa goʻshtidan tayyorlangan taomlardan oʻtmasligini eslatmoqda.
+uz_2242	Osmonoʻpar obida poytaxt koʻrki.
+uz_2243	Ammo ichki isteʼmol surʼati oshishi ortidan eksport hajmi tobora qisqardi, soʻnggi yillardan esa importga ehtiyoj tugʻildi.
+uz_2244	Mahsulot xorijga eksport qilinib, ishchilar yaxshi maosh, qator imtiyozlar olyapti.
+uz_2245	Infratuzilmani va moddiy-texnika bazani rivojlantirish.
+uz_2246	Hozir esa bu ishni charxpalak bajaradi.
+uz_2247	Fikrimizcha, Oʻzbekistonda saylovchi tizimni, konstitutsiyani yaxshi tushunmaydi.
+uz_2248	Dag Emhoff ikkinchi janob, aslida esa bu rolda birinchi.
+uz_2249	Kameraga tushish xohlamagan turkman rasmiysi matbuotga intervyu bermadi.
+uz_2250	Britaniya razvedkasining ogohlantirishicha, ayrim koʻngillilar ruhiy xastalik bilan qaytishi, ulardan boshqa mafkuraviy guruhlar foydalanishi mumkin.
+uz_2251	Ilhom ikki minginchi yilda tugʻilgan.
+uz_2252	Saylovchi haqiqatni yolgʻondan ajrata oladimi?
+uz_2253	Biroq respublikachilar Senatdagi mavqeini yanada mustahkamlab oldi.
+uz_2254	Agar savollaringiz boʻlsa, toʻqson ikki yuz yigirma qirq oʻn raqamiga murojaat qiling.
+uz_2255	Oʻzbekiston, bot-bot Qozogʻiston ham bunday inshootlarning xavfsizlik darajasi hamda atrof-muhitga noxush taʼsiri alohida eʼtiborga loyiqligini taʼkidlagan.
+uz_2256	Sakkiz.
+uz_2257	Bir daqiqa.
+uz_2258	Attestatsiya ikki bosqichda oʻtkaziladi.
+uz_2259	Poyezd soat oltida joʻnaydi, kechikmang.
+uz_2260	Iʼve already mentioned issues like English language training.
+uz_2261	Bu insonlar psixolog yordamida muhtoj.
+uz_2262	Tinch aholining bu yerda daxli yoʻq-ku.
+uz_2263	Ukrainada siyosiy hayotni hajviy chiqishlarida tanqid qilgan Zelenskiyning oʻzi endi siyosat dunyosiga kirish uchun kurashmoqda.
+uz_2264	Rakxayn shtatidagi uylari, qishloqlari koʻkka sovurildi.
+uz_2265	Politsiya doʻq-poʻpisasi va ogohlantirishlariga qaramay, talaba namoyishchilar boʻsh kelmayapti.
+uz_2266	Bir shisha suv necha pul?
+uz_2267	Mixail Gorbachyov olgʻa surgan islohotlar, shuningdek, tashqi siyosatda gap koʻp edi.
+uz_2268	Shartnoma toʻqqizinchi dekabr kuni imzolandi.
+uz_2269	Anjuman qatnashchilariga koʻra, korrupsiya mamlakatma-mamlakat tengsizlik va ijtimoiy adolatsizlikni avj oldirmoqda.
+uz_2270	Bitiruvchilarning koʻpi kollejga kirgan.
+uz_2271	Xitoy hukumati esa Afgʻonistonga begʻaraz yordam vaʼda qilmoqda.
+uz_2272	Korrupsiya, huquqbuzarliklar, iqtisodiy va ijtimoiy adolatsizliklar haqida maʼlumotlar toʻplagan.
+uz_2273	Tolibon Panjsherga qoʻshin yuborganini maʼlum qildi.
+uz_2274	Nodir Rahimovning raqami toʻqson yuz yetmish toʻrt ellik sakkiz yetmish bir, yozib oling.
+uz_2275	Ilhomga qoʻngʻiroq qil.
+uz_2276	Obyektni qurish, taʼmirlash hamda jihozlash uchun mablagʻlarning maqsadli sarflanishini tasdiqlovchi hujjatlar.
+uz_2277	Onamga qoʻngʻiroq qil.
+uz_2278	Qoraqalpogʻistonga kirib-chiqish cheklangan, tekshiruv keskin.
+uz_2279	Menga yetti shisha suv bering.
+uz_2280	Tixanovskaya xalqni namoyishlarni toʻxtatmaslikka chaqirdi.
+uz_2281	Bu insonparvarlik, geosiyosiy, tibbiy tomondan toʻgʻri boʻladi.
+uz_2282	Jamgʻarmaning ijro etuvchi organi.
+uz_2283	Kongressda Isroilning lobbisi kuchli, tarafdorlari koʻp.
+uz_2284	Shu bois faollar majburiy mehnat muammosi tag-tugi bilan yoʻqolgan deyishdan yiroq.
+uz_2285	Jahongir aka, kechirasiz, aeroport qayerda joylashgan?
+uz_2286	Tojik-qirgʻiz chegarasidagi noaniq holat saqlanib qolmoqda.
+uz_2287	Tojikistonda jurnalistlar hukumatni tanqid qilgani uchun jinoiy javobgarlikka tortilmoqda, natijada ommaviy axborot vositalari oʻzini-oʻzi senzura qilishga majbur.
+uz_2288	Harakat soʻzlovchisi harbiylarga qarshi jangni davom ettirishga urgʻu bermoqda.
+uz_2289	Ellik sakkiz daqiqaga taymer qoʻy.
+uz_2290	Jamgʻarma mablagʻlari quyidagi ikki yoʻnalish boʻyicha sarflanadi va ularning hisobi alohida shaxsiy gʻazna hisobvaraqlarda yuritiladi.
+uz_2291	Robert Myuller sukut saqlashni lozim topdi.
+uz_2292	Klinton maxfiy maʼlumotlarni ishonchsiz tizimlar orqali almashgani tergov qilingan.
+uz_2293	Respublikada elektr uzatish liniyalari eskirib qolgani tufayli qirq foiz elektr quvvati yoʻqolib ketyapti, isrofgarchilikka uchrayapti.
+uz_2294	Pripyat shahri yopilib, Chernobildan oʻttiz kilometr radiusda yashovchi aholining barchasi evakuatsiya qilindi.
+uz_2295	Uning qaynoq nuqtasi viloyatning maʼmuriy markazi Xorugʻ boʻlib turibti.
+uz_2296	Joʻrj Bush ham bugun kechroq xalq oldida gʻalabasini nishonlashni moʻljallagan.
+uz_2297	Ayni paytda Oʻzbekistondagi kambagʻal aholini oʻz qashshoqligi uchun aybdor deyish mumkinmi?
+uz_2298	Hozircha Stokgolmdagi voqea aynan kimning ishi ekani nomaʼlum.
+uz_2299	Men Toshkent shahri, Yashnobod tumani, Lutfiy koʻchasi, elliginchi uyda yashayman.
+uz_2300	Foydani aks ettirish boʻyicha buxgalteriya yozuvi.
+uz_2301	Yordamchi reproduktiv texnologiyalardan foydalanish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida.
+uz_2302	Yolgʻiz qolgach, inson, albatta, iztirob chekadi.
+uz_2303	Uchinchi sinfgacha savodxonlik, toʻgʻri oʻqish oʻrgatiladi.
+uz_2304	Universitet Abdurahmonovga bepul oʻqish taklif qildi.
+uz_2305	Ular hech qachon Gʻarbga xayrixoh boʻlmagan.
+uz_2306	Kasallanish surʼatini tushirishda tibbiy xizmatchilarning hissasi beqiyos deb oʻylayman.
+uz_2307	Bizning hukumat tomondan ham albatta gʻamxoʻrlik kerak.
+uz_2308	Qrimda u rejissyor va aktyor sifatida shakllandi.
+uz_2309	Qalʼa atrofida qishloqlar joylashgan.
+uz_2310	Xalqaro inqiroz guruhi Qirgʻizistonning dolzarb muammolari qatorida korrupsiya, iqtisodiy tanazzul va millatchilikni alohida tilga oladi.
+uz_2311	Texas universiteti tadqiqotchilari zilzilalarni yaxshiroq bashorat qilish uchun sunʼiy intellektdan foydalanmoqda.
+uz_2312	Taksi, iltimos, Oybek koʻchasidagi aeroport oldiga keling.
+uz_2313	Umuman olganda Amerikaning moʻjizasi nimada yashirin?
+uz_2314	Ekspertlar bu koʻrsatkichni normal deb hisoblaydi.
+uz_2315	Menga toʻqqiz dona non bering.
+uz_2316	Ishbilarmon taʼbiricha, qiyinchiliklarni imkoniyatga aylantirish, eʼtiborni istiqbolli sektorlarga qaratish lozim.
+uz_2317	Venesuela qaysi tomonga qarab ketmoqda?
+uz_2318	Hech birida yadro axlatni saqlovchi doimiy, uzoq-muddatli ombor yoʻq.
+uz_2319	Afgʻonistonda tobora chigal vaziyatga roʻbaroʻ kelgan Obama maʼmuriyati ham siyosat, ham harbiy strategiya bobida juda murakkab savollarga javob qidirmoqda.
