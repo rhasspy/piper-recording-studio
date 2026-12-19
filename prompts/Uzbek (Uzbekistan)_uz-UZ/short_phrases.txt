@@ -1,0 +1,42 @@
+short_0000	Ha, iltimos.
+short_0001	Shubhasiz.
+short_0002	Aynan shunday.
+short_0003	Juda yaxshi.
+short_0004	Yoʻq, rahmat.
+short_0005	Yoʻq, katta rahmat.
+short_0006	Unchalik emas.
+short_0007	Menimcha, yoʻq.
+short_0008	Iltimos, kerak emas.
+short_0009	Bu emas.
+short_0010	Boʻpti.
+short_0011	Yaxshi.
+short_0012	Tushundim.
+short_0013	Zoʻr.
+short_0014	Hammasi joyida.
+short_0015	Menga maʼqul.
+short_0016	Hozir emas.
+short_0017	Balki keyinroq.
+short_0018	Keyinroq, iltimos.
+short_0019	Toʻxtab turing.
+short_0020	Bir soniya.
+short_0021	Bir lahza.
+short_0022	Bir oz kuting.
+short_0023	Uzr.
+short_0024	Uzr soʻrayman.
+short_0025	Iltimos.
+short_0026	Tashakkur.
+short_0027	Nima dedingiz?
+short_0028	Rostdanmi?
+short_0029	Ishonchingiz komilmi?
+short_0030	Toʻgʻrimi?
+short_0031	Tushunaman.
+short_0032	Tushunmadim.
+short_0033	Toʻxta.
+short_0034	Bekor qil.
+short_0035	Hechqisi yoʻq.
+short_0036	Orqaga qayt.
+short_0037	Qaytadan urinib koʻr.
+short_0038	Boshidan boshla.
+short_0039	Takrorla.
+short_0040	Yana bir bor ayting.
+short_0041	Xush kelibsiz.

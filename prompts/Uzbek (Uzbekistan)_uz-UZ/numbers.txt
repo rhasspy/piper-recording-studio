@@ -1,0 +1,61 @@
+numbers_0000	nol
+numbers_0001	bir ikki uch toʻrt besh olti yetti sakkiz toʻqqiz
+numbers_0002	oʻn oʻn bir oʻn ikki oʻn uch oʻn toʻrt oʻn besh oʻn olti oʻn yetti oʻn sakkiz oʻn toʻqqiz
+numbers_0003	yigirma oʻttiz qirq ellik oltmish yetmish sakson toʻqson
+numbers_0004	yuz
+numbers_0005	ming
+numbers_0006	million
+numbers_0007	milliard
+numbers_0008	yigirma bir
+numbers_0009	yigirma ikki
+numbers_0010	yigirma uch
+numbers_0011	oʻttiz toʻrt
+numbers_0012	qirq besh
+numbers_0013	ellik olti
+numbers_0014	oltmish yetti
+numbers_0015	yetmish sakkiz
+numbers_0016	sakson toʻqqiz
+numbers_0017	toʻqson toʻqqiz
+numbers_0018	bir yuz
+numbers_0019	bir yuz bir
+numbers_0020	bir yuz oʻn
+numbers_0021	bir yuz yigirma uch
+numbers_0022	toʻqqiz yuz toʻqson toʻqqiz
+numbers_0023	bir ming
+numbers_0024	bir ming bir
+numbers_0025	bir ming oʻn
+numbers_0026	bir ming bir yuz
+numbers_0027	bir ming ikki yuz oʻttiz toʻrt
+numbers_0028	oʻn ikki ming uch yuz qirq besh
+numbers_0029	bir million
+numbers_0030	bir million ikki yuz ming
+numbers_0031	bir milliard
+numbers_0032	birinchi ikkinchi uchinchi toʻrtinchi beshinchi oltinchi yettinchi sakkizinchi toʻqqizinchi oʻninchi
+numbers_0033	oʻn birinchi oʻn ikkinchi oʻn uchinchi oʻn toʻrtinchi oʻn beshinchi oʻn oltinchi oʻn yettinchi oʻn sakkizinchi oʻn toʻqqizinchi
+numbers_0034	yigirmanchi oʻttizinchi qirqinchi elliginchi oltmishinchi yetmishinchi saksoninchi toʻqsoninchi
+numbers_0035	yuzinchi minginchi millioninchi
+numbers_0036	yigirma birinchi
+numbers_0037	oʻttiz ikkinchi
+numbers_0038	qirq uchinchi
+numbers_0039	bir yuzinchi
+numbers_0040	bir minginchi
+numbers_0041	minus bir
+numbers_0042	manfiy besh
+numbers_0043	nol butun oʻndan besh
+numbers_0044	ikki butun oʻndan besh
+numbers_0045	uch butun yuzdan oʻn toʻrt
+numbers_0046	yigirma butun oʻndan besh
+numbers_0047	ikkidan bir
+numbers_0048	uchdan bir
+numbers_0049	uchdan ikki
+numbers_0050	toʻrtdan bir
+numbers_0051	toʻrtdan uch
+numbers_0052	sakkizdan bir
+numbers_0053	sakkizdan besh
+numbers_0054	bir ming toʻqqiz yuz toʻqson toʻqqiz
+numbers_0055	ikki ming yigirma
+numbers_0056	ikki ming yigirma toʻrt
+numbers_0057	ikki ming
+numbers_0058	ikki ming bir
+numbers_0059	ikki ming oʻn
+numbers_0060	ikki ming yigirma oltinchi yil
